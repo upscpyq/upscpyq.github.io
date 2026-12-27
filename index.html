@@ -230,9 +230,14 @@ const showUp=()=>{const e=$('#upd');if(e)e.textContent=upText()};
 const homeSig=()=>cat+'|'+feedAll.map(x=>x.id+x.title).join()+'|'+(base.length+bank.length);
 /* background updates: deep in the Home feed, keep the reader's place and redraw only when the news itself changed */
 const soft=()=>{if(!base.length||typing()||(S&&route()==='practice')||imp.busy)return;
-  if(route()==='home'&&scrollY>600&&$('#feed')){if(homeSig()===soft.sig)return showUp();keepPlace(render);return}render()};
-const keepPlace=fn=>{const top=[...app.querySelectorAll('#feed [data-save]')].find(x=>x.getBoundingClientRect().top>0),id=top?.dataset.save,n=[...app.querySelectorAll('#feed [data-save]')].filter(x=>x.dataset.save===id).indexOf(top),y=top?.getBoundingClientRect().top;fn();
-  const t=[...app.querySelectorAll('#feed [data-save]')].filter(x=>x.dataset.save===id)[n];if(t)scrollTo({top:scrollY+t.getBoundingClientRect().top-y,behavior:'instant'})};
+  if(route()==='home'&&scrollY>600&&$('#feed')){if(homeSig()===soft.sig)return showUp();keepPlace(render);return}keepPlace(render)};
+/* the story now at the top of the screen, and how to come back to it after a redraw or a reload */
+const stories=id=>[...app.querySelectorAll('#feed [data-save]')].filter(x=>!id||x.dataset.save===id);
+const place=()=>{const o={r:route(),y:Math.round(scrollY),n:lib.shown,t:Date.now()};if(o.r==='home'){const x=stories().find(e=>e.getBoundingClientRect().top>0);if(x)Object.assign(o,{id:x.dataset.save,k:stories(x.dataset.save).indexOf(x),d:x.getBoundingClientRect().top,feedN,cat})}return o};
+const toPlace=o=>{if(!o||o.y<1||o.r!==route())return;let x;if(o.id){for(let i=0;!(x=stories(o.id)[o.k])&&i<30&&$('#more-feed');i++)A.feedmore();x??=stories(o.id).pop()}
+  scrollTo({top:x?scrollY+x.getBoundingClientRect().top-o.d:o.y,behavior:'instant'})};
+const keepPlace=fn=>{const o=place();fn();toPlace(o)};
+let placing;addEventListener('scroll',()=>{clearTimeout(placing);placing=setTimeout(()=>base.length&&store.set('place',place()),200)},{passive:true});
 const svg=(d,s=24)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 
 /* ---- home feed ---- */
@@ -631,8 +636,13 @@ $('nav').addEventListener('click',e=>{if(e.target.closest('a')?.hash!==(location
 addEventListener('pagehide',()=>{if(S&&!S.done)keep()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&S&&!S.done){if(S.ask)A.unask();else if(S.pal)A.pal()}});
 F={...F0,...store.get('F2')};subPage=store.get('sub')||subPage;prog=store.get('prog')||{};notes=store.get('notes')||[];own=store.get('own')||[];pyqDocs=store.get('pyq')||[];feedDb=store.get('feed')||[];bank=store.get('bank')||[];lib.tab=store.get('tab')||'all';
-window.claude?.hot?.snapshot(()=>({S,F,feedN,cat}));
-const boot=async d=>{if(d?.S){S=d.S;F={...F0,...d.F}}if(d?.feedN){feedN=d.feedN;cat=d.cat||''}
+window.claude?.hot?.snapshot(()=>({S,F,feedN,cat,at:place()}));
+const boot=async d=>{
+  // a new version of the page or a reload must not lose the reader's place (kept for 30 minutes)
+  const was=d?.at||store.get('place'),back=was&&Date.now()-was.t<18e5?was:null;let moved=false;try{history.scrollRestoration='manual';if(d?.at&&!location.hash&&V[was.r])history.replaceState(null,'','#'+was.r)}catch{}
+  for(const e of['wheel','touchstart','pointerdown','keydown'])addEventListener(e,()=>{moved=true},{once:true,passive:true});
+  if(back){lib.shown=back.n||lib.shown;if(back.r==='home'&&back.feedN){feedN=back.feedN;cat=back.cat||''}}
+  if(d?.S){S=d.S;F={...F0,...d.F}}if(d?.feedN){feedN=d.feedN;cat=d.cat||''}
   const get=async f=>{const r=await fetch(f,WEB?{cache:'no-cache'}:{});if(!r.ok)throw 0;return r.json()};
   try{[base,feed0]=await Promise.all([get('questions.json'),get('feed.json').catch(()=>[]),get('pyq.json').then(x=>{sheet=x}).catch(()=>{}),onDevice()])}catch{$('#load').textContent='Questions could not be loaded. Check your connection and reopen the page.';return}
   // the website reads the time (and any newer news) from its repository, so an hourly check needs no new website build
@@ -640,6 +650,6 @@ const boot=async d=>{if(d?.S){S=d.S;F={...F0,...d.F}}if(d?.feedN){feedN=d.feedN;
     if(WEB&&fresh.n++)await get('feed.json').then(a=>{if(a.length>=feed0.length)feed0=a}).catch(()=>{});index();showUp();if(fresh.n>1)soft()};fresh.n=0;
   if(WEB){let seen=Date.now();const mine=[...document.querySelectorAll('style,script[type=module]')].map(x=>x.textContent);
     document.addEventListener('visibilitychange',async()=>{if(document.hidden)return;if(Date.now()-seen>12e4){seen=Date.now();const t=await fetch('./',{cache:'no-cache'}).then(r=>r.ok?r.text():'').catch(()=>'');if(t.includes('</html>')&&!mine.every(x=>t.includes(x))&&!S&&!typing()&&!document.fullscreenElement){location.reload();return}}if(Date.now()-fresh.t>6e5)fresh()})}
-  index();adopt();render();fresh();connect().catch(()=>{})};
+  index();adopt();render();if(back){toPlace(back);for(const w of[300,1200])setTimeout(()=>{if(!moved)toPlace(back)},w)}fresh();connect().catch(()=>{})};
 const hot=window.claude?.hot;hot?.ready?hot.ready(boot):boot(hot?.data);
 </script></body></html>
