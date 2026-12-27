@@ -109,7 +109,6 @@ nav{gap:4px}nav a{padding:7px 12px;margin:9px 0;font-size:14px;border:0;border-r
 .cats{gap:6px;padding:0 0 12px}.cats button{position:relative;min-height:32px;padding:4px 12px;font-size:13px;font-weight:500;border-color:var(--line);background:var(--card)}
 .post{border-radius:16px;margin-bottom:14px}.post .in{padding:11px 14px 12px}.post>.row{padding:10px 14px 0}.post img,.post .ph{aspect-ratio:2/1}
 .post figure{overflow:hidden}.pill.on{position:absolute;left:10px;top:10px;background:var(--t);color:#fff}
-.post figcaption{position:absolute;right:0;bottom:0;max-width:78%;padding:2px 8px;font-size:11px;line-height:1.5;color:#fff;background:#0b1220b8;border-radius:8px 0 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.post figcaption a{text-decoration:none}
 .hin{display:flex;gap:6px;margin:0 0 3px;font-size:12.5px;white-space:nowrap}.hin span{overflow:hidden;text-overflow:ellipsis}.hin time{font-weight:600;color:var(--c)}
 .post h2{font-size:17px;line-height:1.35;margin-bottom:5px}.sum{font-size:14px;margin:0;max-width:none;cursor:pointer;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;color:color-mix(in srgb,var(--ink) 86%,var(--card))}.open .sum{-webkit-line-clamp:unset}
 .xt{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .28s var(--ease),visibility .28s}.xt>div{overflow:hidden}.open .xt{grid-template-rows:1fr;visibility:visible}
@@ -126,6 +125,7 @@ nav{gap:4px}nav a{padding:7px 12px;margin:9px 0;font-size:14px;border:0;border-r
 .years{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;margin:12px 0 16px}.years .card{display:flex;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}.years h2{font-size:17px;margin:0 auto 0 0}.years h2 small{display:block;font:400 12px Inter,sans-serif;color:var(--mut)}
 .tabs{padding:3px;margin:12px 0;border-radius:11px}.tabs button{min-height:34px;padding:4px 6px;font-size:13px}.item{padding:11px 0}.qi{padding:10px 0}details summary{font-size:14px;padding:3px 0}.see{min-height:28px;font-size:12.5px;padding:2px 10px;margin-top:7px}.dd>summary{min-height:38px;padding:6px 12px}
 .hero{border-radius:14px;padding:18px 22px}.hero .n{font-size:clamp(38px,6vw,52px)}.hero p{font-size:14px;margin-top:4px}.hero dt{font-size:12.5px}.hero dd{font-size:20px}.chart{height:150px;margin-top:22px}.chart em,.xax{font-size:12px}.bar{font-size:14px;margin:9px 0}.bar i{height:8px}.dt{font-size:14px}.dt th,.dt td{padding:8px 6px}.dt thead th,.dt small{font-size:12px}
+.cred{display:flex;gap:12px;align-items:center;padding:9px 0;border-top:1px solid var(--line);font-size:13.5px}.cred:first-child{border:0}.cred img{flex:none;width:72px;height:41px;object-fit:cover;border-radius:7px}.cred small{display:block;font-size:12.5px;overflow-wrap:anywhere}
 /* questions page */
 .lq{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start}.lq aside{position:sticky;top:72px;max-height:calc(100dvh - 88px);overflow-y:auto;scrollbar-width:thin}.find{flex-wrap:nowrap;margin:0 0 10px}.find input{flex:1}.find button{min-height:42px;white-space:nowrap}
 .ql{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:10px;scroll-margin-top:66px;box-shadow:0 1px 2px light-dark(#0b12200d,#0000);transition:border-color .2s,box-shadow .2s}.ql:hover,.ql.open{border-color:color-mix(in srgb,var(--c) 55%,var(--card))}.ql.open{box-shadow:0 6px 22px light-dark(#0b122014,#0005)}
@@ -227,10 +227,10 @@ const svg=(d,s=24)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="n
 /* ---- home feed ---- */
 const imgOk=u=>/^img\/[\w-]+\.jpg$/.test(u||'')?u:url(u);
 function post(x){const s=FC[x.s]?x.s:'current',sv=prog.saved?.[x.id]?.on,im=imgOk(x.img),lk=h=>url(x.url)?`<a class="pic" href="${E(url(x.url))}" target="_blank" rel="noopener" aria-label="Open the news page: ${E(x.title)}">${h}</a>`:h;
-  const cr=x.credit?`${x.file===false?'Photo':'File photo'}: ${url(x.page)?`<a href="${E(url(x.page))}" target="_blank" rel="noopener">${E(x.credit)}</a>`:E(x.credit)}`:'',hd=/^\d{4}-\d\d-\d\d$/.test(x.hindu||''),op=opened.has(x.id);
-  return `<article class="post c-${s} ${op?'open':''}"><figure>${im?lk(`<img src="${E(im)}" alt="${E(x.alt||'')}" loading="lazy" data-s="${s}" data-t="${E(x.title)}">`):lk(art(s,x.title))}<span class="pill on t-${s}">${FC[s]}</span>${im&&cr?`<figcaption>${cr}</figcaption>`:''}</figure>
+  const hd=/^\d{4}-\d\d-\d\d$/.test(x.hindu||''),op=opened.has(x.id);
+  return `<article class="post c-${s} ${op?'open':''}"><figure>${im?lk(`<img src="${E(im)}" alt="${E(x.alt||'')}" loading="lazy" data-s="${s}" data-t="${E(x.title)}">`):lk(art(s,x.title))}<span class="pill on t-${s}">${FC[s]}</span></figure>
   <div class="in"><p class="mut hin"><time datetime="${E(x.date)}">${rel(x.date)}</time>${x.src?`<span>${E(x.src)}</span>`:''}</p><h2>${E(x.title)}</h2><p class="sum">${E(x.body)}</p>${x.why?`<div class="why"><b>Why it matters for Prelims</b>${E(x.why)}</div>`:''}
-  <div class="xt"><div>${hd?`<p class="mut">Also covered by The Hindu, ${dfmt(x.hindu,{day:'numeric',month:'short'})}</p>`:''}${im&&cr?`<p class="mut">${cr}</p>`:''}</div></div>
+  <div class="xt"><div>${hd?`<p class="mut">Also covered by The Hindu, ${dfmt(x.hindu,{day:'numeric',month:'short'})}</p>`:''}</div></div>
   <div class="acts"><button class="chip" data-more="${E(x.id)}" aria-expanded="${op}">${moreLabel(op)}</button><button class="txt chip" data-save="${E(x.id)}" aria-pressed="${!!sv}">${svLabel(sv)}</button>${url(x.url)?`<a class="btn go chip" href="${E(url(x.url))}" target="_blank" rel="noopener" aria-label="Read full news: ${E(x.title)}">Full news${svg('<path d="M7 17L17 7M9 7h8v8"/>',15)}</a>`:''}</div></div></article>`}
 /* story cards the reader has opened in full; kept when the feed is redrawn */
 const opened=new Set(),moreLabel=on=>svg('<path d="M6 9l6 6 6-6"/>',15)+(on?'Less':'More');
@@ -274,7 +274,7 @@ const ART=[
 const ARTS={current:19,history:15,geo:13,polity:17,eco:22,env:14,sci:21};
 const art=(s,t='')=>`<span class="ph t-${s}"><svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(ART.find(a=>a[0].test(t))||ART[ARTS[s]])[1]}</svg></span>`;
 const svLabel=on=>svg('<path d="M6 3.5h12v17l-6-4.8-6 4.8z"/>',18)+(on?'Saved':'Save');
-document.addEventListener('error',e=>{const i=e.target;if(i.matches?.('.post img')){i.closest('figure').querySelector('figcaption')?.remove();i.outerHTML=art(i.dataset.s,i.dataset.t)}},true);
+document.addEventListener('error',e=>{const i=e.target;if(i.matches?.('.post img')){i.outerHTML=art(i.dataset.s,i.dataset.t)}},true);
 function feedQuiz(q){const a=pick[q.id]??(P(q).n?P(q).k:null),done=a!=null;
   return `<article class="post quizp c-${q.s}" data-q="${E(q.id)}"><div class="row sp"><span class="pill">Quick question</span><span class="row" style="flex-wrap:nowrap;gap:8px"><span class="mut">${q.date?'From news of '+dfmt(q.date,{day:'numeric',month:'short'}):E(q.t||SUB[q.s])}</span>${saveBtn(q)}</span></div><div class="in">${qhtml(q,{ans:a,show:done})}${done?`<div class="exp"><h3>Explanation</h3><p style="margin:0">${E(q.e)}</p></div>`:''}</div></article>`}
 let stream=[],lap=()=>{};
@@ -417,7 +417,7 @@ function statistics(){const lg=logs(),n=lg.reduce((s,x)=>s+x.n,0),c=lg.reduce((s
   <div class="scroll"><table class="dt"><thead><tr><th scope="col">Topic</th><th scope="col">Attempted</th><th scope="col">Correct</th><th scope="col">Accuracy</th></tr></thead><tbody>${rows.map(x=>`<tr><th scope="row">${E(x.t)}<small>${SUB[x.s]||''}</small></th><td>${x.n}</td><td>${x.c}</td><td>${pct(x.c,x.n)}</td></tr>`).join('')}</tbody></table></div></div></section>
   ${tests.length?`<section class="band"><div class="card"><h2>Recent tests</h2><div class="scroll"><table class="dt"><thead><tr><th scope="col">Test</th><th scope="col">Answered</th><th scope="col">Correct</th><th scope="col">Score</th></tr></thead><tbody>${tests.slice(0,15).map(x=>`<tr><th scope="row">${E(x.title)}<small>${dfmt(x.d)}</small></th><td>${x.n} / ${x.of}</td><td>${x.c}</td><td>${x.sc} / ${x.max}</td></tr>`).join('')}</tbody></table></div></div></section>`:''}
   <section class="band"><div class="row">${wrong?'<button class="go" data-a="weak">Practise incorrect questions</button>':''}${bm?'<button data-a="booked">Practise saved questions</button>':''}</div></section>`
-  :'<section class="band"><div class="card"><h2>No attempts yet</h2><p>Take a practice test or answer a quick question on the Home page. Date, subject and topic wise figures will appear here.</p><a class="btn" href="#practice">Go to Practice</a></div></section>'}`}
+  :'<section class="band"><div class="card"><h2>No attempts yet</h2><p>Take a practice test or answer a quick question on the Home page. Date, subject and topic wise figures will appear here.</p><a class="btn" href="#practice">Go to Practice</a></div></section>'}<section class="band"><a class="mut" href="#credits">Photo credits</a></section>`}
 function chart(by,ds){let pts=[];const t=new Date(day()+'T12:00'),f=new Date(ds[0]+'T12:00'),span=Math.round((t-f)/864e5)+1;
   if(st.range==='all'&&span>60){const m={};ds.forEach(d=>m[d.slice(0,7)]=(m[d.slice(0,7)]||0)+by[d].n);for(const x=new Date(f.getFullYear(),f.getMonth(),1,12);x<=t;x.setMonth(x.getMonth()+1)){const k=day(x).slice(0,7);pts.push([x.toLocaleDateString('en-IN',{month:'short',year:'numeric'}),m[k]||0])}}
   else{const n=st.range==='all'?Math.max(span,7):+st.range;for(let i=n-1;i>=0;i--){const x=new Date(t);x.setDate(x.getDate()-i);pts.push([dfmt(day(x),{day:'numeric',month:'short'}),by[day(x)]?.n||0])}}
@@ -501,8 +501,11 @@ document.addEventListener('click',async e=>{if(!e.target.closest('[data-fs-btn]'
 document.addEventListener('fullscreenchange',fsBtns);
 
 /* ---- render and events ---- */
-const V={home,practice,subject,papers,library,study,statistics};
-function render(){const v=route(),ex=!!(S&&!S.done&&v==='practice');document.body.classList.toggle('exam',ex);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+(v==='subject'?'practice':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+/* photo credits live on their own page, linked from the bottom of Stats; the open licences ask for them */
+function credits(){const seen=new Set(),l=feedAll.filter(x=>imgOk(x.img)&&x.credit&&!seen.has(x.img)&&seen.add(x.img));
+  return `<section class="band"><h1>Photo credits</h1><p class="mut">Photos used in the news cards, cropped to fit. Each link opens the original photo and its licence.</p><div class="card">${l.map(x=>`<div class="cred"><img src="${E(imgOk(x.img))}" alt="" loading="lazy"><span>${E(x.alt||x.title)}<small>${url(x.page)?`<a href="${E(url(x.page))}" target="_blank" rel="noopener">${E(x.credit)}</a>`:E(x.credit)}</small></span></div>`).join('')||'<p class="mut">No photos yet.</p>'}</div><p style="margin-top:12px"><a class="btn chip" href="#statistics">Back to Stats</a></p></section>`}
+const V={home,practice,subject,papers,library,study,statistics,credits};
+function render(){const v=route(),ex=!!(S&&!S.done&&v==='practice');document.body.classList.toggle('exam',ex);document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+(v==='subject'?'practice':v==='credits'?'statistics':v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   app.innerHTML=V[v]();if(v==='home'){soft.sig=homeSig();watchFeed()}fsBtns();if(ex&&S.ask)$('.modal .go').focus();
   clearInterval(tick);if(ex)tick=setInterval(()=>{if(Date.now()>=S.end){clearInterval(tick);say('Time is up. The test has been submitted.');finish()}else if($('#clock')){$('#clock').textContent=clock();$('.time').classList.toggle('low',S.end-Date.now()<60000)}},1000)}
 const pause=()=>{if(S&&!S.done){keep();S=null}};
