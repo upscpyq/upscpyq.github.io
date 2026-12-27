@@ -1987,6 +1987,55 @@
 }
 },
 {
+"id": "article-142-district-judge",
+"date": "2026-12-24",
+"s": "polity",
+"title": "Supreme Court uses Article 142 to appoint a Scheduled Caste woman as district judge",
+"body": "The Supreme Court used its special power under Article 142 to direct the appointment of a Scheduled Caste woman as a district judge in Delhi. She had cleared every stage of the 2022 examination, but the High Court did not count her years as a trademarks examiner as legal practice. The Bench agreed that it was not legal practice, yet gave relief because of the unusual facts. It said the order is not a precedent.",
+"why": "Article 142 lets the Supreme Court pass any order needed for complete justice in a matter before it. Article 233 asks for seven years as an advocate or pleader for direct appointment as a district judge.",
+"url": "https://www.deccanherald.com/india/she-chose-judiciary-over-upsc-supreme-court-invokes-article-142-to-appoint-sc-woman-as-delhi-district-judge-4266171",
+"src": "Deccan Herald",
+"mcq": {
+"a": 0,
+"e": "Statements 1 and 2 are correct. Article 142 allows the Supreme Court to pass any decree or order necessary for complete justice, and it is enforceable throughout India. Statement 3 is wrong because the power extends to any cause or matter pending before the Court, including appeals, and is not limited to writ petitions under Article 32.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "With reference to Article 142 of the Constitution of India, consider the following statements:\n1. It allows the Supreme Court to pass any decree or order necessary for doing complete justice in a matter pending before it.\n2. An order passed under it is enforceable throughout the territory of India.\n3. It can be used only in petitions filed under Article 32.\nWhich of the statements given above are correct?"
+},
+"hindu": "2026-12-26",
+"r": 2,
+"img": "img/supreme-court-38.jpg",
+"alt": "Entrance of the Supreme Court in New Delhi",
+"credit": "Pinakpani, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:D_gate_Entrance_of_the_Supreme_Court%2C_New_Delhi.jpg"
+},
+{
+"id": "interpol-silver-notice",
+"date": "2026-12-01",
+"s": "current",
+"title": "INTERPOL makes the Silver Notice permanent to trace criminal assets",
+"body": "INTERPOL's General Assembly in Hong Kong voted unanimously to make the Silver Notice a permanent alert. It had run as a pilot since January 2025. A member country can use it to ask others for information on assets linked to a person's crimes, such as property, vehicles, bank accounts and companies. More than 300 Silver Notices and Diffusions were issued during the pilot.",
+"why": "INTERPOL has 196 member countries. Learn what each colour of notice stands for, as matching colours with their purpose suits the pairs format.",
+"url": "https://www.interpol.int/en/News-and-Events/News/2026/Unanimous-INTERPOL-General-Assembly-vote-launches-first-new-colour-coded-Notice-for-over-20-years",
+"src": "INTERPOL",
+"mcq": {
+"a": 2,
+"e": "Pairs 1, 3 and 4 are correctly matched. Pair 2 is wrong: a Yellow Notice helps to find missing persons or to identify people who cannot identify themselves. A warning about a person's criminal activities and possible threat to public safety is given through a Green Notice.",
+"o": [
+"Only one",
+"Only two",
+"Only three",
+"All four"
+],
+"q": "Consider the following pairs of INTERPOL notice and its purpose:\n1. Silver Notice : Tracing assets linked to crime\n2. Yellow Notice : Warning about a dangerous person\n3. Black Notice : Information on unidentified bodies\n4. Blue Notice : Additional information about a person in a criminal investigation\nHow many of the pairs given above are correctly matched?"
+},
+"r": 1
+},
+{
 "id": "odisha-ucc-law-commission",
 "date": "2026-12-25",
 "s": "polity",
