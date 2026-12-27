@@ -2196,6 +2196,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:Axiom_Mission_4_Mission_Specialist_Shubhanshu_Shukla_poses_for_a_portrait_(iss073e0252429).jpg"
 },
 {
+"id": "braille-codes-13-languages",
+"date": "2026-12-27",
+"s": "polity",
+"title": "Standard Braille codes now cover 13 Indian languages",
+"body": "In the last Mann Ki Baat of 2026, the Prime Minister spoke about Braille ahead of World Braille Day. Standard codes are ready for 13 Indian languages, and about 1.7 lakh students have received Braille material. More than 2,000 railway stations give information in Braille.",
+"why": "World Braille Day falls on 4 January. Link it with the Rights of Persons with Disabilities Act, 2016 and accessible public places.",
+"url": "https://www.dynamitenews.com/national/mann-ki-baat-141st-episode-pm-modi-india-growth-winter-tourism-2026",
+"src": "Dynamite News",
+"mcq": {
+"a": 2,
+"e": "The General Assembly chose the date in 2018, and the day was first observed in 2019. Louis Braille made this system of raised dots that is read by touch.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements about World Braille Day:\n1. It is observed every year on 4 January, the birthday of Louis Braille.\n2. The date was chosen by a resolution of the UN General Assembly.\nWhich of the statements given above is/are correct?"
+},
+"r": 1
+},
+{
 "id": "deepavali-unesco-2025",
 "date": "2025-12-10",
 "s": "history",
@@ -2241,7 +2263,11 @@
 ],
 "q": "The Ten Degree Channel separates"
 },
-"r": 3
+"r": 3,
+"img": "img/28609f1bf591983a726a9003d5e31eda.jpg",
+"alt": "Corbyn's Cove beach at Sri Vijaya Puram in the Andamans",
+"credit": "Biswajit Majumdar, CC BY-SA 3.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Corbyns_cove_beach,Port_Blaire,Andaman_-_panoramio.jpg"
 },
 {
 "id": "ed-2026-12-22",
@@ -3423,7 +3449,11 @@
 "q": "The term \"LLMjacking\" refers to"
 },
 "hindu": "2026-12-26",
-"r": 1
+"r": 1,
+"img": "img/1cd0232c6cb0599819eb15c5c16b718b.jpg",
+"alt": "Server racks at a data centre in Amaravati",
+"credit": "PiDatacenters, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg"
 },
 {
 "id": "maratha-forts-whs",
