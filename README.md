@@ -1,4 +1,4 @@
-# UPSC Prelims question bank
+# UPSC Prelims
 
 Current affairs, practice questions with explanations, timed tests and official papers for the UPSC Civil Services Prelims.
 

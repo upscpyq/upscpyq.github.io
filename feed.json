@@ -1921,5 +1921,50 @@
 "a": 2,
 "e": "Piprahwa is in Siddharthnagar district of Uttar Pradesh, near the border with Nepal, and is identified with ancient Kapilavastu, the home of the Shakyas. William Claxton Peppé excavated the stupa in 1898. An inscription in Brahmi on one of the caskets connects the relics with the Buddha and the Shakya clan."
 }
+},
+{
+"id": "odisha-ucc-law-commission",
+"date": "2026-12-25",
+"s": "polity",
+"title": "Odisha law panel recommends a Uniform Civil Code, with Scheduled Tribes exempt",
+"body": "The Odisha State Law Commission, headed by Justice (retd) Biswanath Rath, has recommended a common civil law for the State. It covers marriage age, compulsory registration of marriage within 60 days, divorce, alimony and a ban on bigamy and polygamy. Scheduled Tribes would stay outside it to protect their customs. The State government has yet to decide on a Bill.",
+"why": "Article 44, a Directive Principle, asks the State to try to secure a uniform civil code for citizens. Marriage, divorce and succession fall in the Concurrent List.",
+"url": "https://www.orissapost.com/odisha-law-commission-recommends-implementation-of-ucc/",
+"src": "OrissaPost",
+"mcq": {
+"a": 1,
+"e": "Statements 1 and 3 are correct. Article 44 is in Part IV, the Directive Principles of State Policy, and marriage and divorce come under Entry 5 of the Concurrent List. Statement 2 is wrong because Article 37 says that Directive Principles cannot be enforced by any court, though they are fundamental in the governance of the country.",
+"o": [
+"Only one",
+"Only two",
+"All three",
+"None"
+],
+"q": "With reference to the Uniform Civil Code in India, consider the following statements:\n1. It is mentioned in Part IV of the Constitution.\n2. A citizen can approach a court to enforce Article 44 directly.\n3. Marriage and divorce are subjects in the Concurrent List.\nHow many of the statements given above are correct?"
+},
+"hindu": "2026-12-26",
+"r": 2
+},
+{
+"id": "veer-baal-diwas-2026",
+"date": "2026-12-26",
+"s": "history",
+"title": "Veer Baal Diwas: 22 children receive the Rashtriya Bal Puraskar",
+"body": "The nation remembered the young sons of Guru Gobind Singh, Sahibzada Zorawar Singh and Sahibzada Fateh Singh, on 26 December. On the same day President Droupadi Murmu gave the Pradhan Mantri Rashtriya Bal Puraskar to 22 children from 16 States and Union Territories. The awards covered bravery, art and culture, sports, science and technology, and environment.",
+"why": "Links the Sikh Gurus, a regular history topic, with a national award for children. The day has been observed since 2022.",
+"url": "https://newsonair.gov.in/president-droupadi-murmu-to-confer-pradhan-mantri-rashtriya-bal-puraskar-on-22-children-today-for-outstanding-achievements-in-diverse-fields/",
+"src": "News On AIR",
+"mcq": {
+"a": 2,
+"e": "Statements 1 and 3 are correct. The Government announced in January 2022 that 26 December would be observed as Veer Baal Diwas in memory of the two younger Sahibzadas. Statement 2 is wrong: they were sons of Guru Gobind Singh, the tenth Sikh Guru. Guru Tegh Bahadur, the ninth Guru, was their grandfather.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "With reference to Veer Baal Diwas, consider the following statements:\n1. It marks the martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh.\n2. They were sons of Guru Tegh Bahadur.\n3. It is observed on 26 December.\nWhich of the statements given above are correct?"
+},
+"r": 1
 }
 ]
