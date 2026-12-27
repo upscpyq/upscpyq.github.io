@@ -2215,6 +2215,28 @@
 "r": 2
 },
 {
+"id": "one-nation-one-time",
+"date": "2026-12-27",
+"s": "sci",
+"title": "One Nation, One Time: Indian Standard Time gets its own legal rules",
+"body": "The government has listed its 2026 reforms in weights and measures. The main one is the Legal Metrology (Indian Standard Time) Rules, 2026, notified on 27 August, which make Indian Standard Time the common reference for legal, administrative, commercial and official work. They take effect 180 days after publication in the Gazette. Atomic clocks now run at five regional laboratories, in Ahmedabad, Bengaluru, Bhubaneswar, Faridabad and Guwahati, set up with CSIR-NPL and ISRO.",
+"why": "CSIR-National Physical Laboratory keeps India's official time. The rules also allow time from NavIC, India's own navigation satellites, so banks, telecom and power grids depend less on foreign signals.",
+"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355636",
+"src": "PIB",
+"mcq": {
+"a": 2,
+"e": "The rules set Indian Standard Time as the common legal, administrative and commercial reference, and CSIR-NPL maintains India's time scale, UTC(NPLI). Statement 3 is wrong because the rules provide for NavIC and other authorised Indian timing sources, to reduce dependence on external ones.",
+"o": [
+"1 only",
+"2 and 3 only",
+"1 and 2 only",
+"1, 2 and 3"
+],
+"q": "Consider the following statements about the Legal Metrology (Indian Standard Time) Rules, 2026:\n1. They make Indian Standard Time the common reference for legal and commercial purposes.\n2. India's reference time scale is maintained by the CSIR-National Physical Laboratory.\n3. They do not permit the use of time signals from NavIC.\n\nWhich of the statements given above are correct?"
+},
+"r": 5
+},
+{
 "id": "veer-baal-diwas-2026",
 "date": "2026-12-26",
 "s": "history",
