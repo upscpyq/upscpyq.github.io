@@ -2170,6 +2170,1179 @@
 "page": "https://commons.wikimedia.org/wiki/File:D_gate_Entrance_of_the_Supreme_Court%2C_New_Delhi.jpg"
 },
 {
+"id": "axiom-4-shukla",
+"date": "2025-07-15",
+"s": "sci",
+"title": "Shubhanshu Shukla returns from the International Space Station",
+"body": "Group Captain Shubhanshu Shukla flew as pilot of Axiom Mission 4. It was launched on 25 June 2025 on a Falcon 9 rocket and came down in the Pacific on 15 July. He spent about 18 days at the station and did experiments for Indian institutions. He was the second Indian in space after Rakesh Sharma in 1984.",
+"why": "The flight gave experience for Gaganyaan. Know the crew countries, the spacecraft and the experiments on microgravity.",
+"url": "https://en.wikipedia.org/wiki/Axiom_Mission_4",
+"src": "Wikipedia",
+"mcq": {
+"a": 1,
+"e": "Peggy Whitson of the United States led the crew, with Shubhanshu Shukla of India, Slawosz Uznanski-Wisniewski of Poland and Tibor Kapu of Hungary.",
+"o": [
+"Japan and Italy",
+"Poland and Hungary",
+"Canada and France",
+"Turkey and Sweden"
+],
+"q": "The crew of Axiom Mission 4 had members from the United States, India and which two other countries?"
+},
+"r": 1
+},
+{
+"id": "deepavali-unesco-2025",
+"date": "2025-12-10",
+"s": "history",
+"title": "Deepavali joins UNESCO's list of intangible heritage",
+"body": "Deepavali became the 16th element from India on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity. The decision came at the 20th session of the UNESCO committee, held at the Red Fort in New Delhi from 8 to 13 December 2025.",
+"why": "UNESCO keeps separate lists for World Heritage Sites and intangible heritage. Do not mix them.",
+"url": "https://www.newsonair.gov.in/unesco-adds-deepavali-to-intangible-cultural-heritage-list",
+"src": "All India Radio News",
+"mcq": {
+"a": 1,
+"e": "Garba of Gujarat was added to the intangible heritage list in 2023. Rani ki Vav, the Moidams and Santiniketan are World Heritage Sites.",
+"o": [
+"Rani ki Vav",
+"Garba of Gujarat",
+"Moidams of Assam",
+"Santiniketan"
+],
+"q": "Which one of the following is on the UNESCO list of Intangible Cultural Heritage, and not on the World Heritage List?"
+},
+"r": 1
+},
+{
+"id": "dweepotsav-2026",
+"date": "2026-12-27",
+"s": "geo",
+"title": "Island tourism festival Dweepotsav opens in Sri Vijaya Puram",
+"body": "The Vice-President opened Dweepotsav 2026, a five day festival in Sri Vijaya Puram, earlier called Port Blair. Tourist arrivals in the Andaman and Nicobar Islands rose from about 2.6 lakh in 2013 to over 8 lakh in 2025. Under Sagarmala 2.0, 18 projects are planned for these islands and Lakshadweep.",
+"why": "Revise the map of the islands: the Ten Degree Channel, renamed islands, Barren Island and the Cellular Jail.",
+"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355638&reg=3&lang=1",
+"src": "PIB",
+"mcq": {
+"a": 0,
+"e": "The Ten Degree Channel lies between Little Andaman and Car Nicobar. The Nine Degree Channel separates Minicoy from the main Lakshadweep group, and the Six Degree Channel lies between Great Nicobar and Sumatra.",
+"o": [
+"Andaman Islands from Nicobar Islands",
+"Minicoy from the rest of Lakshadweep",
+"Great Nicobar from Sumatra",
+"India from Sri Lanka"
+],
+"q": "The Ten Degree Channel separates"
+},
+"r": 3
+},
+{
+"id": "ed-2026-12-22",
+"date": "2026-12-22",
+"kind": "ed",
+"items": [
+{
+"points": [
+"Agriculture is Entry 14 of the State List, yet the Union shapes it through support prices, fertiliser subsidy, trade policy and Central schemes.",
+"The National Commission on Farmers, led by M. S. Swaminathan, had suggested placing agriculture in the Concurrent List.",
+"Those in favour say it would help with a national market, climate risks and common standards.",
+"Those against say soils, crops and water differ widely, and that the change would weaken States.",
+"About 46% of workers depend on agriculture, so any change would touch a very large group.",
+"Moving a subject between the Lists needs a special majority in Parliament and approval by at least half of the State legislatures."
+],
+"refs": [
+{
+"t": "Vajiram and Ravi",
+"url": "https://vajiramandravi.com/current-affairs/daily-editorial-analysis-22-december-2026/"
+}
+],
+"s": "polity",
+"title": "Should agriculture move to the Concurrent List?",
+"url": "https://www.thehindu.com/opinion/op-ed/a-case-forshifting-agricultureto-the-concurrent-list/article71842589.ece",
+"why": "Prelims asks which List holds a subject, and which subjects the 42nd Amendment moved."
+},
+{
+"points": [
+"On 15 December 2026 members of the Sarva Adivasi Samaj entered the premises of the Chhattisgarh Assembly during the winter session.",
+"They want 32% reservation, stronger Gram Sabhas, protection of land and forest rights, and a separate religion entry in the Census.",
+"The High Court had struck down the 2012 notification on reservation in September 2022. The appeal is before the Supreme Court.",
+"Scheduled Tribes formed 30.6% of the population of the State in the 2011 Census.",
+"By 31 August 2026 the State had given about 5.34 lakh titles under the Forest Rights Act, most of them to individuals.",
+"The government has set up a committee of 15 members to look into the demands."
+],
+"refs": [
+{
+"t": "Outlook India",
+"url": "https://www.outlookindia.com/national/chhattisgarh-tribal-protest-32-percent-st-reservation-pesa-act-gram-sabha-forest-land-rights"
+}
+],
+"s": "polity",
+"title": "What Adivasi groups in Chhattisgarh are asking for",
+"why": "PESA, the Fifth Schedule and the Forest Rights Act are among the most repeated topics in Polity."
+},
+{
+"points": [
+"A committee appointed by the Supreme Court gave its report on 30 November 2026. It advised against using a height of 100 metres as the fixed test for an Aravalli hill.",
+"The committee mapped 14,992 landforms. About 94% would fall outside a 100 metre rule.",
+"Most water bodies and many sacred groves would also be left out.",
+"It suggested a statutory authority for the whole landscape, monitoring by satellite and drone, and closure plans for mines.",
+"The Aravallis run from Gujarat through Rajasthan and Haryana to Delhi. They slow the spread of the desert and help recharge groundwater."
+],
+"refs": [
+{
+"t": "Down To Earth",
+"url": "https://www.downtoearth.org.in/forests/100-metre-rule-would-exclude-over-94-per-cent-of-aravalli-landforms-from-definition-of-hills"
+}
+],
+"s": "env",
+"title": "Aravalli hills: how high is a hill?",
+"why": "The range, its highest peak, its rivers and its minerals are standard geography questions."
+},
+{
+"points": [
+"The idea of rights of nature treats a river or a forest as a holder of rights, not only as someone's property.",
+"Ecuador wrote rights of nature into its Constitution in 2008. New Zealand made the Whanganui River a legal person in 2017.",
+"In 2017 the Uttarakhand High Court declared the Ganga and the Yamuna legal persons. The Supreme Court stayed the order.",
+"Practical doubts remain. Who speaks for the river, and who pays when a flood causes damage?",
+"Indian courts otherwise protect nature through Article 21, Article 48A, Article 51A(g) and the public trust doctrine."
+],
+"refs": [
+{
+"t": "EBC blog",
+"url": "https://blog.ebcwebstore.com/rights-of-nature/"
+}
+],
+"s": "env",
+"title": "Can a river have rights?",
+"why": "Environmental principles and the Articles behind them are often asked in pairs."
+}
+],
+"qs": [
+{
+"a": 1,
+"e": "It is Entry 14 of the State List. Agriculture also appears in the Eleventh Schedule for Panchayats, but not only there.",
+"o": [
+"Union List",
+"State List",
+"Concurrent List",
+"Eleventh Schedule only"
+],
+"q": "Agriculture, including agricultural education and research, is placed in the",
+"s": "polity",
+"t": "Centre and States"
+},
+{
+"a": 0,
+"e": "The 42nd Amendment moved education, forests, weights and measures, protection of wild animals and birds, and administration of justice. Agriculture stayed in the State List.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "Which of the following were moved to the Concurrent List by the 42nd Amendment?\n1. Forests\n2. Protection of wild animals and birds\n3. Agriculture\nSelect the correct answer.",
+"s": "polity",
+"t": "Constitutional amendments"
+},
+{
+"a": 0,
+"e": "M. S. Swaminathan chaired the Commission, set up in 2004. The Commission for Agricultural Costs and Prices recommends support prices. The Food Corporation of India buys, stores and moves grain.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. The National Commission on Farmers was chaired by M. S. Swaminathan.\n2. Minimum support prices are recommended by the Food Corporation of India.\nWhich of the statements given above is/are correct?",
+"s": "eco",
+"t": "Agriculture"
+},
+{
+"a": 2,
+"e": "Both are correct. The four States named are covered by the Sixth Schedule. The PESA Act of 1996 extended Part IX to the Fifth Schedule areas, with changes that protect tribal custom.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. The Fifth Schedule deals with the administration of Scheduled Areas in States other than Assam, Meghalaya, Tripura and Mizoram.\n2. PESA extended the Panchayat provisions of the Constitution to the Fifth Schedule areas.\nWhich of the statements given above is/are correct?",
+"s": "polity",
+"t": "Tribal affairs"
+},
+{
+"a": 0,
+"e": "Section 6 gives the Gram Sabha the authority to begin the process, receive claims and pass a resolution. Committees at the sub-division and district level then examine it.",
+"o": [
+"Gram Sabha",
+"District Collector",
+"Divisional Forest Officer",
+"State Tribal Advisory Council"
+],
+"q": "Under the Forest Rights Act, 2006, the process of deciding the nature and extent of forest rights is started by the",
+"s": "polity",
+"t": "Tribal affairs"
+},
+{
+"a": 2,
+"e": "The President declares Scheduled Areas by order, and can change them after consulting the Governor. The Governor has powers over how laws apply in these areas.",
+"o": [
+"Governor",
+"Parliament",
+"President",
+"National Commission for Scheduled Tribes"
+],
+"q": "The power to declare an area as a Scheduled Area under the Fifth Schedule belongs to the",
+"s": "polity",
+"t": "Tribal affairs"
+},
+{
+"a": 2,
+"e": "All three are correct. The Aravallis are old fold mountains worn down over time. Guru Shikhar on Mount Abu is the highest point. The Luni rises near Ajmer and ends in the Rann of Kachchh.",
+"o": [
+"Only one",
+"Only two",
+"All three",
+"None"
+],
+"q": "Consider the following statements:\n1. The Aravallis are among the oldest fold mountains in the world.\n2. Guru Shikhar is their highest peak.\n3. The Luni river rises in the Aravallis near Ajmer.\nHow many of the above statements are correct?",
+"s": "geo",
+"t": "Physical geography"
+},
+{
+"a": 0,
+"e": "The range runs from Gujarat through Rajasthan and Haryana up to Delhi. It does not enter Punjab.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "The Aravalli range passes through which of the following?\n1. Gujarat\n2. Haryana\n3. Punjab\nSelect the correct answer.",
+"s": "geo",
+"t": "Physical geography"
+},
+{
+"a": 1,
+"e": "Ecuador did so in 2008. New Zealand gave legal personality to the Whanganui River by an Act of Parliament in 2017, not through a constitution.",
+"o": [
+"Bolivia",
+"Ecuador",
+"New Zealand",
+"Colombia"
+],
+"q": "The first country to write the rights of nature into its Constitution was",
+"s": "env",
+"t": "Environmental law"
+},
+{
+"a": 0,
+"e": "Article 48A is a Directive Principle and Article 51A(g) is a Fundamental Duty. Both were added by the 42nd Amendment in 1976, so the third statement is wrong.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "Consider the following statements:\n1. The duty of the State to protect the environment is in Article 48A.\n2. The duty of citizens to protect the natural environment is in Article 51A(g).\n3. Both were part of the Constitution when it came into force in 1950.\nWhich of the statements given above are correct?",
+"s": "env",
+"t": "Environmental law"
+}
+]
+},
+{
+"id": "ed-2026-12-23",
+"date": "2026-12-23",
+"kind": "ed",
+"items": [
+{
+"points": [
+"Police and public order are State subjects. The basic law in many States still follows the Police Act of 1861.",
+"In Prakash Singh v. Union of India (2006), the Supreme Court gave directions that States have followed only in part.",
+"They include a State Security Commission, a Police Establishment Board, a Police Complaints Authority and a fixed term of two years for the head of the force.",
+"The judgment also asked for the investigation of crime to be separated from law and order work in larger towns.",
+"At the 61st conference of police chiefs, the Prime Minister asked States to prepare a ten year road map for policing."
+],
+"refs": [
+{
+"t": "PIB",
+"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346286&reg=3&lang=1"
+}
+],
+"s": "polity",
+"title": "Police reform in a democracy",
+"url": "https://www.thehindu.com/opinion/lead/a-democratic-state-needs-a-democratic-police/article71846083.ece",
+"why": "The Prakash Singh directions and the placing of police in the Seventh Schedule are tested directly."
+},
+{
+"points": [
+"The Directorate of Revenue Intelligence says Myanmar, in the Golden Triangle, is the main source of methamphetamine reaching India.",
+"Entry points named in its report for 2025-26 are Zokhawthar in Mizoram, and Moreh and Behiang in Manipur.",
+"The drugs then move through Assam and Nagaland to the rest of India.",
+"The Directorate made 17 methamphetamine seizures in the year, of about 227 kg.",
+"It also found more mephedrone being made in illegal laboratories in Maharashtra and Madhya Pradesh. The problem is therefore not only at the border."
+],
+"refs": [
+{
+"t": "ThePrint",
+"url": "https://theprint.in/india/dri-flags-rise-in-domestic-synthetic-drug-production-as-mephedrone-labs-sprout-across-central-india/3122615/"
+},
+{
+"t": "Assam Tribune",
+"url": "https://assamtribune.com/north-east/golden-triangle-fuels-drug-trafficking-through-northeast-dri-flags-border-routes-1623649"
+}
+],
+"s": "current",
+"title": "Drugs across the Myanmar border",
+"why": "Border towns, the Golden Triangle and Golden Crescent, and the ministry of each agency are useful facts."
+},
+{
+"points": [
+"Coaching has grown because a few entrance tests decide so much, and because school teaching is uneven.",
+"Guidelines of the Ministry of Education from January 2024 say centres should not enrol students below 16 years of age, or make misleading promises of ranks.",
+"Guidelines are not a law. Enforcement depends on the States, and Rajasthan passed its own law in 2025.",
+"In 2025 the Supreme Court issued interim guidelines on the mental health of students, which also cover coaching centres.",
+"The Central Consumer Protection Authority can act against misleading advertisements by coaching centres."
+],
+"refs": [
+{
+"t": "Ministry of Education",
+"url": "https://education.gov.in/sites/upload_files/mhrd/files/document-reports/Guideliens_Coaching_Centres_en.pdf"
+},
+{
+"t": "PRS on the Rajasthan Bill",
+"url": "https://prsindia.org/files/bills_acts/bills_states/rajasthan/2025/Legislative_Brief_Rajasthan_Coaching_Centres_(Control_and_Regulation)_Bill_2025.pdf"
+}
+],
+"s": "polity",
+"title": "Rules for the coaching industry",
+"why": "Education is in the Concurrent List, and consumer law applies to coaching advertisements."
+}
+],
+"qs": [
+{
+"a": 0,
+"e": "Police is Entry 2 of the State List. The CBI draws its powers from the Delhi Special Police Establishment Act, 1946, so the second statement is wrong.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. Police is a subject in the State List.\n2. The Central Bureau of Investigation draws its power to investigate from the Police Act, 1861.\nWhich of the statements given above is/are correct?",
+"s": "polity",
+"t": "Centre and States"
+},
+{
+"a": 3,
+"e": "All three were part of the 2006 directions, along with a minimum term of two years for the Director General of Police and the separation of investigation from law and order.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "Which of the following did the Supreme Court direct in the Prakash Singh case?\n1. A State Security Commission\n2. A Police Establishment Board\n3. A Police Complaints Authority\nSelect the correct answer.",
+"s": "polity",
+"t": "Courts"
+},
+{
+"a": 1,
+"e": "The State is to select from the three senior-most officers empanelled by the Union Public Service Commission, and the officer gets a minimum term of two years.",
+"o": [
+"officers named by the Chief Minister",
+"the three senior-most officers empanelled by the UPSC",
+"officers recommended by the High Court",
+"a list prepared by the National Human Rights Commission"
+],
+"q": "As per the Prakash Singh directions, the Director General of Police of a State should be chosen from",
+"s": "polity",
+"t": "Courts"
+},
+{
+"a": 0,
+"e": "Such deployment is Entry 2A of the Union List. Article 355 places a duty on the Union to protect every State against external aggression and internal disturbance, so the second statement is wrong.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. Deployment of armed forces of the Union in aid of civil power is in the Union List.\n2. The Union has no duty under the Constitution to protect States against internal disturbance.\nWhich of the statements given above is/are correct?",
+"s": "polity",
+"t": "Centre and States"
+},
+{
+"a": 3,
+"e": "Moreh and Behiang are in Manipur and Zokhawthar is in Mizoram, all close to the border with Myanmar.",
+"o": [
+"Bangladesh",
+"Bhutan",
+"China",
+"Myanmar"
+],
+"q": "Moreh, Zokhawthar and Behiang, seen in the news, are places near India's border with",
+"s": "geo",
+"t": "Places in news"
+},
+{
+"a": 1,
+"e": "The Golden Triangle lies where Myanmar, Laos and Thailand meet. Afghanistan, Iran and Pakistan form the Golden Crescent.",
+"o": [
+"Afghanistan, Iran and Pakistan",
+"Myanmar, Laos and Thailand",
+"Myanmar, China and India",
+"Vietnam, Laos and Cambodia"
+],
+"q": "The \"Golden Triangle\", known for the drug trade, covers parts of",
+"s": "current",
+"t": "Internal security"
+},
+{
+"a": 2,
+"e": "Both are correct. The Directorate is under the Central Board of Indirect Taxes and Customs in the Ministry of Finance. The Bureau was set up in 1986 and is under the Ministry of Home Affairs.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. The Directorate of Revenue Intelligence works under the Ministry of Finance.\n2. The Narcotics Control Bureau works under the Ministry of Home Affairs.\nWhich of the statements given above is/are correct?",
+"s": "polity",
+"t": "Internal security"
+},
+{
+"a": 0,
+"e": "Arunachal Pradesh, Nagaland, Manipur and Mizoram border Myanmar. Tripura is almost surrounded by Bangladesh and does not touch Myanmar.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "Which of the following States share a border with Myanmar?\n1. Arunachal Pradesh\n2. Nagaland\n3. Tripura\nSelect the correct answer.",
+"s": "geo",
+"t": "Borders"
+},
+{
+"a": 2,
+"e": "The 42nd Amendment of 1976 moved education, forests, weights and measures, protection of wild animals and birds, and administration of justice to the Concurrent List.",
+"o": [
+"1st Amendment",
+"24th Amendment",
+"42nd Amendment",
+"44th Amendment"
+],
+"q": "Education was moved from the State List to the Concurrent List by the",
+"s": "polity",
+"t": "Centre and States"
+},
+{
+"a": 2,
+"e": "Both are correct. The Authority works under the 2019 Act and can stop unfair trade practices, order recalls and penalise misleading advertisements, including those of coaching centres.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. The Central Consumer Protection Authority was set up under the Consumer Protection Act, 2019.\n2. It can impose penalties for misleading advertisements.\nWhich of the statements given above is/are correct?",
+"s": "polity",
+"t": "Statutory bodies"
+}
+]
+},
+{
+"id": "ed-2026-12-24",
+"date": "2026-12-24",
+"kind": "ed",
+"items": [
+{
+"points": [
+"Output of the core industries grew 4.5% in November 2026, the slowest in six months, after 11.6% in October.",
+"Natural gas, crude oil, fertilisers and cement declined. Steel and iron ore grew.",
+"The index now has nine industries, as iron ore has joined the earlier eight.",
+"Falling output of oil and gas points to a supply problem at home, which raises dependence on imports.",
+"The index comes from the Office of the Economic Adviser in the commerce ministry. The Index of Industrial Production comes from the National Statistics Office."
+],
+"refs": [
+{
+"t": "Deccan Herald",
+"url": "https://www.deccanherald.com/business/key-infra-sectors-output-growth-slows-to-six-month-low-of-45-in-november-4262395"
+}
+],
+"s": "eco",
+"title": "Core sector slowdown: look at supply",
+"why": "Questions often test which industries are in the index, their weights and who publishes it."
+},
+{
+"points": [
+"On 21 December 2026 the Bombay High Court struck down a Maharashtra law of 2014. It had allowed homoeopaths to practise modern medicine after a one-year certificate course in pharmacology.",
+"The Court held that the State had set a standard for medical education. Entry 66 of the Union List leaves that to Parliament.",
+"The State's argument that public health falls in the State List was not accepted.",
+"Registrations to practise homoeopathy itself are not affected.",
+"The shortage of doctors in villages remains. Longer term answers are more seats, better postings and stronger primary health centres."
+],
+"refs": [
+{
+"t": "LiveLaw",
+"url": "https://www.livelaw.in/high-court/bombay-high-court/bombay-high-court-strikes-down-maharashtra-law-allowing-homoeopaths-to-practise-allopathy-after-one-year-certificate-course-563563"
+},
+{
+"t": "Deccan Herald",
+"url": "https://www.deccanherald.com/health/bombay-hc-strikes-down-law-allowing-homeopaths-to-prescribe-modern-medicine-4266133"
+}
+],
+"s": "polity",
+"title": "Who can practise modern medicine?",
+"why": "A clear example of how courts decide between the three Lists of the Seventh Schedule."
+},
+{
+"points": [
+"The Union Budget for 2026-27 puts the fiscal deficit at 4.3% of GDP and the revenue deficit at 1.5%.",
+"The government's liabilities are put at 55.6% of GDP. The aim is to bring them to about 50% by March 2031.",
+"Capital spending is placed at ₹12.2 lakh crore.",
+"Interest payments take about 26% of all spending and about 40% of revenue receipts, which leaves less room for other needs.",
+"If nominal GDP or tax growth falls short, the deficit ratio rises even without extra spending."
+],
+"refs": [
+{
+"t": "PRS Legislative Research",
+"url": "https://prsindia.org/budgets/parliament/union-budget-2026-27-analysis"
+}
+],
+"s": "eco",
+"title": "Keeping the Union Budget on track",
+"url": "https://www.thehindu.com/opinion/lead/the-union-budget-keeping-fiscal-arithmetic-on-track/article71849828.ece",
+"why": "Be clear about fiscal, revenue, effective revenue and primary deficit, and about the FRBM Act."
+},
+{
+"points": [
+"When old areas of a city are rebuilt, owners often gain. Tenants, street vendors and small workshops can lose both home and income.",
+"In Olga Tellis v. Bombay Municipal Corporation (1985), the Supreme Court read the right to livelihood into Article 21.",
+"The Street Vendors Act, 2014 asks for a survey of vendors and for relocation only as a last step.",
+"In Delhi, PM-UDAY gives ownership rights to residents of unauthorised colonies. Its last date has been moved from 31 October 2026 to 31 January 2027.",
+"Land and local government are State subjects, so tenancy and slum laws differ from State to State."
+],
+"refs": [
+{
+"t": "Sarkari Yojana, PM-UDAY date",
+"url": "https://sarkariyojana.com/shorts/delhi-extends-pm-uday-deadline-to-january-31/"
+}
+],
+"s": "eco",
+"title": "Homes, livelihoods and city renewal",
+"url": "https://www.thehindu.com/opinion/op-ed/housing-rights-livelihood-security/article71848693.ece",
+"why": "Joins Article 21, the Twelfth Schedule and urban housing schemes."
+}
+],
+"qs": [
+{
+"a": 2,
+"e": "The Office of the Economic Adviser in the Department for Promotion of Industry and Internal Trade releases it every month. The National Statistics Office releases the Index of Industrial Production.",
+"o": [
+"Reserve Bank of India",
+"National Statistics Office",
+"Office of the Economic Adviser, DPIIT",
+"NITI Aayog"
+],
+"q": "The Index of Core Industries is released by the",
+"s": "eco",
+"t": "Industry"
+},
+{
+"a": 1,
+"e": "The index covers coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity, with iron ore added in the new series. Automobiles are counted in the Index of Industrial Production.",
+"o": [
+"Fertilisers",
+"Automobiles",
+"Electricity",
+"Refinery products"
+],
+"q": "Which one of the following is NOT a part of the Index of Core Industries?",
+"s": "eco",
+"t": "Industry"
+},
+{
+"a": 0,
+"e": "This is Entry 66 of the Union List, so only Parliament can make such a law. Education in general is Entry 25 of the Concurrent List, which is itself subject to Entry 66.",
+"o": [
+"Union List",
+"State List",
+"Concurrent List",
+"Residuary powers"
+],
+"q": "In the Seventh Schedule, \"coordination and determination of standards in institutions for higher education\" is placed in the",
+"s": "polity",
+"t": "Centre and States"
+},
+{
+"a": 2,
+"e": "Both are correct. Public health and sanitation, hospitals and dispensaries is Entry 6 of the State List. High Courts can review laws, and lack of legislative competence is a ground for striking one down.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. Public health and hospitals is a subject in the State List.\n2. A State law made without legislative competence can be struck down by a High Court.\nWhich of the statements given above is/are correct?",
+"s": "polity",
+"t": "Centre and States"
+},
+{
+"a": 0,
+"e": "Primary deficit leaves out interest on past debt from the fiscal deficit, so it shows the borrowing needed for present spending. Revenue deficit minus grants for creating capital assets is the effective revenue deficit.",
+"o": [
+"fiscal deficit minus interest payments",
+"revenue deficit minus grants for capital assets",
+"total spending minus tax revenue",
+"fiscal deficit minus capital expenditure"
+],
+"q": "Primary deficit is equal to",
+"s": "eco",
+"t": "Public finance"
+},
+{
+"a": 0,
+"e": "The first two are correct. Fiscal deficit equals the borrowing requirement, and a smaller GDP raises the ratio. Disinvestment receipts are non-debt capital receipts, not revenue receipts.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "Consider the following statements:\n1. Fiscal deficit shows the total borrowing need of the government.\n2. A fall in nominal GDP growth can raise the ratio of fiscal deficit to GDP even if spending does not change.\n3. Disinvestment receipts are counted as revenue receipts.\nWhich of the statements given above are correct?",
+"s": "eco",
+"t": "Public finance"
+},
+{
+"a": 2,
+"e": "Loans to States create a financial asset for the Union, so they are capital expenditure. Pensions, subsidies and interest are revenue expenditure because they create no asset and reduce no liability.",
+"o": [
+"payment of pensions",
+"food subsidy",
+"loans given to State governments",
+"interest on market loans"
+],
+"q": "Capital expenditure of the government includes",
+"s": "eco",
+"t": "Public finance"
+},
+{
+"a": 1,
+"e": "The Court held that the right to life under Article 21 includes the right to livelihood, in a case on the eviction of pavement dwellers. The 50 per cent limit comes from Indra Sawhney (1992).",
+"o": [
+"the right to property is a Fundamental Right",
+"the right to livelihood is part of the right to life",
+"Parliament cannot amend Fundamental Rights",
+"reservation cannot exceed 50 per cent"
+],
+"q": "Olga Tellis v. Bombay Municipal Corporation (1985) is known for holding that",
+"s": "polity",
+"t": "Fundamental rights"
+},
+{
+"a": 0,
+"e": "Slum improvement and upgradation is one of the 18 subjects of the Twelfth Schedule. This Schedule, for Municipalities, came with the 74th Amendment. The 73rd added the Eleventh Schedule for Panchayats.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. Slum improvement and upgradation is listed in the Twelfth Schedule.\n2. The Twelfth Schedule was added by the 73rd Constitutional Amendment.\nWhich of the statements given above is/are correct?",
+"s": "polity",
+"t": "Urban governance"
+},
+{
+"a": 1,
+"e": "PM-UDAY is the Pradhan Mantri Unauthorised Colonies in Delhi Awas Adhikar Yojana. UDAN deals with regional air links, PM SVANidhi with street vendors, and PM Surya Ghar with rooftop solar.",
+"o": [
+"rooftop solar power for homes",
+"ownership rights for residents of unauthorised colonies in Delhi",
+"regional airports",
+"credit for street vendors"
+],
+"q": "PM-UDAY, seen in the news, is related to",
+"s": "polity",
+"t": "Urban governance"
+}
+]
+},
+{
+"id": "ed-2026-12-25",
+"date": "2026-12-25",
+"kind": "ed",
+"items": [
+{
+"points": [
+"A tiger was found missing from the Vandalur zoo near Chennai on 5 December 2026 and was caught again on 13 December.",
+"The Madras High Court ordered that the animal be taken alive. It will now stay at a rescue centre.",
+"A Central Zoo Authority team asked for a security audit of the zoo.",
+"Zoos in India need recognition from the Central Zoo Authority, a statutory body under the Wild Life (Protection) Act, 1972.",
+"Good preparation means checked enclosures, trained tranquillising teams, practice drills and clear public warnings."
+],
+"refs": [
+{
+"t": "The Week",
+"url": "https://www.theweek.in/news/india/2026/12/13/escaped-vandalur-tiger-recaptured-alive.html"
+},
+{
+"t": "2026 Vandalur Zoo tiger escape",
+"url": "https://en.wikipedia.org/wiki/2026_Vandalur_Zoo_tiger_escape"
+}
+],
+"s": "env",
+"title": "A tiger's escape and the safety of zoos",
+"url": "https://www.thehindu.com/opinion/op-ed/a-tigers-escape-offers-lessons-in-preparedness/article71853689.ece",
+"why": "Know the difference between the Central Zoo Authority, the National Tiger Conservation Authority and the Wildlife Crime Control Bureau."
+},
+{
+"points": [
+"Parliament passed the Constitution (132nd Amendment) Bill in December 2026. After assent on 12 December it became the 107th Amendment Act.",
+"The upper limit of the Lok Sabha rises to 850, and the seats of every State and Union Territory rise by 50%.",
+"The change is linked to one-third reservation of seats for women.",
+"Seats are to be redrawn with older Census figures. Critics worry that the reserved seats of Scheduled Castes and Scheduled Tribes will not match their present population.",
+"A Delimitation Commission draws the boundaries. Its orders have the force of law and cannot be questioned in a court."
+],
+"refs": [
+{
+"t": "The Week",
+"url": "https://www.theweek.in/news/india/2026/12/03/rajya-sabha-passes-landmark-delimitation-bills-177-ayes-to-65-noes.html"
+},
+{
+"t": "Outlook India",
+"url": "https://www.outlookindia.com/national/chhattisgarh-tribal-protest-32-percent-st-reservation-pesa-act-gram-sabha-forest-land-rights"
+}
+],
+"s": "polity",
+"title": "Delimitation and political voice",
+"why": "Articles 81, 82, 170, 329 and 330 to 332 come together here."
+},
+{
+"points": [
+"The Collegium recommends judges for the Supreme Court and the High Courts. For the Supreme Court it consists of the Chief Justice of India and the four senior-most judges.",
+"The Constitution does not mention it. It grew out of the Judges Cases of 1981, 1993 and 1998.",
+"The 99th Amendment and the National Judicial Appointments Commission were struck down in 2015.",
+"The Memorandum of Procedure, which guides appointments, was to be revised after that judgment. The revision is still not final.",
+"On 18 November 2026 the Supreme Court issued notice on a petition by Lok Prahari. It asks for a final Memorandum and for Collegium minutes to come under the Right to Information Act.",
+"Reasons for a choice help public trust. Publishing doubts about a candidate can also harm that person, so the debate is about how much to disclose."
+],
+"refs": [
+{
+"t": "Desi Kaanoon",
+"url": "https://desikaanoon.in/supreme-court-issues-notice-on-plea-seeking-transparency-in-collegium-decisions-and-finalisation-of-judges-appointment-procedure/"
+},
+{
+"t": "Collegium system",
+"url": "https://en.wikipedia.org/wiki/Collegium_system"
+}
+],
+"s": "polity",
+"title": "How open should the Collegium be?",
+"why": "Articles 124, 217 and 222 and the Judges Cases are asked again and again."
+},
+{
+"points": [
+"China controls exports of rare earths and of metals such as gallium and germanium, which are needed for chips, magnets and defence equipment.",
+"On 24 December 2026 the United States and China extended their trade truce to 10 July 2027. China keeps its October 2025 rare earth controls on hold until then.",
+"China has also decided to require export licences for some legged robots.",
+"Mining is only one part of the problem. China leads in separating rare earths and in making permanent magnets, so other countries depend on it even for ore dug elsewhere.",
+"India's answer includes the National Critical Mineral Mission of 2025 and more domestic processing and recycling."
+],
+"refs": [
+{
+"t": "Asia Times",
+"url": "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban"
+}
+],
+"s": "current",
+"title": "China's export controls and supply chains",
+"why": "Critical minerals, their uses and the countries that control them are a favourite area in recent papers."
+}
+],
+"qs": [
+{
+"a": 0,
+"e": "The Central Zoo Authority was created under the Wild Life (Protection) Act, 1972. Section 38H of the Act says no zoo shall be operated without its recognition, so the second statement is wrong.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. The Central Zoo Authority is a statutory body.\n2. A zoo in India can run without the recognition of the Central Zoo Authority.\nWhich of the statements given above is/are correct?",
+"s": "env",
+"t": "Wildlife protection"
+},
+{
+"a": 2,
+"e": "The National Tiger Conservation Authority is a statutory body under the Wild Life (Protection) Act, added in 2006, and approves State tiger conservation plans. The Biodiversity Authority works under the Biological Diversity Act, and the Animal Welfare Board under the law against cruelty to animals.",
+"o": [
+"Wildlife Crime Control Bureau",
+"National Biodiversity Authority",
+"National Tiger Conservation Authority",
+"Animal Welfare Board of India"
+],
+"q": "Which one of the following is chaired by the Union Minister in charge of Environment and approves the tiger conservation plans of States?",
+"s": "env",
+"t": "Wildlife protection"
+},
+{
+"a": 0,
+"e": "Under Article 329 and the Delimitation Act, the orders have the force of law and cannot be challenged in a court. They are laid before the Lok Sabha and the State Assemblies, but these Houses cannot modify them.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. Orders of the Delimitation Commission cannot be called in question in any court.\n2. The orders are laid before the Lok Sabha, which can change them.\nWhich of the statements given above is/are correct?",
+"s": "polity",
+"t": "Parliament"
+},
+{
+"a": 2,
+"e": "Article 368(2) lists the representation of States in Parliament among the matters that need ratification by the legislatures of not less than half of the States, besides the special majority. A joint sitting is not possible for a Constitution Amendment Bill.",
+"o": [
+"a simple majority of both Houses",
+"a special majority of both Houses only",
+"a special majority of both Houses and approval by at least half of the State legislatures",
+"a joint sitting of both Houses"
+],
+"q": "A Bill that changes the representation of States in Parliament needs",
+"s": "polity",
+"t": "Constitutional amendments"
+},
+{
+"a": 1,
+"e": "Article 330 covers the House of the People. Article 332 covers State Assemblies, Article 243D covers Panchayats, and Article 335 deals with claims to services and posts.",
+"o": [
+"Article 243D",
+"Article 330",
+"Article 332",
+"Article 335"
+],
+"q": "Reservation of seats for Scheduled Castes and Scheduled Tribes in the Lok Sabha is provided in",
+"s": "polity",
+"t": "Parliament"
+},
+{
+"a": 1,
+"e": "The word Collegium does not appear in the Constitution. It grew out of Supreme Court judgments, mainly those of 1993 and 1998. The other two statements are correct.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "Consider the following statements:\n1. The Collegium is mentioned in Article 124 of the Constitution.\n2. The Supreme Court Collegium has the Chief Justice of India and the four senior-most judges.\n3. The National Judicial Appointments Commission was struck down in 2015.\nWhich of the statements given above are correct?",
+"s": "polity",
+"t": "Judiciary"
+},
+{
+"a": 1,
+"e": "The Memorandum of Procedure sets the steps followed by the government and the judiciary in appointing judges of the higher courts. The version in use dates from the late 1990s, and its revision has been pending since the 2015 judgment.",
+"o": [
+"the conduct of joint sittings of Parliament",
+"the appointment of judges of the Supreme Court and High Courts",
+"the sharing of river water between States",
+"the audit of public accounts"
+],
+"q": "The \"Memorandum of Procedure\" is a term connected with",
+"s": "polity",
+"t": "Judiciary"
+},
+{
+"a": 1,
+"e": "Gallium goes into compound semiconductors such as gallium nitride and gallium arsenide. Germanium is used in fibre optics and infrared optics. Nuclear fuel rods use uranium or plutonium.",
+"o": [
+"fertilisers and pesticides",
+"semiconductors, optical fibre and infrared devices",
+"nuclear fuel rods",
+"cement and glass wool"
+],
+"q": "Gallium and germanium are important mainly because they are used in",
+"s": "sci",
+"t": "Critical minerals"
+},
+{
+"a": 2,
+"e": "Both are correct. Neodymium is used with iron and boron in strong permanent magnets for motors and wind turbines. Monazite, found in the beach sands of Kerala, Tamil Nadu, Andhra Pradesh and Odisha, holds rare earths and thorium.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. Neodymium is a rare earth element used in permanent magnets.\n2. Monazite sand found on Indian coasts contains rare earths and thorium.\nWhich of the statements given above is/are correct?",
+"s": "sci",
+"t": "Critical minerals"
+},
+{
+"a": 1,
+"e": "The mission covers the full chain, from exploration in India and abroad to mining, beneficiation, processing and recovery from used products. Crude oil reserves are handled separately by Indian Strategic Petroleum Reserves Limited.",
+"o": [
+"exploration only",
+"exploration, mining, processing and recycling",
+"coal gasification only",
+"import of crude oil for strategic reserves"
+],
+"q": "The National Critical Mineral Mission, approved in 2025, covers",
+"s": "eco",
+"t": "Critical minerals"
+}
+]
+},
+{
+"id": "ed-2026-12-26",
+"date": "2026-12-26",
+"kind": "ed",
+"items": [
+{
+"points": [
+"The Line of Actual Control (LAC) separates areas held by India and China. It has never been marked on the ground, and the two sides differ on where it runs.",
+"It touches Ladakh, Himachal Pradesh, Uttarakhand, Sikkim and Arunachal Pradesh.",
+"The Arunachal Frontier Highway (NH-913) is about 1,748 km long. It is planned from Bomdila to Vijaynagar, close to the McMahon Line, with completion aimed at March 2029.",
+"The Border Roads Organisation, set up on 7 May 1960 and now under the Ministry of Defence, builds most roads in these areas.",
+"The Vibrant Villages Programme supports roads, homes and livelihoods in border villages, so that people do not leave them.",
+"Roads need to be weighed against landslide risk, forest loss and the short working season in the Himalaya."
+],
+"refs": [
+{
+"t": "NH-913",
+"url": "https://en.wikipedia.org/wiki/Arunachal_Frontier_Highway"
+},
+{
+"t": "Mann Ki Baat on border villages, PIB",
+"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355621&reg=3&lang=1"
+}
+],
+"s": "geo",
+"title": "Roads and readiness along the Line of Actual Control",
+"url": "https://www.thehindu.com/opinion/lead/the-road-ahead-for-india-along-the-lac/article71857107.ece",
+"why": "Border States, passes, the bodies that build roads and the alignment of new highways are regular map and statement questions."
+},
+{
+"points": [
+"A carbon border tax puts a charge on imports according to the emissions released while making them. The United Kingdom starts its own from 1 January 2027.",
+"It covers aluminium, cement, fertiliser, hydrogen, and iron and steel.",
+"The aim is to stop carbon leakage, where factories shift to countries with weaker climate rules.",
+"The United Kingdom has accepted India's Carbon Credit Trading Scheme as a carbon pricing system. A carbon price already paid in India can therefore lower the charge.",
+"Developing countries raise the principle of common but differentiated responsibilities, because rich countries caused most of the past emissions.",
+"Small exporters face the extra cost of measuring, verifying and reporting emissions."
+],
+"refs": [
+{
+"t": "ETV Bharat",
+"url": "https://www.etvbharat.com/en/business/uk-recognises-india-carbon-credit-scheme-under-its-carbon-tax-mechanism-official-enn26090707958"
+},
+{
+"t": "UK Government",
+"url": "https://gov.uk/government/consultations/draft-legislation-carbon-border-adjustment-mechanism/carbon-border-adjustment-mechanism-cbam-policy-update"
+}
+],
+"s": "env",
+"title": "The United Kingdom's carbon border tax and fairness",
+"url": "https://www.thehindu.com/opinion/op-ed/the-equity-question-in-the-uks-carbon-taxation/article71857143.ece",
+"why": "Expect questions that mix carbon border taxes, carbon markets, the Paris Agreement and the climate principles of the UNFCCC."
+},
+{
+"points": [
+"A truck driver was shot dead by the police in Nadia, West Bengal, on 25 December. Reports count seven such deaths in the State since July 2026.",
+"His family has disputed the police account. A petition in the Calcutta High Court asks for an impartial probe, and a complaint has gone to the National Human Rights Commission.",
+"Section 196 of the Bharatiya Nagarik Suraksha Sanhita provides for an inquiry by a magistrate when a person dies in police custody.",
+"In PUCL v. State of Maharashtra (2014), the Supreme Court laid down a 16 point procedure for deaths in police encounters, including an FIR and an independent investigation.",
+"Article 21 allows life to be taken away only by a procedure established by law. Punishment is for courts to decide, not for the police."
+],
+"refs": [
+{
+"t": "National Herald",
+"url": "https://www.nationalheraldindia.com/national/bengal-transport-strike-over-rubel-sheikhs-encounter-death-hc-nhrc-complaints-filed"
+}
+],
+"s": "polity",
+"title": "Deaths in police firing and the duty to inquire",
+"why": "Links Article 21, Article 22, the writ powers of High Courts and the role of the human rights commissions."
+},
+{
+"points": [
+"The Ganga Water Treaty of 12 December 1996 ended on 12 December 2026 without a renewal.",
+"It shared the dry season flow at Farakka from 1 January to 31 May, in periods of ten days.",
+"Former Prime Minister Sheikh Hasina has been in India since August 2024. Dhaka has asked for her return, and news of her plan to go back has raised tension.",
+"The two countries share 54 rivers and a land border of about 4,096 km, the longest that India has with any neighbour.",
+"The land boundary question was settled through the 100th Constitutional Amendment in 2015, which allowed the exchange of enclaves."
+],
+"refs": [
+{
+"t": "Adda247",
+"url": "https://currentaffairs.adda247.com/india-bangladesh-ganga-water-treaty-expires-after-30-years/"
+},
+{
+"t": "Tribune",
+"url": "https://www.tribuneindia.com/news/india/11-member-bangladesh-team-arrives-today-for-ganga-water-treaty-meeting"
+}
+],
+"s": "current",
+"title": "India and Bangladesh: a relationship under strain",
+"why": "Rivers shared with Bangladesh, border States and the treaties between the two countries are asked often."
+}
+],
+"qs": [
+{
+"a": 0,
+"e": "The highway, NH-913, is planned from Bomdila to Vijaynagar in Arunachal Pradesh, close to the McMahon Line. The Border Roads Organisation is under the Ministry of Defence, so the second statement is wrong.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. The Arunachal Frontier Highway is planned to run from Bomdila to Vijaynagar.\n2. The Border Roads Organisation works under the Ministry of Home Affairs.\nWhich of the statements given above is/are correct?",
+"s": "geo",
+"t": "Borders"
+},
+{
+"a": 2,
+"e": "Ladakh, Himachal Pradesh, Uttarakhand, Sikkim and Arunachal Pradesh border China. Assam and West Bengal border Bhutan and Bangladesh, and Nagaland borders Myanmar.",
+"o": [
+"Ladakh, Uttarakhand, Assam, Sikkim",
+"Himachal Pradesh, Sikkim, Nagaland, Ladakh",
+"Ladakh, Himachal Pradesh, Uttarakhand, Sikkim",
+"Sikkim, Arunachal Pradesh, West Bengal, Uttarakhand"
+],
+"q": "Which one of the following groups contains only States and Union Territories that share a land border with China?",
+"s": "geo",
+"t": "Borders"
+},
+{
+"a": 0,
+"e": "The charge begins on 1 January 2027 and covers aluminium, cement, fertiliser, hydrogen, and iron and steel. Relief is available for a recognised carbon price already paid abroad, and India's Carbon Credit Trading Scheme has been accepted for this, so the third statement is wrong.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "Consider the following statements:\n1. The United Kingdom's carbon border adjustment mechanism is to apply from 2027.\n2. It covers imports of iron and steel, aluminium and cement.\n3. A carbon price paid in the country of origin cannot be taken into account.\nWhich of the statements given above are correct?",
+"s": "env",
+"t": "Climate change"
+},
+{
+"a": 1,
+"e": "Carbon leakage happens when strict climate rules in one country push production, and its emissions, to another country with weaker rules. Carbon border taxes are meant to reduce this. The other options describe physical releases of carbon.",
+"o": [
+"the escape of carbon dioxide from underground storage",
+"the movement of production to places with weaker climate rules",
+"the loss of soil carbon after deforestation",
+"the release of methane from thawing permafrost"
+],
+"q": "The term \"carbon leakage\" best describes",
+"s": "env",
+"t": "Climate change"
+},
+{
+"a": 3,
+"e": "The UNFCCC says countries should protect the climate system according to their common but differentiated responsibilities and respective capabilities. Ramsar deals with wetlands, CITES with trade in endangered species, and the Montreal Convention of 1999 with air carriage.",
+"o": [
+"Montreal Convention, 1999",
+"Ramsar Convention, 1971",
+"CITES, 1973",
+"UN Framework Convention on Climate Change, 1992"
+],
+"q": "The principle of \"common but differentiated responsibilities\" is found in the text of the",
+"s": "env",
+"t": "Climate change"
+},
+{
+"a": 0,
+"e": "Article 22(2) sets the 24 hour limit, leaving out travel time. Article 21 uses the word \"person\", so its protection covers citizens and foreigners alike.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. An arrested person must be produced before the nearest magistrate within 24 hours, excluding the time of the journey.\n2. Article 21 protects citizens but not foreigners.\nWhich of the statements given above is/are correct?",
+"s": "polity",
+"t": "Fundamental rights"
+},
+{
+"a": 2,
+"e": "The 2014 judgment gave 16 guidelines for encounters that cause death or grave injury, including an FIR, an independent investigation and a magisterial inquiry. The phone tapping judgment, also brought by PUCL, was given in 1996.",
+"o": [
+"preventive detention",
+"phone tapping",
+"death in police encounters",
+"sedition"
+],
+"q": "In PUCL v. State of Maharashtra (2014), the Supreme Court laid down a procedure to be followed in cases of",
+"s": "polity",
+"t": "Courts"
+},
+{
+"a": 1,
+"e": "The Commission was set up under the Protection of Human Rights Act, 1993, so it is statutory. Article 226 lets High Courts issue writs for Fundamental Rights and \"for any other purpose\", which is wider than Article 32.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements:\n1. The National Human Rights Commission is a constitutional body.\n2. A High Court can issue writs for purposes other than the enforcement of Fundamental Rights.\nWhich of the statements given above is/are correct?",
+"s": "polity",
+"t": "Statutory bodies"
+},
+{
+"a": 0,
+"e": "The treaty shared the flow at Farakka in West Bengal during the dry season from 1 January to 31 May. The Hardinge Bridge is in Bangladesh, where the flow was also measured.",
+"o": [
+"Farakka",
+"Haridwar",
+"Kanpur",
+"Hardinge Bridge in India"
+],
+"q": "The Ganga Water Treaty of 1996 dealt with the sharing of the river's flow at",
+"s": "current",
+"t": "Neighbourhood"
+},
+{
+"a": 2,
+"e": "All three are correct. India and Bangladesh share a border of about 4,096 km. West Bengal, Assam, Meghalaya, Tripura and Mizoram touch it. The 100th Amendment of 2015 gave effect to the Land Boundary Agreement and the exchange of enclaves.",
+"o": [
+"Only one",
+"Only two",
+"All three",
+"None"
+],
+"q": "Consider the following statements:\n1. Bangladesh shares its longest land border with India.\n2. Mizoram and Tripura both share a border with Bangladesh.\n3. The exchange of enclaves with Bangladesh was given effect by the 100th Constitutional Amendment.\nHow many of the above statements are correct?",
+"s": "current",
+"t": "Neighbourhood"
+}
+]
+},
+{
+"id": "india-uk-ceta",
+"date": "2026-07-15",
+"s": "current",
+"title": "India and UK trade agreement comes into force",
+"body": "The Comprehensive Economic and Trade Agreement was signed on 24 July 2025 and came into force on 15 July 2026. It cuts tariffs on goods and covers services and investment. Indian staff sent to the United Kingdom for up to three years do not have to pay into its social insurance.",
+"why": "Separate three things: an agreement being concluded, signed and coming into force. Compare it with the pacts with the EFTA and the EU.",
+"url": "https://www.hlc.com/en/publications/uk-and-india-free-trade-agreement-enters-into-force",
+"src": "HLC",
+"mcq": {
+"a": 1,
+"e": "A tariff is a customs duty on imported, or sometimes exported, goods. A limit on quantity is a quota, a payment to exporters is a subsidy, and a full ban is an embargo.",
+"o": [
+"a limit on the quantity of imports",
+"a tax on goods crossing a customs border",
+"a payment to exporters by their government",
+"a ban on imports from one country"
+],
+"q": "A tariff in the context of trade agreements is"
+},
+"r": 2
+},
+{
 "id": "interpol-silver-notice",
 "date": "2026-12-01",
 "s": "current",
@@ -2188,6 +3361,73 @@
 "All four"
 ],
 "q": "Consider the following pairs of INTERPOL notice and its purpose:\n1. Silver Notice : Tracing assets linked to crime\n2. Yellow Notice : Warning about a dangerous person\n3. Black Notice : Information on unidentified bodies\n4. Blue Notice : Additional information about a person in a criminal investigation\nHow many of the pairs given above are correctly matched?"
+},
+"r": 1
+},
+{
+"id": "lakshadweep-planning-rules",
+"date": "2026-12-22",
+"s": "polity",
+"title": "Lakshadweep protests over cargo limits and new planning rules",
+"body": "Protests have spread to Andrott, Kadmat and Agatti over limits on ships carrying material for private construction. They follow the Lakshadweep Town and Country Planning and Development Regulation, 2026, notified in late November. Residents speak of shortages, which the administration denies.",
+"why": "Article 240 lets the President make regulations for some Union Territories, including Lakshadweep.",
+"url": "https://www.businesstoday.in/india/story/cargo-curbs-shortage-of-food-protests-erupt-in-lakshadweep-heres-whats-happening-574989-2026-12-22",
+"src": "Business Today",
+"mcq": {
+"a": 2,
+"e": "Article 240 covers Union Territories such as the Andaman and Nicobar Islands and Lakshadweep. Such a regulation has the same force as an Act of Parliament. Tribal areas of Assam come under the Sixth Schedule.",
+"o": [
+"all States under the Fifth Schedule",
+"Delhi only",
+"certain Union Territories, including Lakshadweep",
+"the tribal areas of Assam"
+],
+"q": "Under Article 240 of the Constitution, the President can make regulations for the peace, progress and good government of"
+},
+"r": 1
+},
+{
+"id": "llmjacking-2026",
+"date": "2026-12-26",
+"s": "sci",
+"title": "LLMjacking: stolen keys used to run AI at the cost of others",
+"body": "In LLMjacking, attackers steal API keys or cloud passwords and run large language models on the account of the victim. A software firm in Mumbai saw its monthly cloud bill rise from about ₹1 lakh to ₹3.15 crore. Spending limits and short-lived keys lower the risk.",
+"why": "New cyber terms are asked by meaning. Keep a list: phishing, ransomware, zero-day, botnet, deepfake and now LLMjacking.",
+"url": "https://vajiramandravi.com/current-affairs/llmjacking-explained/",
+"src": "Vajiram and Ravi",
+"mcq": {
+"a": 1,
+"e": "LLMjacking means misusing stolen API keys or cloud credentials to run large language models, so that the victim gets the bill. Fake videos are deepfakes, and flooding a site with traffic is a denial of service attack.",
+"o": [
+"training an AI model on copied books",
+"using stolen credentials to run AI models at the cost of the victim",
+"making fake videos of a person with AI",
+"blocking a website with false traffic"
+],
+"q": "The term \"LLMjacking\" refers to"
+},
+"hindu": "2026-12-26",
+"r": 1
+},
+{
+"id": "maratha-forts-whs",
+"date": "2025-07-11",
+"s": "history",
+"title": "Twelve Maratha forts become a World Heritage Site",
+"body": "The Maratha Military Landscapes of India entered the UNESCO World Heritage List at the 47th session of the committee in July 2025. The site has 12 forts. Eleven are in Maharashtra, among them Raigad, Pratapgad and Sindhudurg, and Gingee is in Tamil Nadu. It was the 44th site from India.",
+"why": "Match forts with their setting: hill, coast or island. Gingee outside Maharashtra is a likely trap.",
+"url": "https://en.wikipedia.org/wiki/Maratha_Military_Landscapes_of_India",
+"src": "Wikipedia",
+"mcq": {
+"a": 3,
+"e": "Gingee Fort is in Villupuram district of Tamil Nadu. The other eleven forts of the site, including Salher, Panhala and Vijaydurg, are in Maharashtra.",
+"o": [
+"Salher",
+"Panhala",
+"Vijaydurg",
+"Gingee"
+],
+"q": "Which one of the following forts in the \"Maratha Military Landscapes of India\" is outside Maharashtra?"
 },
 "r": 1
 },
@@ -2255,6 +3495,28 @@
 "1, 2 and 3"
 ],
 "q": "With reference to Veer Baal Diwas, consider the following statements:\n1. It marks the martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh.\n2. They were sons of Guru Tegh Bahadur.\n3. It is observed on 26 December.\nWhich of the statements given above are correct?"
+},
+"r": 1
+},
+{
+"id": "world-bank-poverty-2026",
+"date": "2026-10-30",
+"s": "eco",
+"title": "World Bank: extreme poverty in India down to 2.6%",
+"body": "The India Poverty and Equity Brief of October 2026 says the share of people living below $3 a day fell from 27.1% in 2011 to 2.6% in 2023. At the higher line of $4.20 a day, poverty fell from 57.7% to 16.1%. About 49.6 crore people rose above this second line.",
+"why": "Learn the World Bank lines and the Indian committees on poverty: Lakdawala, Tendulkar and Rangarajan.",
+"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355616&reg=3&lang=1",
+"src": "PIB",
+"mcq": {
+"a": 2,
+"e": "The World Bank raised the line from $2.15 to $3.00 a day in June 2025, using 2021 purchasing power parities. The $4.20 line is used for lower middle income countries.",
+"o": [
+"$1.90 a day",
+"$2.15 a day",
+"$3.00 a day",
+"$4.20 a day"
+],
+"q": "The international line of extreme poverty now used by the World Bank is"
 },
 "r": 1
 }
