@@ -2215,7 +2215,37 @@
 ],
 "q": "Consider the following statements about World Braille Day:\n1. It is observed every year on 4 January, the birthday of Louis Braille.\n2. The date was chosen by a resolution of the UN General Assembly.\nWhich of the statements given above is/are correct?"
 },
-"r": 1
+"r": 1,
+"img": "img/a00bbb8d168ce64c5459a33eed23eb4d.jpg",
+"alt": "Fingers reading a page in Braille",
+"credit": "antonioxalonso, CC BY 2.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:A_person_reading_a_braille_book.jpg"
+},
+{
+"id": "chief-secretaries-conference-6",
+"date": "2026-12-27",
+"s": "polity",
+"title": "Sixth National Conference of Chief Secretaries held in New Delhi",
+"body": "The Prime Minister chaired the sixth National Conference of Chief Secretaries on 26 and 27 December. Its four themes were developed States for a developed India by 2047, mining for growth and stronger State finances, technology in governance, and faster linear infrastructure projects. Sessions also covered free trade agreements, piped gas and the misuse of fertilisers.",
+"why": "The conference is an example of cooperative federalism. The first one was held in Dharamshala in June 2022.",
+"url": "https://www.deccanherald.com/india/pm-modi-to-chair-national-conference-of-chief-secretaries-on-december-26-27-4267335",
+"src": "Deccan Herald",
+"mcq": {
+"a": 1,
+"e": "Article 263 is about the Inter-State Council. The conference of Chief Secretaries is a meeting called by the Union Government and has no place in the Constitution.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements about the National Conference of Chief Secretaries:\n1. It is a body set up by the Constitution under Article 263.\n2. Its first edition was held in Dharamshala in 2022.\nWhich of the statements given above is/are correct?"
+},
+"r": 1,
+"img": "img/economic-survey-2026.jpg",
+"alt": "North Block of the Secretariat in New Delhi",
+"credit": "juggadery, CC BY-SA 2.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Delhi_Rajpath_7_-_Secretariat_North_Block_(27911309647).jpg"
 },
 {
 "id": "deepavali-unesco-2025",
@@ -3551,7 +3581,11 @@
 ],
 "q": "Consider the following statements about the Legal Metrology (Indian Standard Time) Rules, 2026:\n1. They make Indian Standard Time the common reference for legal and commercial purposes.\n2. India's reference time scale is maintained by the CSIR-National Physical Laboratory.\n3. They do not permit the use of time signals from NavIC.\n\nWhich of the statements given above are correct?"
 },
-"r": 5
+"r": 5,
+"img": "img/8a27801d7e6c6ff733ea810202e96c03.jpg",
+"alt": "Scientists with a caesium atomic clock at the NIST laboratory in the United States",
+"credit": "National Institute of Standards and Technology, public domain, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:NIST-F2_cesium_fountain_atomic_clock.jpg"
 },
 {
 "id": "onoe-jpc-extension",
