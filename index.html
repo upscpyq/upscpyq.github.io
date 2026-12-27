@@ -575,8 +575,8 @@ const boot=async d=>{if(d?.S){S=d.S;F={...F0,...d.F}}if(d?.feedN){feedN=d.feedN;
   // the website reads the time (and any newer news) from its repository, so an hourly check needs no new website build
   const fresh=async()=>{fresh.t=Date.now();for(const u of WEB?['status.json',RAW+'status.json']:['status.json'])await get(u).then(s=>{stat0=Math.max(stat0,+s.at||0)}).catch(()=>{});
     if(WEB&&fresh.n++)await get('feed.json').then(a=>{if(a.length>=feed0.length)feed0=a}).catch(()=>{});index();showUp();if(fresh.n>1)soft()};fresh.n=0;
-  if(WEB){const ver=async()=>{ver.t=Date.now();return(await fetch('./',{method:'HEAD',cache:'no-cache'}).catch(()=>null))?.headers.get('etag')};const was=ver();
-    document.addEventListener('visibilitychange',async()=>{if(document.hidden)return;if(Date.now()-ver.t>6e4){const a=await was,b=await ver();if(a&&b&&a!==b&&!S&&!typing()&&!document.fullscreenElement){location.reload();return}}if(Date.now()-fresh.t>6e5)fresh()})}
+  if(WEB){let seen=Date.now();const mine=[...document.querySelectorAll('style,script[type=module]')].map(x=>x.textContent);
+    document.addEventListener('visibilitychange',async()=>{if(document.hidden)return;if(Date.now()-seen>12e4){seen=Date.now();const t=await fetch('./',{cache:'no-cache'}).then(r=>r.ok?r.text():'').catch(()=>'');if(t.includes('</html>')&&!mine.every(x=>t.includes(x))&&!S&&!typing()&&!document.fullscreenElement){location.reload();return}}if(Date.now()-fresh.t>6e5)fresh()})}
   index();adopt();render();fresh();connect().catch(()=>{})};
 const hot=window.claude?.hot;hot?.ready?hot.ready(boot):boot(hot?.data);
 </script></body></html>
