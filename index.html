@@ -312,7 +312,7 @@ const edAdd={open:false,date:'',text:''};
 function edView(){const days=edDays();if(!days.includes(edDay))edDay=days[0]||'';const l=eds.filter(d=>d.date===edDay),qs=edDayQs();
   if(!days.length)return `<div class="card mut">No editorials yet. The next ones appear here by themselves.</div>${edForm()}`;
   return `<div class="edh"><label>Date<select id="ed-day">${opts(days.map(d=>[d,edLong(d)]),edDay)}</select></label><button class="go" data-a="edtest">Attempt ${qs.length} questions as a test</button></div>
-  <p class="mut edn">Key points on the topics covered in The Hindu's opinion pages, written from open sources. For the author's own argument, read the original.</p>
+  <p class="mut edn">Key points on the topics covered in The Hindu's opinion pages. For the author's own argument, read the original.</p>
   ${l.flatMap(d=>d.items.map(x=>edCard(x,d))).join('')}<h2 class="edq">Questions on these topics</h2>${qs.map(feedQuiz).join('')}${edForm()}`}
 const edDraw=m=>{edMsg=m;const n=$('#edadd');if(n)n.outerHTML=edForm();else if(m&&!edBusy)say(m)};
 async function edMake(){if(edBusy||!sample)return;edAdd.date=$('#ed-date').value||day();edAdd.text=$('#ed-text').value.trim();edAdd.open=true;
