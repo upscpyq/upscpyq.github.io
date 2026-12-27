@@ -2189,7 +2189,11 @@
 ],
 "q": "The crew of Axiom Mission 4 had members from the United States, India and which two other countries?"
 },
-"r": 1
+"r": 1,
+"img": "img/2d1d92db146d22a82f27c7d5e39a1bfa.jpg",
+"alt": "Shubhanshu Shukla on the International Space Station with the Indian flag",
+"credit": "NASA Johnson Space Center, public domain, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Axiom_Mission_4_Mission_Specialist_Shubhanshu_Shukla_poses_for_a_portrait_(iss073e0252429).jpg"
 },
 {
 "id": "deepavali-unesco-2025",
@@ -2211,7 +2215,11 @@
 ],
 "q": "Which one of the following is on the UNESCO list of Intangible Cultural Heritage, and not on the World Heritage List?"
 },
-"r": 1
+"r": 1,
+"img": "img/959da75b2c4e8c60a1425bb55798f7fe.jpg",
+"alt": "Lighted diyas for Diwali",
+"credit": "humdingor, CC BY-SA 2.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Diwali_Diyas_Lamps.jpg"
 },
 {
 "id": "dweepotsav-2026",
@@ -3340,7 +3348,11 @@
 ],
 "q": "A tariff in the context of trade agreements is"
 },
-"r": 2
+"r": 2,
+"img": "img/sagarmala-2.jpg",
+"alt": "Container cranes at Jawaharlal Nehru Port",
+"credit": "Event Horizon 299792, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Port_(JNPT).jpg"
 },
 {
 "id": "interpol-silver-notice",
@@ -3384,7 +3396,11 @@
 ],
 "q": "Under Article 240 of the Constitution, the President can make regulations for the peace, progress and good government of"
 },
-"r": 1
+"r": 1,
+"img": "img/b7ebf55e81e88ce6c259bac5885ef9fe.jpg",
+"alt": "Sunset at Kavaratti Island in Lakshadweep",
+"credit": "The.chhayachitrakar, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Kavaratti_Island,_Lakshadweep,_India_20160324-_DSC1618.jpg"
 },
 {
 "id": "llmjacking-2026",
@@ -3429,7 +3445,38 @@
 ],
 "q": "Which one of the following forts in the \"Maratha Military Landscapes of India\" is outside Maharashtra?"
 },
-"r": 1
+"r": 1,
+"img": "img/90b3f57ee3ddbe0f48487555cac1ccd8.jpg",
+"alt": "Entrance gate of Raigad Fort in Maharashtra",
+"credit": "Yash ahire77, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Entrance_of_Raigad_Fort,_Raigad_district,_Maharashtra,_India_(2018).jpg"
+},
+{
+"id": "meghalaya-rat-hole-blast",
+"date": "2026-12-25",
+"s": "env",
+"title": "Blast at an illegal rat-hole coal mine in Meghalaya",
+"body": "At least eight workers from Assam died in an explosion on 24 December in an illegal coal mine near Thangsko village in East Jaintia Hills. Others were feared trapped. The National Green Tribunal banned rat-hole mining in Meghalaya in April 2014, but the practice goes on. About 33 workers were killed in the same area in February 2026.",
+"why": "Rat-hole mining links environment, disaster management and the Sixth Schedule. Know who banned it and why.",
+"url": "https://www.theweek.in/news/india/2026/12/25/illegal-rat-hole-mining-disaster-meghalaya.amp.html",
+"src": "The Week",
+"mcq": {
+"a": 2,
+"e": "The name comes from the narrow tunnels. The Tribunal banned the practice in April 2014 because it is unsafe and pollutes water.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements about rat-hole mining in Meghalaya:\n1. Miners dig narrow tunnels, just large enough for a person, to reach thin seams of coal.\n2. The National Green Tribunal banned it in 2014.\nWhich of the statements given above is/are correct?"
+},
+"hindu": "2026-12-26",
+"r": 1,
+"img": "img/53bfa78735f4cd711997108fd1ae5acb.jpg",
+"alt": "Hills of Meghalaya",
+"credit": "ঈশান জ্যোতি বৰা, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Meghalaya_Hills.jpg"
 },
 {
 "id": "odisha-ucc-law-commission",
@@ -3475,6 +3522,33 @@
 "q": "Consider the following statements about the Legal Metrology (Indian Standard Time) Rules, 2026:\n1. They make Indian Standard Time the common reference for legal and commercial purposes.\n2. India's reference time scale is maintained by the CSIR-National Physical Laboratory.\n3. They do not permit the use of time signals from NavIC.\n\nWhich of the statements given above are correct?"
 },
 "r": 5
+},
+{
+"id": "onoe-jpc-extension",
+"date": "2026-12-26",
+"s": "polity",
+"title": "Panel on simultaneous elections seeks time till the end of the Budget Session",
+"body": "The Joint Committee of Parliament on simultaneous elections wants to give its report by the last day of the Budget Session of 2027. It is studying the Constitution (129th Amendment) Bill, 2024 and the Union Territories Laws (Amendment) Bill, 2024. The motion was listed for the Lok Sabha on Monday. P. P. Chaudhary heads the committee, which has held 25 meetings since January 2025.",
+"why": "A joint committee, the 129th Amendment Bill and the idea of simultaneous polls are all likely Prelims topics.",
+"url": "https://www.deccanherald.com/india/onoe-higher-education-bills-may-miss-budget-session-as-jpcs-seek-extension-4267645",
+"src": "Deccan Herald",
+"mcq": {
+"a": 0,
+"e": "The Bill proposes simultaneous elections to the Lok Sabha and the State Assemblies. The removal of jailed Ministers is in the 130th Amendment Bill, 2025.",
+"o": [
+"Holding the elections to the Lok Sabha and the State Assemblies together",
+"Reserving seats for women in the Lok Sabha",
+"Removing a Minister who is in jail for 30 days",
+"Setting up one regulator for higher education"
+],
+"q": "The Constitution (129th Amendment) Bill, 2024 is about which of the following?"
+},
+"hindu": "2026-12-26",
+"r": 1,
+"img": "img/delimitation-132nd.jpg",
+"alt": "The new Lok Sabha chamber in the Parliament building",
+"credit": "Ministry of Parliamentary Affairs, GODL-India, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg"
 },
 {
 "id": "veer-baal-diwas-2026",
