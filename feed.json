@@ -3489,6 +3489,223 @@
 ]
 },
 {
+"id": "ed-2026-12-28",
+"date": "2026-12-28",
+"kind": "ed",
+"items": [
+{
+"points": [
+"The Chinakuri colliery disaster at Kulti on 13 December killed at least 50 workers.",
+"Early findings point to a build-up of methane.",
+"The Directorate General of Mines Safety, under the Labour Ministry, enforces safety law in mines.",
+"Part of the Srisailam Left Bank Canal tunnel in Telangana collapsed in February 2025, trapping workers.",
+"The National Green Tribunal banned rat-hole mining in Meghalaya in 2014."
+],
+"refs": [
+{
+"t": "Kulti coal mine disaster",
+"url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+},
+{
+"t": "Telangana tunnel collapse",
+"url": "https://en.wikipedia.org/wiki/Telangana_tunnel_collapse"
+},
+{
+"t": "Rat-hole mining",
+"url": "https://en.wikipedia.org/wiki/Rat-hole_mining"
+}
+],
+"s": "current",
+"title": "Making mines and tunnels safer",
+"why": "Mine safety links labour law, disaster response and the environment."
+},
+{
+"points": [
+"India and the US announced a framework for an interim trade agreement in February 2026.",
+"The WTO's most favoured nation rule, in Article I of GATT, says a benefit given to one member should go to all members.",
+"Article XXIV of GATT allows free trade areas if they cover substantially all the trade between the partners.",
+"Developing countries also get some flexibility under the Enabling Clause of 1979."
+],
+"refs": [
+{
+"t": "Framework for an interim agreement",
+"url": "https://www.newsonair.gov.in/india-and-us-issue-joint-statement-announcing-framework-for-an-interim-trade-agreement"
+}
+],
+"s": "eco",
+"title": "Trade deal with the US and the WTO rules",
+"why": "WTO principles and trade agreement types are standard Prelims topics."
+},
+{
+"points": [
+"A draft consultation paper from the IT Ministry proposes three levels of online safety.",
+"Features such as endless scrolling and automatic playing of videos can keep users hooked.",
+"The Digital Personal Data Protection Act, 2023 treats anyone under 18 as a child.",
+"The Act requires verifiable consent of a parent before a child's data is processed."
+],
+"refs": [
+{
+"t": "Online safety consultation paper",
+"url": "https://egov.eletsonline.com/2026/12/meity-online-safety-consultation-paper/"
+}
+],
+"s": "sci",
+"title": "Designing online platforms that are safer for children",
+"why": "Data protection and online safety rules are frequent current topics."
+},
+{
+"points": [
+"The command area is the land that an irrigation project can water.",
+"Canal water is often lost on the way and does not reach tail-end farms.",
+"The Cabinet approved the Modernisation of Command Area Development and Water Management scheme with 1,600 crore rupees for 2025-26, as part of PM Krishi Sinchayee Yojana.",
+"It supports underground pressurised pipes for micro-irrigation up to the farm gate.",
+"Water User Societies are to take over the management of irrigation."
+],
+"refs": [
+{
+"t": "Cabinet approval of the scheme",
+"url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-modernization-of-command-area-development-and-water-management-as-a-sub-scheme-of-pradhan-mantri-krishi-sinchayee-yojana-for-the-period-2025-2026/"
+}
+],
+"s": "eco",
+"title": "Better water delivery in canal command areas",
+"why": "Irrigation efficiency and the schemes for it are asked in economy and geography."
+}
+],
+"qs": [
+{
+"a": 1,
+"e": "DGMS is under the Ministry of Labour and Employment.",
+"o": [
+"Ministry of Coal",
+"Ministry of Labour and Employment",
+"Ministry of Mines",
+"Ministry of Home Affairs"
+],
+"q": "The Directorate General of Mines Safety works under which Union ministry?",
+"s": "current",
+"t": "Mine safety"
+},
+{
+"a": 3,
+"e": "The ban was ordered in April 2014.",
+"o": [
+"2010",
+"2012",
+"2019",
+"2014"
+],
+"q": "In which year did the National Green Tribunal ban rat-hole coal mining in Meghalaya?",
+"s": "env",
+"t": "Mine safety"
+},
+{
+"a": 0,
+"e": "The Raniganj coalfield is in the Damodar valley.",
+"o": [
+"Damodar",
+"Mahanadi",
+"Godavari",
+"Son"
+],
+"q": "The Raniganj coalfield, which includes the Asansol region, lies mainly in the valley of which river?",
+"s": "geo",
+"t": "Mining"
+},
+{
+"a": 2,
+"e": "Free trade areas and customs unions are permitted exceptions.",
+"o": [
+"give the lowest tariff only to least developed countries",
+"treat foreign goods worse than domestic goods",
+"extend a trade benefit given to one member to all members",
+"sign a free trade agreement with every member"
+],
+"q": "Under the WTO, the most favoured nation principle means that a member should",
+"s": "eco",
+"t": "WTO"
+},
+{
+"a": 3,
+"e": "Article I is most favoured nation, Article III is national treatment and Article XI deals with quantitative restrictions.",
+"o": [
+"Article I",
+"Article III",
+"Article XI",
+"Article XXIV"
+],
+"q": "Which provision of GATT allows customs unions and free trade areas?",
+"s": "eco",
+"t": "WTO"
+},
+{
+"a": 0,
+"e": "The Act defines a child as anyone who has not completed 18 years.",
+"o": [
+"18 years",
+"16 years",
+"14 years",
+"13 years"
+],
+"q": "Under the Digital Personal Data Protection Act, 2023, a child is a person below the age of",
+"s": "sci",
+"t": "Data protection"
+},
+{
+"a": 1,
+"e": "The Ministry of Electronics and Information Technology administers the Act.",
+"o": [
+"Ministry of Home Affairs",
+"Ministry of Electronics and Information Technology",
+"Ministry of Information and Broadcasting",
+"Ministry of Science and Technology"
+],
+"q": "Which Union ministry administers the Information Technology Act, 2000?",
+"s": "sci",
+"t": "Online safety"
+},
+{
+"a": 2,
+"e": "The catchment feeds the reservoir, while the command area receives its water.",
+"o": [
+"catchment that feeds the reservoir",
+"area submerged by the reservoir",
+"area that can be irrigated by the project",
+"strip reserved along the canal bank"
+],
+"q": "In irrigation, the command area of a project is the",
+"s": "geo",
+"t": "Irrigation"
+},
+{
+"a": 0,
+"e": "It was approved under PM Krishi Sinchayee Yojana.",
+"o": [
+"PM Krishi Sinchayee Yojana",
+"PM Fasal Bima Yojana",
+"Jal Jeevan Mission",
+"Atal Bhujal Yojana"
+],
+"q": "The Modernisation of Command Area Development and Water Management is a sub-scheme of",
+"s": "eco",
+"t": "Irrigation"
+},
+{
+"a": 1,
+"e": "Excess water raises the water table, causing waterlogging and bringing salts to the surface.",
+"o": [
+"Ocean acidification",
+"Waterlogging and soil salinity",
+"Coral bleaching",
+"Desert locust swarms"
+],
+"q": "Which problem is most closely linked with over-irrigation and poor drainage in canal command areas?",
+"s": "env",
+"t": "Irrigation"
+}
+]
+},
+{
 "id": "gyan-bharatam-mission",
 "date": "2025-09-12",
 "s": "history",
@@ -3537,6 +3754,32 @@
 "r": 1
 },
 {
+"id": "india-eu-fta-signed",
+"date": "2026-12-16",
+"s": "eco",
+"title": "India and the EU sign their free trade agreement",
+"body": "India and the European Union signed a free trade agreement on 16 December 2026, after the talks were concluded in January. It cuts or removes duties on most goods traded between them. It still needs the consent of the European Parliament and India's approval before it comes into force.",
+"why": "Know the difference between concluding, signing and bringing a trade agreement into force.",
+"url": "https://en.wikipedia.org/wiki/India%E2%80%93European_Union_Free_Trade_Agreement",
+"src": "Wikipedia",
+"mcq": {
+"a": 0,
+"e": "The European Parliament must consent to EU trade agreements. The Council of Europe is a separate body and not part of the EU.",
+"o": [
+"European Parliament",
+"Court of Justice of the European Union",
+"European Central Bank",
+"Council of Europe"
+],
+"q": "Which institution of the European Union must give its consent before the India-EU free trade agreement can come into force?"
+},
+"r": 1,
+"img": "img/sagarmala-2.jpg",
+"alt": "Container cranes at Jawaharlal Nehru Port",
+"credit": "Event Horizon 299792, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Port_(JNPT).jpg"
+},
+{
 "id": "india-uk-ceta",
 "date": "2026-07-15",
 "s": "current",
@@ -3583,6 +3826,32 @@
 "q": "Consider the following pairs of INTERPOL notice and its purpose:\n1. Silver Notice : Tracing assets linked to crime\n2. Yellow Notice : Warning about a dangerous person\n3. Black Notice : Information on unidentified bodies\n4. Blue Notice : Additional information about a person in a criminal investigation\nHow many of the pairs given above are correctly matched?"
 },
 "r": 1
+},
+{
+"id": "kulti-coal-mine-disaster",
+"date": "2026-12-13",
+"s": "current",
+"title": "Gas disaster in a coal mine at Kulti in West Bengal",
+"body": "A disaster struck the Chinakuri No. 3 colliery near Asansol on 13 December 2026. The mine belongs to Eastern Coalfields, a Coal India company, and was run by a private firm. At least 50 workers had died by 20 December and others were still missing. Early findings point to a build-up of methane.",
+"why": "Mine safety, methane and the bodies that regulate mines are useful for Prelims.",
+"url": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster",
+"src": "Wikipedia",
+"mcq": {
+"a": 2,
+"e": "Methane trapped in coal seams is released during mining. Mixed with air in certain proportions, it can explode.",
+"o": [
+"Carbon dioxide",
+"Nitrogen",
+"Methane",
+"Argon"
+],
+"q": "Which gas is the main cause of explosions in underground coal mines?"
+},
+"r": 1,
+"img": "img/coal-exchange.jpg",
+"alt": "Coal mine in Dhanbad",
+"credit": "https://www.flickr.com/photos/94088966@N00/182619562/, CC BY 2.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_Dhanbad,_India.jpg"
 },
 {
 "id": "lakshadweep-planning-rules",
