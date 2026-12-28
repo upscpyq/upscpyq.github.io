@@ -2196,6 +2196,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:Axiom_Mission_4_Mission_Specialist_Shubhanshu_Shukla_poses_for_a_portrait_(iss073e0252429).jpg"
 },
 {
+"id": "barekuri-hoolock-gibbons",
+"date": "2026-12-27",
+"s": "env",
+"title": "Villagers in Assam know their hoolock gibbons one by one",
+"body": "A study of Barekuri, a group of 25 villages in Tinsukia district, found that people tell the western hoolock gibbons apart by their calls, habits and family histories. The area has 21 of these endangered apes. Their forest has shrunk over four decades, and the researchers advise against feeding them bananas.",
+"why": "The western hoolock gibbon is India's best known ape. Know its range and status.",
+"url": "https://nenow.in/environment/villagers-in-assams-barekuri-identify-individual-hoolock-gibbons-by-calls-and-family-histories.html",
+"src": "Northeast Now",
+"mcq": {
+"a": 2,
+"e": "Barekuri is a cluster of villages in Tinsukia district of Upper Assam. Hoolock gibbons are apes, so they have no tail and move by swinging through the trees.",
+"o": [
+"Meghalaya",
+"Tripura",
+"Assam",
+"Mizoram"
+],
+"q": "Barekuri, known for villagers living alongside hoolock gibbons, is in which State?"
+},
+"r": 1,
+"img": "img/87822310f62e84cec5a93818808cde57.jpg",
+"alt": "Western hoolock gibbons at Hollongapar sanctuary in Assam",
+"credit": "কুমুদ ঘোষ, CC BY 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:A_Western_Hoolock_Gibbon_Family_at_Hoollongapar_Gibbon_Sanctuary,_Jorhat_-_Assam.jpg"
+},
+{
 "id": "braille-codes-13-languages",
 "date": "2026-12-27",
 "s": "polity",
@@ -2222,6 +2248,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:A_person_reading_a_braille_book.jpg"
 },
 {
+"id": "chenab-rail-bridge",
+"date": "2025-06-06",
+"s": "geo",
+"title": "Trains begin to cross the Chenab rail bridge",
+"body": "The steel arch bridge over the Chenab in Reasi district of Jammu and Kashmir opened to regular rail traffic on 6 June 2025. Its deck is 359 metres above the river bed and it is 1,315 metres long. It is part of the Udhampur to Srinagar to Baramulla rail link.",
+"why": "Know the river, the district and the rail line that links Kashmir with the rest of India.",
+"url": "https://en.wikipedia.org/wiki/Chenab_Rail_Bridge",
+"src": "Wikipedia",
+"mcq": {
+"a": 1,
+"e": "The bridge is in Reasi district. The Chenab is formed by the Chandra and Bhaga rivers, which meet in Himachal Pradesh.",
+"o": [
+"Ramban",
+"Reasi",
+"Doda",
+"Kishtwar"
+],
+"q": "The Chenab rail bridge, opened to traffic in 2025, is in which district?"
+},
+"r": 1,
+"img": "img/568169ecde0354a9539b9ef9cc31aeab.jpg",
+"alt": "The arch of the Chenab rail bridge across the gorge",
+"credit": "Konkan Railway Corporation Limited, GODL-India, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Chenab_Rail_Bridge,_Reasi_district,_Jammu_and_Kashmir,_India.jpg"
+},
+{
 "id": "chief-secretaries-conference-6",
 "date": "2026-12-27",
 "s": "polity",
@@ -2246,6 +2298,58 @@
 "alt": "North Block of the Secretariat in New Delhi",
 "credit": "juggadery, CC BY-SA 2.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Delhi_Rajpath_7_-_Secretariat_North_Block_(27911309647).jpg"
+},
+{
+"id": "cold-desert-biosphere-reserve",
+"date": "2025-09-27",
+"s": "geo",
+"title": "Cold Desert of Himachal joins the UNESCO biosphere network",
+"body": "The Cold Desert Biosphere Reserve in the western Himalayas joined the World Network of Biosphere Reserves at a congress in Hangzhou, China. It covers about 7,770 square kilometres, includes Pin Valley National Park and Kibber Wildlife Sanctuary, and was India's 13th site in the network.",
+"why": "Lists of biosphere reserves and their parks are a regular Prelims question.",
+"url": "https://www.newsonair.gov.in/himachal-pradeshs-cold-desert-biosphere-reserve-joins-unesco-world-network-of-biosphere-reserves",
+"src": "News On AIR",
+"mcq": {
+"a": 3,
+"e": "Both lie in the Lahaul-Spiti region and are inside the reserve, which is a home of the snow leopard.",
+"o": [
+"1 only",
+"2 only",
+"Neither 1 nor 2",
+"Both 1 and 2"
+],
+"q": "Which of the following is/are part of the Cold Desert Biosphere Reserve?\n1. Pin Valley National Park\n2. Kibber Wildlife Sanctuary"
+},
+"r": 1,
+"img": "img/de1c7e35d060d6e53087e0ab17fd0213.jpg",
+"alt": "Spiti valley seen from Langza village",
+"credit": "Mike Shaw, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:View_towards_Spiti_Valley_from_Langza,_Himachal_Pradesh,_India.jpg"
+},
+{
+"id": "cop30-belem",
+"date": "2025-11-22",
+"s": "env",
+"title": "COP30 in Belem ends with more adaptation money promised",
+"body": "The UN climate conference in Belem, Brazil, ran from 10 to 21 November 2025. Countries called for adaptation finance to be tripled by 2035, set up a Just Transition Mechanism and adopted 59 indicators on adaptation. The text had no clear plan to phase out fossil fuels. Brazil also launched the Tropical Forest Forever Facility to pay countries that keep their forests.",
+"why": "Outcomes of each COP and new funds are frequent Prelims questions.",
+"url": "https://en.wikipedia.org/wiki/2025_United_Nations_Climate_Change_Conference",
+"src": "Wikipedia",
+"mcq": {
+"a": 3,
+"e": "Brazil launched it at Belem. It is a fund that aims to reward tropical countries for keeping their forests standing.",
+"o": [
+"Indonesia",
+"Democratic Republic of the Congo",
+"Colombia",
+"Brazil"
+],
+"q": "The Tropical Forest Forever Facility, launched at COP30, was put forward by which country?"
+},
+"r": 1,
+"img": "img/0d3b92a39a2ba0e35ad87c3a762b0399.jpg",
+"alt": "COP30 sign in Belem, Brazil",
+"credit": "UN Trade and Development (UNCTAD), CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Scenes_from_COP30_in_Bel%C3%A9m,_Brazil_(54907745296).jpg"
 },
 {
 "id": "deepavali-unesco-2025",
@@ -3385,6 +3489,54 @@
 ]
 },
 {
+"id": "gyan-bharatam-mission",
+"date": "2025-09-12",
+"s": "history",
+"title": "Gyan Bharatam Mission launched to save manuscripts",
+"body": "The Ministry of Culture launched the Gyan Bharatam Mission at a conference in New Delhi from 11 to 13 September 2025. It is a central sector scheme for 2024 to 2031 with an outlay of 482.85 crore rupees. It aims to find, conserve, digitise and share India's manuscripts, and to build a national digital repository.",
+"why": "Missions on heritage, their ministry and outlay are asked often.",
+"url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=155185&ModuleId=3",
+"src": "PIB",
+"mcq": {
+"a": 0,
+"e": "It is a Ministry of Culture scheme to identify, conserve and digitise India's manuscripts.",
+"o": [
+"Manuscripts",
+"Rural libraries",
+"Digital classrooms",
+"Tribal languages in schools"
+],
+"q": "The Gyan Bharatam Mission deals mainly with which of the following?"
+},
+"r": 1,
+"img": "img/16fc956dbd38b6c4869891fd216bc00b.jpg",
+"alt": "Palm leaf manuscript in Grantha script from Tamil Nadu",
+"credit": "Ms Sarah Welch, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Vedas_palm_leaf_manuscript,_Tamil_Grantha_Script,_Sanskrit,_Tamil_Nadu.jpg"
+},
+{
+"id": "h5n1-poultry-vaccine",
+"date": "2026-11-20",
+"s": "sci",
+"title": "India gets its own H5N1 vaccine for chickens",
+"body": "The ICAR National Institute of High Security Animal Diseases in Bhopal has made an inactivated vaccine against the H5N1 highly pathogenic avian influenza for chickens. It is described as the first such vaccine developed in India against this strain.",
+"why": "Bird flu, its virus type and the Bhopal laboratory are likely questions.",
+"url": "https://agrospectrumindia.com/index.php/news/59/35163/icar-nihsad-develops-indigenous-h5n1-vaccine-to-strengthen-poultry-disease-control-.html",
+"src": "AgroSpectrum India",
+"mcq": {
+"a": 0,
+"e": "H5N1 is a type of influenza A found mainly in birds. People can catch it through close contact with infected birds or animals, though spread between people is rare.",
+"o": [
+"Both 1 and 2",
+"1 only",
+"2 only",
+"Neither 1 nor 2"
+],
+"q": "Consider the following statements about H5N1:\n1. It is an influenza A virus that mainly affects birds.\n2. It can infect humans in some cases.\nWhich of the statements given above is/are correct?"
+},
+"r": 1
+},
+{
 "id": "india-uk-ceta",
 "date": "2026-07-15",
 "s": "current",
@@ -3537,6 +3689,54 @@
 "alt": "Hills of Meghalaya",
 "credit": "ঈশান জ্যোতি বৰা, CC BY-SA 4.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Meghalaya_Hills.jpg"
+},
+{
+"id": "national-water-awards-7",
+"date": "2026-12-28",
+"s": "env",
+"title": "President to give the 7th National Water Awards",
+"body": "President Droupadi Murmu is to present the 7th National Water Awards in New Delhi on 28 December, to 69 winners. The Ministry of Jal Shakti ranks Uttar Pradesh first among States for water resource management, followed by Haryana and Gujarat. Tamil Nadu leads for the Jal Jeevan Mission and Andhra Pradesh for community water harvesting under Jal Sanchay Jan Bhagidari.",
+"why": "Water schemes and the ministry that runs them are common Prelims topics.",
+"url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2349455",
+"src": "PIB",
+"mcq": {
+"a": 1,
+"e": "The Ministry of Jal Shakti gives the awards to States, districts, local bodies and others for work on water conservation and management.",
+"o": [
+"Ministry of Environment, Forest and Climate Change",
+"Ministry of Jal Shakti",
+"Ministry of Rural Development",
+"Ministry of Housing and Urban Affairs"
+],
+"q": "The National Water Awards are given under which Union ministry?"
+},
+"r": 1,
+"img": "img/ramsar-103.jpg",
+"alt": "Sukhna Lake in Chandigarh",
+"credit": "Rash 1505, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Chandigarh_Heritage_Sukhna.jpg"
+},
+{
+"id": "nepal-balen-shah-pm",
+"date": "2026-03-27",
+"s": "current",
+"title": "Balendra Shah becomes Prime Minister of Nepal",
+"body": "Balendra Shah of the Rastriya Swatantra Party was appointed Prime Minister of Nepal on 27 March 2026, after the general election that month. He had earlier been Mayor of Kathmandu. He took over from the interim government led by Sushila Karki.",
+"why": "Changes of government in neighbouring countries matter for both Prelims and relations.",
+"url": "https://en.wikipedia.org/wiki/Balen_Shah",
+"src": "Wikipedia",
+"mcq": {
+"a": 2,
+"e": "The Mahakali forms the western boundary and the Mechi the eastern one. The Teesta flows through Sikkim and West Bengal into Bangladesh.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"q": "Which of the following rivers form part of the boundary between India and Nepal?\n1. Mahakali (Sharda)\n2. Teesta\n3. Mechi"
+},
+"r": 1
 },
 {
 "id": "odisha-ucc-law-commission",
