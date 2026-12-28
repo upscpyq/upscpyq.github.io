@@ -3824,6 +3824,28 @@
 "r": 1
 },
 {
+"id": "hasina-return-attempt",
+"date": "2026-12-28",
+"s": "current",
+"title": "Sheikh Hasina fails to re-enter Bangladesh",
+"body": "Former Bangladesh Prime Minister Sheikh Hasina tried on 28 December 2026 to cross back through the Petrapole land checkpost in West Bengal, but could not enter. She said Bangladesh's border guards blocked the way, and that she would try again.",
+"why": "India and Bangladesh relations and border crossing points are useful for Prelims.",
+"url": "https://newsonair.gov.in/former-bangladesh-prime-minister-sheikh-hasina-fails-to-enter-bangladesh/",
+"src": "News On AIR",
+"mcq": {
+"a": 3,
+"e": "Petrapole is in the North 24 Parganas district of West Bengal.",
+"o": [
+"Tripura",
+"Assam",
+"Meghalaya",
+"West Bengal"
+],
+"q": "The Petrapole-Benapole crossing connects Bangladesh with which Indian State?"
+},
+"r": 1
+},
+{
 "id": "hayli-gubbi-eruption",
 "date": "2025-11-23",
 "s": "geo",
@@ -3844,6 +3866,32 @@
 "q": "The Afar region, known for active volcanoes, is where which of the following meet?"
 },
 "r": 1
+},
+{
+"id": "iip-november-2026",
+"date": "2026-12-28",
+"s": "eco",
+"title": "Industrial output growth slows to 2.8% in November",
+"body": "The Index of Industrial Production grew 2.8 per cent in November 2026, down from 13.2 per cent in October, as the festive calendar shifted and there were fewer working days. Electricity and gas supply grew 9.8 per cent, manufacturing 2.8 per cent, and mining fell 4.7 per cent. The base year is 2022-23.",
+"why": "The IIP, its base year and its sectors are basic economy questions.",
+"url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355902&reg=48&lang=2",
+"src": "PIB",
+"mcq": {
+"a": 2,
+"e": "Manufacturing accounts for roughly three-quarters of the index.",
+"o": [
+"Mining",
+"Electricity",
+"Manufacturing",
+"Water supply"
+],
+"q": "Which of these carries the largest weight in India's Index of Industrial Production?"
+},
+"r": 3,
+"img": "img/labour-code-rules.jpg",
+"alt": "Textile workers at a factory in Tiruppur, Tamil Nadu",
+"credit": "Fabrics for Freedom, CC BY 2.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:India_textile_fashion_industry_workers.jpg"
 },
 {
 "id": "india-eu-fta-signed",
@@ -4196,6 +4244,32 @@
 "alt": "The new Lok Sabha chamber in the Parliament building",
 "credit": "Ministry of Parliamentary Affairs, GODL-India, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg"
+},
+{
+"id": "railways-amendment-bill-2026",
+"date": "2026-12-28",
+"s": "polity",
+"title": "Rajya Sabha passes a Bill to amend the Railways Act",
+"body": "The Rajya Sabha passed the Railways (Amendment) Bill on 28 December 2026. It amends the Railways Act, 1989 and the NIA Act, 2008. It gives a legal framework to high-speed rail, maglev and hyperloop systems, and makes punishment tougher for stone-pelting, theft and damage to railway property.",
+"why": "Know which Acts are amended and the new transport systems covered.",
+"url": "https://www.devdiscourse.com/article/politics/4026316-rajya-sabha-passes-railways-amendment-bill-2026-vaishnaw-rules-out-bullet-train-privatisation-claims",
+"src": "Devdiscourse",
+"mcq": {
+"a": 1,
+"e": "Railways is entry 22 of the Union List.",
+"o": [
+"State List",
+"Union List",
+"Concurrent List",
+"Residuary powers only"
+],
+"q": "Railways is a subject in which list of the Seventh Schedule of the Constitution?"
+},
+"r": 2,
+"img": "img/568169ecde0354a9539b9ef9cc31aeab.jpg",
+"alt": "The arch of the Chenab rail bridge across the gorge",
+"credit": "Konkan Railway Corporation Limited, GODL-India, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Chenab_Rail_Bridge,_Reasi_district,_Jammu_and_Kashmir,_India.jpg"
 },
 {
 "id": "vande-mataram-150",
