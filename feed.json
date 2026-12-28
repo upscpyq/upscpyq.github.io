@@ -2248,6 +2248,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:A_person_reading_a_braille_book.jpg"
 },
 {
+"id": "brics-rio-2025",
+"date": "2025-07-06",
+"s": "current",
+"title": "BRICS leaders meet in Rio de Janeiro",
+"body": "Brazil hosted the 17th BRICS summit on 6 and 7 July 2025. Leaders adopted the Rio de Janeiro Declaration and a statement asking the United Nations to take the lead on global rules for artificial intelligence. Indonesia took part as a new member.",
+"why": "BRICS members, summit venues and declarations are Prelims favourites.",
+"url": "https://en.wikipedia.org/wiki/17th_BRICS_summit",
+"src": "Wikipedia",
+"mcq": {
+"a": 3,
+"e": "The bank is based in Shanghai.",
+"o": [
+"Beijing",
+"New Delhi",
+"Moscow",
+"Shanghai"
+],
+"q": "The New Development Bank set up by the BRICS countries has its headquarters in"
+},
+"r": 1
+},
+{
 "id": "chenab-rail-bridge",
 "date": "2025-06-06",
 "s": "geo",
@@ -3706,6 +3728,54 @@
 ]
 },
 {
+"id": "exports-record-2025-26",
+"date": "2026-12-28",
+"s": "eco",
+"title": "India's exports reach a record 862.8 billion dollars",
+"body": "Exports of goods and services came to 862.8 billion US dollars in 2025-26, with goods at 441.5 billion and services at 421.3 billion. In April to November 2026, exports rose by 15.26 per cent, but imports rose faster, by 19.05 per cent, so the trade deficit widened.",
+"why": "Know the split between goods and services and what makes a trade deficit.",
+"url": "https://www.legacyias.com/pib-summaries-28-december-2026/",
+"src": "PIB summary (Legacy IAS)",
+"mcq": {
+"a": 1,
+"e": "Trade in goods and services is part of the current account.",
+"o": [
+"capital account",
+"current account",
+"financial account reserves",
+"public account"
+],
+"q": "In India's balance of payments, export of software services is recorded in the"
+},
+"r": 2,
+"img": "img/sagarmala-2.jpg",
+"alt": "Container cranes at Jawaharlal Nehru Port",
+"credit": "Event Horizon 299792, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Port_(JNPT).jpg"
+},
+{
+"id": "g20-johannesburg-2025",
+"date": "2025-11-22",
+"s": "current",
+"title": "G20 meets in Africa for the first time",
+"body": "South Africa hosted the G20 summit in Johannesburg on 22 and 23 November 2025 under the theme Solidarity, Equality, Sustainability. Leaders adopted a declaration covering food security, debt relief and climate. The United States stayed away.",
+"why": "Venue, theme and members of the G20 are standard questions.",
+"url": "https://en.wikipedia.org/wiki/2025_G20_Johannesburg_summit",
+"src": "Wikipedia",
+"mcq": {
+"a": 1,
+"e": "The African Union joined as a permanent member in 2023.",
+"o": [
+"ASEAN",
+"African Union",
+"Gulf Cooperation Council",
+"SAARC"
+],
+"q": "Which regional organisation became a permanent member of the G20 at the New Delhi summit of 2023?"
+},
+"r": 1
+},
+{
 "id": "gyan-bharatam-mission",
 "date": "2025-09-12",
 "s": "history",
@@ -3750,6 +3820,28 @@
 "Neither 1 nor 2"
 ],
 "q": "Consider the following statements about H5N1:\n1. It is an influenza A virus that mainly affects birds.\n2. It can infect humans in some cases.\nWhich of the statements given above is/are correct?"
+},
+"r": 1
+},
+{
+"id": "hayli-gubbi-eruption",
+"date": "2025-11-23",
+"s": "geo",
+"title": "Ethiopia's Hayli Gubbi volcano erupts and its ash reaches India",
+"body": "Hayli Gubbi, a volcano in the Erta Ale range of Ethiopia's Afar region, erupted on 23 November 2025. Its ash plume drifted north-east across Arabia and reached north India and parts of China, disrupting flights.",
+"why": "Link the Afar region with rifting and the movement of ash with upper winds.",
+"url": "https://en.wikipedia.org/wiki/Hayli_Gubbi",
+"src": "Wikipedia",
+"mcq": {
+"a": 0,
+"e": "Afar is a triple junction where three rift arms meet.",
+"o": [
+"The Red Sea, Gulf of Aden and East African rifts",
+"The Eurasian and Indian plates",
+"The Nazca and South American plates",
+"The Pacific and Philippine Sea plates"
+],
+"q": "The Afar region, known for active volcanoes, is where which of the following meet?"
 },
 "r": 1
 },
@@ -3824,6 +3916,28 @@
 "All four"
 ],
 "q": "Consider the following pairs of INTERPOL notice and its purpose:\n1. Silver Notice : Tracing assets linked to crime\n2. Yellow Notice : Warning about a dangerous person\n3. Black Notice : Information on unidentified bodies\n4. Blue Notice : Additional information about a person in a criminal investigation\nHow many of the pairs given above are correctly matched?"
+},
+"r": 1
+},
+{
+"id": "kamchatka-earthquake-2025",
+"date": "2025-07-30",
+"s": "geo",
+"title": "A magnitude 8.8 earthquake strikes off Kamchatka",
+"body": "A very large earthquake struck off Russia's Kamchatka peninsula on 30 July 2025 local time. It occurred on the Kuril-Kamchatka Trench, where the Pacific plate sinks beneath the Okhotsk plate, and sent a tsunami across the Pacific. It was the strongest since the 2011 Tohoku earthquake in Japan.",
+"why": "Subduction zones, the Ring of Fire and tsunamis are core geography.",
+"url": "https://en.wikipedia.org/wiki/2025_Kamchatka_earthquake",
+"src": "Wikipedia",
+"mcq": {
+"a": 2,
+"e": "Subduction zones have very long and wide locked faults that can release enormous energy.",
+"o": [
+"Divergent boundaries on mid-ocean ridges",
+"Transform faults on land",
+"Convergent boundaries with subduction",
+"Continental rift valleys"
+],
+"q": "The largest earthquakes mostly occur at which kind of plate boundary?"
 },
 "r": 1
 },
@@ -4082,6 +4196,28 @@
 "alt": "The new Lok Sabha chamber in the Parliament building",
 "credit": "Ministry of Parliamentary Affairs, GODL-India, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg"
+},
+{
+"id": "vande-mataram-150",
+"date": "2025-11-07",
+"s": "history",
+"title": "A year of events marks 150 years of Vande Mataram",
+"body": "The Prime Minister opened a year-long commemoration of the national song in New Delhi on 7 November 2025 and released a stamp and a coin. Bankim Chandra Chatterji wrote the song, traditionally dated to 1875, and it became part of the novel Anandamath.",
+"why": "The song's author, novel and role in the national movement are asked in history.",
+"url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-year-long-commemoration-of-150-years-of-the-national-song-vande-mataram/",
+"src": "PMO",
+"mcq": {
+"a": 2,
+"e": "It became a rallying cry of the Swadeshi movement against the partition of Bengal.",
+"o": [
+"The Rowlatt Act",
+"The Simon Commission",
+"The Partition of Bengal in 1905",
+"The Salt Law"
+],
+"q": "Vande Mataram was widely raised as a slogan during the agitation against which event?"
+},
+"r": 1
 },
 {
 "id": "veer-baal-diwas-2026",
