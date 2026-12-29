@@ -175,7 +175,9 @@ const PAPERS=[[2026, "2026/07/QP_CSP_2026_GENERAL_STUDIES_PAPER-I_25052026.pdf",
 const isPyq=q=>q.y>0,isOwn=q=>q.id.startsWith('own-'),isGen=q=>q.id.startsWith('gen-'),isCa=q=>q.id.startsWith('ca-');
 const F0={mode:'sample',subj:'gs',topic:'',year:'all',n:10};
 let F={...F0},S=null,lib={text:'',s:'',shown:20},edit=null,tick,feedN=8,cat='',pick={},st={range:'14',s:''};
-const store={get(k){try{return JSON.parse(localStorage.getItem('upsc.'+k))}catch{return null}},set(k,v){try{localStorage.setItem('upsc.'+k,JSON.stringify(v))}catch{}}};
+const store={get(k){try{return JSON.parse(localStorage.getItem('upsc.'+k))}catch{return null}},set(k,v){try{localStorage.setItem('upsc.'+k,JSON.stringify(v))}catch{if(k==='prog'&&!cloud?.ready)say('This browser is not saving your progress. Check that it allows sites to store data.')}}};
+/* ask the browser not to clear saved progress when space runs low */
+try{navigator.storage?.persist?.().catch(()=>{})}catch{}
 const say=t=>{$('#msg').textContent=t;clearTimeout(say.t);say.t=setTimeout(()=>$('#msg').textContent='',3500)};
 const day=(t=Date.now())=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const dfmt=(d,o={day:'numeric',month:'short',year:'numeric'})=>new Date(d+'T12:00').toLocaleDateString('en-IN',o);
@@ -339,14 +341,15 @@ Reply with only a JSON array of ${q.length} integers, in order: the index 0-3 of
   }catch(e){edBusy=false;edDraw({cancelled:'Stopped.',rate_limited:'Usage limit reached. Please try again later.',not_granted:'Permission to use Claude was not given.',invalid_json:'The result could not be read. Please try again.'}[e?.code]||'This could not be completed. Please try again.')}}
 function home(){const l=cat==='ed'?[]:feedAll.filter(x=>!cat||(cat==='saved'?prog.saved?.[x.id]?.on:x.s===cat)),now=day();
   /* newest news first, one question after every second story; at the oldest story the news starts again for revision */
-  const old=q=>P(q).n&&pick[q.id]==null?1:0,by=a=>a.sort((a,b)=>old(a)-old(b));
+  const old=q=>P(q).n&&pick[q.id]==null&&day(P(q).t||0)<now?1:0,by=a=>a.sort((a,b)=>old(a)-old(b));
   const qs=cat==='saved'?[]:by([...ca.filter(q=>q.date<now&&(!cat||q.s===cat)),...base.concat(bank).filter(q=>FC[q.s]&&!q.y&&(!cat||q.s===cat)).map(q=>[mixKey(q.id),q]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])]);
-  stream=[];let n=0;lap=()=>{if(!l.length||(cat==='saved'&&stream.length))return;if(stream.length)stream.push(['h']);l.forEach(x=>{stream.push(['n',x]);if(++n%2===0&&qs.length)stream.push(['q',qs.shift()])})};
+  const sq=cat==='saved'?all().filter(q=>P(q).b&&q.q&&q.a>=0).sort((a,b)=>(P(b).bt||0)-(P(a).bt||0)):[];
+  stream=[];let n=0;lap=()=>{if(cat==='saved'){if(!stream.length)stream.push(...l.map(x=>['n',x]),...sq.map(q=>['q',q]));return}if(!l.length)return;if(stream.length)stream.push(['h']);l.forEach(x=>{stream.push(['n',x]);if(++n%2===0&&qs.length)stream.push(['q',qs.shift()])})};
   while(stream.length<feedN){const k=stream.length;lap();if(stream.length===k)break}
   return `<section class="band"><div class="home"><div><div class="lead"><h1>Current affairs</h1><span id="upd">${upText()}</span></div>${todayBar()}
   <div class="cats" role="group" aria-label="Category">${[['','All'],...Object.entries(FC).filter(([k])=>feedAll.some(x=>x.s===k)),['saved','Saved'],['ed','The Hindu Editorial']].map(([k,t])=>`<button class="${k&&k!=='saved'&&k!=='ed'?'c-'+k:''}" data-cat="${k}" aria-pressed="${cat===k}">${t}</button>`).join('')}</div>
-  <div id="feed">${cat==='ed'?edView():stream.slice(0,feedN).map(card).join('')||`<div class="card mut">${cat==='saved'?'No saved news yet. Tap Save on any story to keep it here.':'No news in this category yet.'}</div>`}</div>
-  ${l.length&&(cat!=='saved'||feedN<stream.length)?'<div id="more-feed"><button data-a="feedmore" style="width:100%">Load more</button></div>':''}</div>
+  <div id="feed">${cat==='ed'?edView():stream.slice(0,feedN).map(card).join('')||`<div class="card mut">${cat==='saved'?'Nothing saved yet. Tap Save on a story or a question to keep it here.':'No news in this category yet.'}</div>`}</div>
+  ${(l.length||sq.length)&&(cat!=='saved'||feedN<stream.length)?'<div id="more-feed"><button data-a="feedmore" style="width:100%">Load more</button></div>':''}</div>
   <aside><div class="card"><h2>Practise by subject</h2><p class="mut">Opens a 10 question test.</p><div class="subj">${PSUB[1].map(s=>`<button class="c-${s}" data-quick="${s}">${SUB[s]}</button>`).join('')}</div></div></aside></div></section>`}
 let io;function watchFeed(){io?.disconnect();const m=$('#more-feed');if(m&&window.IntersectionObserver){io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting))A.feedmore()},{rootMargin:'1200px'});io.observe(m)}}
 
