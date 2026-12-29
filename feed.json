@@ -3968,6 +3968,32 @@
 "r": 1
 },
 {
+"id": "jute-countervailing-duty-2026",
+"date": "2026-12-28",
+"s": "eco",
+"title": "India puts a countervailing duty on jute imports from Bangladesh and Nepal",
+"body": "The Finance Ministry has imposed a five-year countervailing duty of 54.77 to 140.04 US dollars a tonne on certain jute products from Bangladesh and Nepal. The Directorate General of Trade Remedies found that subsidised imports were harming Indian producers. An anti-dumping duty from 2022 also applies.",
+"why": "Know the difference between countervailing, anti-dumping and safeguard duties.",
+"url": "https://knnindia.co.in/news/newsdetails/sectors/exportimports/govt-imposes-five-year-countervailing-duty-on-jute-product-imports-from-bangladesh-nepal",
+"src": "KNN India",
+"mcq": {
+"a": 0,
+"e": "Anti-dumping duty deals with low pricing by firms and safeguard duty with import surges.",
+"o": [
+"subsidies given by the exporting country",
+"sale below the home market price",
+"a sudden surge in imports from all sources",
+"a fall in the value of the rupee"
+],
+"q": "A countervailing duty is imposed to offset"
+},
+"r": 4,
+"img": "img/labour-code-rules.jpg",
+"alt": "Textile workers at a factory in Tiruppur, Tamil Nadu",
+"credit": "Fabrics for Freedom, CC BY 2.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:India_textile_fashion_industry_workers.jpg"
+},
+{
 "id": "kamchatka-earthquake-2025",
 "date": "2025-07-30",
 "s": "geo",
@@ -4040,6 +4066,28 @@
 "alt": "Sunset at Kavaratti Island in Lakshadweep",
 "credit": "The.chhayachitrakar, CC BY-SA 4.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Kavaratti_Island,_Lakshadweep,_India_20160324-_DSC1618.jpg"
+},
+{
+"id": "lancang-mekong-guilin-2026",
+"date": "2026-12-28",
+"s": "current",
+"title": "Mekong countries adopt the Guilin Declaration",
+"body": "Leaders of China, Cambodia, Laos, Myanmar, Thailand and Vietnam met in Guilin on 28 December 2026 under the Lancang-Mekong Cooperation. They adopted a declaration and other documents on water resources, clean air, crime across borders, supply chains and digital change.",
+"why": "Mekong groupings and their members are often confused. India is in the Mekong-Ganga Cooperation, not this one.",
+"url": "https://english.www.gov.cn/news/202612/28/content_WS6b324a7bc6d00ca5f9a0f1cd.html",
+"src": "Government of China",
+"mcq": {
+"a": 1,
+"e": "The six members are China, Cambodia, Laos, Myanmar, Thailand and Vietnam.",
+"o": [
+"Vietnam",
+"Malaysia",
+"Laos",
+"Cambodia"
+],
+"q": "Which of the following is NOT a member of the Lancang-Mekong Cooperation?"
+},
+"r": 2
 },
 {
 "id": "llmjacking-2026",
@@ -4270,6 +4318,124 @@
 "alt": "The arch of the Chenab rail bridge across the gorge",
 "credit": "Konkan Railway Corporation Limited, GODL-India, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Chenab_Rail_Bridge,_Reasi_district,_Jammu_and_Kashmir,_India.jpg"
+},
+{
+"id": "rajendra-chola-millennium",
+"date": "2025-07-27",
+"s": "history",
+"title": "1,000 years of Rajendra Chola's sea expedition marked",
+"body": "The Prime Minister joined the Aadi Thiruvathirai celebrations at Gangaikonda Cholapuram in Tamil Nadu on 27 July 2025 and released a coin honouring Rajendra Chola I. The events marked 1,000 years of his naval expedition to Southeast Asia.",
+"why": "Chola navy, temples and administration are steady history topics.",
+"url": "https://www.newsonair.gov.in/pm-modi-participates-in-aadi-thiruvathirai-celebrations-honouring-rajendra-chola-i-in-tamil-nadu",
+"src": "News On AIR",
+"mcq": {
+"a": 1,
+"e": "The name means the city of the Chola who took the Ganga.",
+"o": [
+"Sri Lanka",
+"The Ganga valley",
+"Kashmir",
+"Gujarat"
+],
+"q": "Rajendra Chola I built Gangaikonda Cholapuram to mark his success in an expedition towards which region?"
+},
+"r": 1,
+"img": "img/ae4f9db1d6e39db9d4c9119973742f69.jpg",
+"alt": "The Chola temple at Gangaikonda Cholapuram",
+"credit": "Ssriraman, CC BY-SA 3.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:GangaiKonda_Cholapuram(Front_View).JPG"
+},
+{
+"id": "sangai-census-2026",
+"date": "2026-12-10",
+"s": "env",
+"title": "Manipur's Sangai count stands at 172",
+"body": "Keibul Lamjao National Park in Bishnupur district has 172 Sangai, according to figures given on Sangai Day. About 400 more live in Indian zoos. The deer depends on the floating vegetation mats of Loktak lake, called phumdis.",
+"why": "Know the species, its habitat and the park, which floats on a lake.",
+"url": "https://www.thesangaiexpress.com/Encyc/2026/12/11/our-correspondent-bishnupur-dec-10-the-sangai-population-at-keibul-lamjao-is-172-while-its-total-population-in.html",
+"src": "The Sangai Express",
+"mcq": {
+"a": 2,
+"e": "The park lies on Loktak lake and is known for its floating phumdis.",
+"o": [
+"Umiam",
+"Chilika",
+"Loktak",
+"Palak"
+],
+"q": "Keibul Lamjao National Park is on which lake?"
+},
+"r": 1
+},
+{
+"id": "sardar-patel-150",
+"date": "2025-10-31",
+"s": "history",
+"title": "Nation marks 150 years of Sardar Patel",
+"body": "The Prime Minister led National Unity Day at the Statue of Unity in Gujarat on 31 October 2025, the 150th birth anniversary of Sardar Vallabhbhai Patel. Patel was India's first Home Minister and led the integration of the princely states.",
+"why": "The integration of states and Patel's role are core modern history.",
+"url": "https://www.newsonair.gov.in/pm-modi-to-lead-nation-in-grand-national-unity-day-celebrations-at-statue-of-unity/",
+"src": "News On AIR",
+"mcq": {
+"a": 2,
+"e": "The Karachi session of 1931 passed the resolution on Fundamental Rights.",
+"o": [
+"Lahore, 1929",
+"Haripura, 1938",
+"Karachi, 1931",
+"Tripuri, 1939"
+],
+"q": "Sardar Patel presided over which session of the Indian National Congress?"
+},
+"r": 2,
+"img": "img/db53077c4387101bcb904ccee2a6e47d.jpg",
+"alt": "The Statue of Unity",
+"credit": "Snehrashmi, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity.jpg"
+},
+{
+"id": "takaichi-japan-pm",
+"date": "2025-10-21",
+"s": "current",
+"title": "Sanae Takaichi becomes Japan's first woman Prime Minister",
+"body": "Sanae Takaichi of the Liberal Democratic Party became Prime Minister of Japan on 21 October 2025, a little over two weeks after winning the party leadership. She is the first woman to hold either post.",
+"why": "Leadership changes in partner countries of the Quad are relevant.",
+"url": "https://en.wikipedia.org/wiki/Sanae_Takaichi",
+"src": "Wikipedia",
+"mcq": {
+"a": 3,
+"e": "The Quad has India, Australia, Japan and the United States.",
+"o": [
+"South Korea",
+"Indonesia",
+"United Kingdom",
+"Japan"
+],
+"q": "Which of the following is a member of the Quad?"
+},
+"r": 1
+},
+{
+"id": "un-ocean-conference-nice",
+"date": "2025-06-09",
+"s": "env",
+"title": "UN Ocean Conference meets in Nice",
+"body": "France and Costa Rica co-hosted the third UN Ocean Conference in Nice from 9 to 13 June 2025. It ended with the Nice Action Plan. Ratifications of the High Seas Treaty made during the meeting took the total to 51 of the 60 needed.",
+"why": "The High Seas (BBNJ) Treaty is a key environment agreement.",
+"url": "https://en.wikipedia.org/wiki/2025_United_Nations_Ocean_Conference",
+"src": "Wikipedia",
+"mcq": {
+"a": 0,
+"e": "It is an agreement under UNCLOS on marine biodiversity beyond national jurisdiction.",
+"o": [
+"UN Convention on the Law of the Sea",
+"Convention on Biological Diversity",
+"Ramsar Convention",
+"London Convention on dumping"
+],
+"q": "The High Seas Treaty was adopted under which convention?"
+},
+"r": 1
 },
 {
 "id": "vande-mataram-150",
