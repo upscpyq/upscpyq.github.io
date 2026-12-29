@@ -2143,6 +2143,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:Buddhist_Stupa_containing_relics_of_Buddha,_National_Museum,_New_Delhi.jpg"
 },
 {
+"id": "anti-doping-bill-passed-parliament",
+"date": "2026-12-29",
+"s": "polity",
+"title": "Parliament passes the Anti-Doping (Amendment) Bill",
+"body": "The Lok Sabha passed the National Anti-Doping (Amendment) Bill on 29 December 2026, after the Rajya Sabha had cleared it. Supplying or prescribing banned substances for doping can bring up to 5 years in jail, and up to 10 years where athletes under 18 are involved. Athletes who test positive are still dealt with under sporting rules.",
+"why": "A Bill passed by both Houses goes to the President for assent before it becomes law.",
+"url": "https://www.tribuneindia.com/news/anti-doping-amendment-act/lok-sabha-passes-national-anti-doping-amendment-bill-2026-mandaviya-says-law-will-target-doping-facilitators",
+"src": "The Tribune",
+"mcq": {
+"a": 3,
+"e": "The President can assent, withhold assent or return a non-Money Bill once, but cannot change its text.",
+"o": [
+"Give assent",
+"Withhold assent",
+"Return it once for reconsideration",
+"Amend it and sign the changed text"
+],
+"q": "When a Bill is presented to the President under Article 111, which of the following can the President NOT do with a Bill other than a Money Bill?"
+},
+"r": 1,
+"img": "img/anti-doping-bill.jpg",
+"alt": "Jawaharlal Nehru Stadium in Delhi",
+"credit": "Subhajit Nag, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Stadium_Delhi.jpg"
+},
+{
 "id": "article-142-district-judge",
 "date": "2026-12-24",
 "s": "polity",
