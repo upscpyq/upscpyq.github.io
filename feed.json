@@ -2222,6 +2222,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:A_Western_Hoolock_Gibbon_Family_at_Hoollongapar_Gibbon_Sanctuary,_Jorhat_-_Assam.jpg"
 },
 {
+"id": "birsa-munda-150",
+"date": "2025-11-15",
+"s": "history",
+"title": "150 years since the birth of Birsa Munda",
+"body": "15 November 2025 marked 150 years since the birth of Birsa Munda, who led the Ulgulan, or Great Tumult, in the Chotanagpur region. The day has been observed as Janjatiya Gaurav Divas since 2021.",
+"why": "Tribal revolts and their leaders are a regular history topic.",
+"url": "https://en.wikipedia.org/wiki/Birsa_Munda",
+"src": "Wikipedia",
+"mcq": {
+"a": 0,
+"e": "It restricted the transfer of tribal land to non-tribals.",
+"o": [
+"protect tribal land from transfer to outsiders",
+"abolish forest departments",
+"introduce separate electorates",
+"end the salt tax"
+],
+"q": "The Chotanagpur Tenancy Act of 1908, which came after Birsa Munda's movement, mainly sought to"
+},
+"r": 1
+},
+{
 "id": "braille-codes-13-languages",
 "date": "2026-12-27",
 "s": "polity",
@@ -2372,6 +2394,28 @@
 "alt": "COP30 sign in Belem, Brazil",
 "credit": "UN Trade and Development (UNCTAD), CC BY-SA 4.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Scenes_from_COP30_in_Bel%C3%A9m,_Brazil_(54907745296).jpg"
+},
+{
+"id": "cyclone-montha-2025",
+"date": "2025-10-29",
+"s": "geo",
+"title": "Cyclone Montha crosses the Andhra coast",
+"body": "Cyclone Montha formed over the southeast Bay of Bengal on 25 October 2025 and made landfall near Narasapuram in Andhra Pradesh around midnight on 29 October. Thailand suggested the name.",
+"why": "Cyclone formation and naming come up often.",
+"url": "https://en.wikipedia.org/wiki/Cyclone_Montha",
+"src": "Wikipedia",
+"mcq": {
+"a": 1,
+"e": "Warm water supplies energy. Strong shear and dry air weaken storms, and the Coriolis force is near zero at the Equator.",
+"o": [
+"Strong vertical wind shear",
+"Warm sea surface of about 27 degrees Celsius or more",
+"Location exactly on the Equator",
+"Dry air in the middle troposphere"
+],
+"q": "Which condition helps a tropical cyclone to form and grow?"
+},
+"r": 1
 },
 {
 "id": "deepavali-unesco-2025",
@@ -3728,6 +3772,216 @@
 ]
 },
 {
+"id": "ed-2026-12-29",
+"date": "2026-12-29",
+"kind": "ed",
+"items": [
+{
+"points": [
+"The General Assembly appointed Catherine Pollard of Guyana as interim Secretary-General.",
+"She is to serve from 1 January to 28 February 2027.",
+"The Security Council could not agree on a successor to António Guterres.",
+"Under Article 97 of the UN Charter, the General Assembly appoints the Secretary-General on the Security Council's recommendation.",
+"Each of the five permanent members can block a recommendation."
+],
+"refs": [
+{
+"t": "Interim Secretary-General sworn in",
+"url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock"
+}
+],
+"s": "current",
+"title": "A caretaker chief for the United Nations",
+"why": "UN organs and the veto are core international organisation topics."
+},
+{
+"points": [
+"Only some States have a Legislative Council, including Uttar Pradesh, Bihar, Maharashtra and Karnataka.",
+"A third of the members are elected by local bodies and a third by members of the Assembly.",
+"Graduates elect one-twelfth and teachers elect one-twelfth.",
+"The Governor nominates one-sixth.",
+"Under Article 169, Parliament can create or abolish a Council if the Assembly asks by a special majority."
+],
+"refs": [
+{
+"t": "State Legislative Councils",
+"url": "https://en.wikipedia.org/wiki/State_Legislative_Council_(India)"
+}
+],
+"s": "polity",
+"title": "Extra votes for graduates and teachers in Legislative Councils",
+"why": "Composition of the Councils is a favourite polity question."
+},
+{
+"points": [
+"Article 48 asks the State to organise agriculture and animal husbandry on modern and scientific lines.",
+"It also asks the State to prohibit the slaughter of cows, calves and other milch and draught cattle.",
+"Article 48 is a Directive Principle, so courts cannot enforce it on its own.",
+"Preservation of stock is a subject in the State List.",
+"Laws on cattle slaughter therefore differ from State to State."
+],
+"refs": [
+{
+"t": "Directive Principles",
+"url": "https://en.wikipedia.org/wiki/Directive_Principles"
+}
+],
+"s": "polity",
+"title": "Cow protection and the Constitution",
+"why": "Directive Principles and the division of subjects are basic polity."
+},
+{
+"points": [
+"ISRO has approved SPADEX-2 and SPADEX-3 docking missions.",
+"The critical design review of Chandrayaan-4 is complete.",
+"IN-SPACe promotes and authorises private activity in space.",
+"NewSpace India Limited is the commercial company under the Department of Space."
+],
+"refs": [
+{
+"t": "Department of Space achievements 2026",
+"url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html"
+}
+],
+"s": "sci",
+"title": "Space economy and the space programme",
+"why": "Know which space body does what."
+}
+],
+"qs": [
+{
+"a": 2,
+"e": "Article 97 deals with the Secretariat. Article 51 is about self-defence.",
+"o": [
+"Article 2",
+"Article 51",
+"Article 97",
+"Article 108"
+],
+"q": "Which Article of the UN Charter provides for the appointment of the Secretary-General?",
+"s": "current",
+"t": "United Nations"
+},
+{
+"a": 0,
+"e": "There are five permanent and ten non-permanent members.",
+"o": [
+"10",
+"5",
+"12",
+"15"
+],
+"q": "How many non-permanent members does the UN Security Council have?",
+"s": "current",
+"t": "United Nations"
+},
+{
+"a": 3,
+"e": "The Human Rights Council is a subsidiary body of the General Assembly.",
+"o": [
+"Trusteeship Council",
+"Economic and Social Council",
+"Secretariat",
+"Human Rights Council"
+],
+"q": "Which of these is NOT a principal organ of the United Nations?",
+"s": "current",
+"t": "United Nations"
+},
+{
+"a": 1,
+"e": "About one-sixth are nominated.",
+"o": [
+"One-third",
+"One-sixth",
+"One-twelfth",
+"One-fourth"
+],
+"q": "What share of a Legislative Council is nominated by the Governor?",
+"s": "polity",
+"t": "State legislature"
+},
+{
+"a": 2,
+"e": "Article 169 requires the Assembly's resolution by special majority and a law of Parliament.",
+"o": [
+"the Governor",
+"the President by order",
+"Parliament, after a resolution of the Assembly",
+"the Election Commission"
+],
+"q": "A Legislative Council is created or abolished by",
+"s": "polity",
+"t": "State legislature"
+},
+{
+"a": 3,
+"e": "Telangana is one of the States with two Houses.",
+"o": [
+"Kerala",
+"Gujarat",
+"Odisha",
+"Telangana"
+],
+"q": "Which of these States has a Legislative Council?",
+"s": "polity",
+"t": "State legislature"
+},
+{
+"a": 0,
+"e": "It was added by the 42nd Amendment.",
+"o": [
+"protection of environment, forests and wildlife",
+"uniform civil code",
+"separation of judiciary from executive",
+"organisation of village panchayats"
+],
+"q": "Article 48A deals with",
+"s": "polity",
+"t": "Directive Principles"
+},
+{
+"a": 1,
+"e": "Part III has Fundamental Rights and Part IVA has Fundamental Duties.",
+"o": [
+"Part III",
+"Part IV",
+"Part IVA",
+"Part IX"
+],
+"q": "Directive Principles of State Policy are contained in which Part of the Constitution?",
+"s": "polity",
+"t": "Directive Principles"
+},
+{
+"a": 2,
+"e": "It is the single window body under the Department of Space.",
+"o": [
+"Department of Science and Technology",
+"Ministry of Defence",
+"Department of Space",
+"Ministry of Electronics and IT"
+],
+"q": "IN-SPACe functions under which of the following?",
+"s": "sci",
+"t": "Space"
+},
+{
+"a": 1,
+"e": "Docking is needed for sample return and for a space station.",
+"o": [
+"reusable rocket landing",
+"docking of spacecraft",
+"satellite broadband",
+"solar observation"
+],
+"q": "SpaDeX missions are mainly meant to demonstrate",
+"s": "sci",
+"t": "Space"
+}
+]
+},
+{
 "id": "exports-record-2025-26",
 "date": "2026-12-28",
 "s": "eco",
@@ -4170,6 +4424,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:Meghalaya_Hills.jpg"
 },
 {
+"id": "myanmar-earthquake-2025",
+"date": "2025-03-28",
+"s": "geo",
+"title": "Major earthquake hits central Myanmar",
+"body": "A strong earthquake of about magnitude 7.7 struck near Mandalay on 28 March 2025. It was caused by strike-slip movement on the Sagaing Fault. India sent relief under Operation Brahma, including a field hospital in Mandalay.",
+"why": "Fault types and India's disaster relief operations are asked.",
+"url": "https://en.wikipedia.org/wiki/2025_Myanmar_earthquake",
+"src": "Wikipedia",
+"mcq": {
+"a": 2,
+"e": "The motion is sideways along the fault.",
+"o": [
+"apart and downward",
+"one over the other",
+"horizontally past each other",
+"only vertically upward"
+],
+"q": "On a strike-slip fault, the two blocks of rock mainly move"
+},
+"r": 1
+},
+{
 "id": "national-water-awards-7",
 "date": "2026-12-28",
 "s": "env",
@@ -4216,6 +4492,28 @@
 "q": "Which of the following rivers form part of the boundary between India and Nepal?\n1. Mahakali (Sharda)\n2. Teesta\n3. Mechi"
 },
 "r": 1
+},
+{
+"id": "nepal-gen-z-protests-2025",
+"date": "2025-09-12",
+"s": "current",
+"title": "Protests in Nepal bring down the government",
+"body": "Youth-led protests in September 2025, set off by a ban on social media platforms and anger at corruption, led Prime Minister K. P. Sharma Oli to resign. Sushila Karki, a former Chief Justice, became interim Prime Minister on 12 September, the first woman to hold the post.",
+"why": "Political change in neighbouring countries matters for Prelims.",
+"url": "https://en.wikipedia.org/wiki/2025_Nepalese_Gen_Z_protests",
+"src": "Wikipedia",
+"mcq": {
+"a": 3,
+"e": "Nepal borders Uttarakhand, Uttar Pradesh, Bihar, West Bengal and Sikkim.",
+"o": [
+"Sikkim",
+"Bihar",
+"Uttarakhand",
+"Assam"
+],
+"q": "Which of these Indian States does NOT share a border with Nepal?"
+},
+"r": 2
 },
 {
 "id": "odisha-ucc-law-commission",
@@ -4394,6 +4692,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity.jpg"
 },
 {
+"id": "spadex-2-3-approved",
+"date": "2026-12-28",
+"s": "sci",
+"title": "Two more docking missions approved after SpaDeX",
+"body": "SPADEX-2 and SPADEX-3 have been approved. SPADEX-2 will try docking in a highly elliptical orbit and moving samples, ahead of Chandrayaan-4. SPADEX-3 will test pressurised docking with an Indian mechanism for the planned space station. Chandrayaan-4 has cleared its critical design review.",
+"why": "Docking, the space station plan and Chandrayaan-4 are linked topics.",
+"url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
+"src": "ISRO",
+"mcq": {
+"a": 0,
+"e": "It aims to bring lunar samples back to Earth, which needs docking in space.",
+"o": [
+"Lunar sample return",
+"Crewed landing on the Moon",
+"Orbiter around Venus",
+"Mars rover"
+],
+"q": "Chandrayaan-4 is planned mainly as which kind of mission?"
+},
+"r": 2,
+"img": "img/space-2026-review.jpg",
+"alt": "GSLV rocket on the launch pad at Sriharikota",
+"credit": "Indian Space Research Organisation, GODL-India, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:GSLV_Mk_III_D2_on_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre,_Sriharikota_(SDSC_SHAR).jpg"
+},
+{
 "id": "takaichi-japan-pm",
 "date": "2025-10-21",
 "s": "current",
@@ -4416,6 +4740,32 @@
 "r": 1
 },
 {
+"id": "un-interim-chief-pollard",
+"date": "2026-12-23",
+"s": "current",
+"title": "Catherine Pollard named interim UN Secretary-General",
+"body": "The UN General Assembly appointed Catherine Pollard of Guyana as a caretaker Secretary-General, as the Security Council could not agree on a successor to António Guterres. She is to serve from 1 January to 28 February 2027.",
+"why": "How the Secretary-General is chosen is a standard international organisations question.",
+"url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+"src": "Al Jazeera",
+"mcq": {
+"a": 1,
+"e": "Article 97 of the UN Charter sets out this procedure, so a permanent member's veto applies to the recommendation.",
+"o": [
+"the Security Council alone",
+"the General Assembly on the recommendation of the Security Council",
+"the International Court of Justice",
+"the General Assembly without any recommendation"
+],
+"q": "The UN Secretary-General is appointed by"
+},
+"r": 1,
+"img": "img/689864e9cffe6a4075d825ac5014eefe.jpg",
+"alt": "United Nations Headquarters in New York",
+"credit": "Neptuul, CC BY-SA 3.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_in_New_York_City,_view_from_Roosevelt_Island.jpg"
+},
+{
 "id": "un-ocean-conference-nice",
 "date": "2025-06-09",
 "s": "env",
@@ -4436,6 +4786,28 @@
 "q": "The High Seas Treaty was adopted under which convention?"
 },
 "r": 1
+},
+{
+"id": "us-strikes-cuba-2026",
+"date": "2026-12-28",
+"s": "current",
+"title": "United States carries out air strikes on Cuba",
+"body": "The United States struck a military facility and a naval shipyard in Havana on 28 December 2026, saying it aimed to end Cuba's drone and missile programme. Cuba called it a breach of international law, cut diplomatic ties and asked the United Nations for emergency sessions.",
+"why": "Use of force under the UN Charter and Caribbean geography can be asked.",
+"url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+"src": "Al Jazeera",
+"mcq": {
+"a": 3,
+"e": "The Windward Passage lies between Cuba and Hispaniola, and the Yucatan Channel between Cuba and Mexico.",
+"o": [
+"Windward Passage",
+"Yucatan Channel",
+"Mona Passage",
+"Straits of Florida"
+],
+"q": "Which water body separates Cuba from the Florida peninsula?"
+},
+"r": 3
 },
 {
 "id": "vande-mataram-150",
