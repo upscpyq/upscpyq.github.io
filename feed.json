@@ -2270,6 +2270,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:A_Western_Hoolock_Gibbon_Family_at_Hoollongapar_Gibbon_Sanctuary,_Jorhat_-_Assam.jpg"
 },
 {
+"id": "bihar-gi-bathua-mango-malbhog-rice",
+"date": "2026-12-24",
+"s": "eco",
+"title": "Two more Bihar products get GI tags",
+"body": "Bathua mango of Samastipur and Malbhog rice of Bhagalpur received Geographical Indication tags on 24 December 2026.",
+"why": "GI products and their places are frequent match-the-pair questions.",
+"url": "https://gk365.in/daily-current-affairs/daily-gk-30th-dec-2026/",
+"src": "GK365",
+"mcq": {
+"a": 1,
+"e": "The Geographical Indications of Goods (Registration and Protection) Act was passed in 1999.",
+"o": [
+"1970",
+"1999",
+"2002",
+"2005"
+],
+"q": "Geographical Indications in India are governed by a law passed in"
+},
+"r": 1
+},
+{
 "id": "birsa-munda-150",
 "date": "2025-11-15",
 "s": "history",
@@ -4078,6 +4100,262 @@
 ]
 },
 {
+"id": "ed-2026-12-30",
+"date": "2026-12-30",
+"kind": "ed",
+"items": [
+{
+"points": [
+"Sheikh Hasina tried to return to Bangladesh through Petrapole on 28 December and could not enter.",
+"India and Bangladesh signed an extradition treaty in 2013.",
+"Extradition in India is governed by the Extradition Act, 1962.",
+"Extradition treaties usually allow refusal for offences of a political character."
+],
+"refs": [
+{
+"t": "Return attempt at Petrapole",
+"url": "https://newsonair.gov.in/former-bangladesh-prime-minister-sheikh-hasina-fails-to-enter-bangladesh/"
+}
+],
+"s": "current",
+"title": "Sheikh Hasina and the question of extradition",
+"why": "Extradition law and neighbourhood relations are both relevant."
+},
+{
+"points": [
+"The World Bank puts extreme poverty at living below 3 US dollars a day.",
+"Its brief says India's share below that line fell from 27.1% in 2011 to 2.6% in 2023.",
+"NITI Aayog's National Multidimensional Poverty Index looks at health, education and living standards.",
+"People just above the line can slip back after a job loss or illness."
+],
+"refs": [
+{
+"t": "India Poverty and Equity Brief",
+"url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355616&reg=3&lang=1"
+}
+],
+"s": "eco",
+"title": "Measuring poverty beyond one number",
+"why": "Poverty lines and indices are standard economy questions."
+},
+{
+"points": [
+"The 106th Amendment of 2023 reserves about one-third of seats for women in the Lok Sabha and State Assemblies.",
+"It does not apply to the Rajya Sabha or Legislative Councils.",
+"The reservation starts only after a new census and delimitation.",
+"It is to last 15 years from commencement.",
+"The 131st Amendment Bill failed in the Lok Sabha in April 2026 for want of a two-thirds majority."
+],
+"refs": [
+{
+"t": "Women's reservation",
+"url": "https://en.wikipedia.org/wiki/Women%27s_Reservation_Bill"
+}
+],
+"s": "polity",
+"title": "Women's reservation and the wait for delimitation",
+"why": "A leading polity topic."
+},
+{
+"points": [
+"El Niño is the unusual warming of the central and eastern tropical Pacific.",
+"The WMO expected the current event to become very strong, peaking near the end of 2026.",
+"El Niño often weakens India's southwest monsoon.",
+"Weak winds and little rain can keep winter pollution over north India for longer."
+],
+"refs": [
+{
+"t": "WMO on El Niño",
+"url": "https://wmo.int/media/press-release/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027"
+}
+],
+"s": "geo",
+"title": "A very strong El Niño and what it can bring",
+"why": "Links geography with environment."
+}
+],
+"qs": [
+{
+"a": 2,
+"e": "The Extradition Act, 1962 lays down the procedure.",
+"o": [
+"Foreigners Act, 1946",
+"Passports Act, 1967",
+"Extradition Act, 1962",
+"Citizenship Act, 1955"
+],
+"q": "Extradition in India is governed mainly by the",
+"s": "current",
+"t": "Extradition"
+},
+{
+"a": 0,
+"e": "West Bengal's border is the longest.",
+"o": [
+"West Bengal",
+"Tripura",
+"Assam",
+"Meghalaya"
+],
+"q": "Which Indian State has the longest border with Bangladesh?",
+"s": "current",
+"t": "India-Bangladesh"
+},
+{
+"a": 1,
+"e": "These three carry equal weight.",
+"o": [
+"Income, jobs and savings",
+"Health, education and standard of living",
+"Food, fuel and finance",
+"Land, housing and credit"
+],
+"q": "The National Multidimensional Poverty Index covers which three broad dimensions?",
+"s": "eco",
+"t": "Poverty"
+},
+{
+"a": 3,
+"e": "NITI Aayog publishes them.",
+"o": [
+"Reserve Bank of India",
+"Finance Commission",
+"Ministry of Rural Development",
+"NITI Aayog"
+],
+"q": "The national multidimensional poverty reports for India are released by",
+"s": "eco",
+"t": "Poverty"
+},
+{
+"a": 3,
+"e": "The 101st is GST, the 103rd is the economically weaker sections quota and the 105th restores State OBC lists.",
+"o": [
+"101st",
+"103rd",
+"105th",
+"106th"
+],
+"q": "Which Amendment provides reservation for women in the Lok Sabha?",
+"s": "polity",
+"t": "Women's reservation"
+},
+{
+"a": 1,
+"e": "This is the special majority.",
+"o": [
+"a simple majority of those present",
+"a majority of total membership and two-thirds of those present and voting",
+"two-thirds of total membership",
+"a three-fourths majority"
+],
+"q": "A Constitution Amendment Bill under Article 368 needs, in each House,",
+"s": "polity",
+"t": "Constitution amendment"
+},
+{
+"a": 0,
+"e": "Article 329 bars courts from questioning laws on delimitation.",
+"o": [
+"cannot be called in question in any court",
+"need approval of the Rajya Sabha",
+"can be changed by the State Assembly",
+"are only advisory"
+],
+"q": "The Delimitation Commission's orders",
+"s": "polity",
+"t": "Delimitation"
+},
+{
+"a": 2,
+"e": "It is part of the El Niño Southern Oscillation.",
+"o": [
+"Northern Indian Ocean",
+"North Atlantic",
+"Central and eastern tropical Pacific",
+"Southern Ocean"
+],
+"q": "El Niño refers to warming of which ocean waters?",
+"s": "geo",
+"t": "El Niño"
+},
+{
+"a": 0,
+"e": "A positive dipole can offset some of El Niño's effect on the monsoon.",
+"o": [
+"western Indian Ocean is warmer than the eastern",
+"eastern Indian Ocean is warmer than the western",
+"whole ocean is cooler",
+"Pacific trade winds stop"
+],
+"q": "A positive Indian Ocean Dipole means that the",
+"s": "geo",
+"t": "El Niño"
+},
+{
+"a": 3,
+"e": "The index uses eight pollutants and carbon dioxide is not one.",
+"o": [
+"PM2.5",
+"Ammonia",
+"Ozone",
+"Carbon dioxide"
+],
+"q": "Which of these is NOT among the pollutants in India's National Air Quality Index?",
+"s": "env",
+"t": "Air quality"
+}
+]
+},
+{
+"id": "eighth-economic-census-outlay",
+"date": "2026-12-28",
+"s": "eco",
+"title": "Eighth Economic Census to cost about 1,564 crore rupees",
+"body": "The government told the Rajya Sabha that the Eighth Economic Census has an outlay of 1,563.83 crore rupees, with about nine months of data collection.",
+"why": "Know what the Economic Census counts.",
+"url": "https://gk365.in/daily-current-affairs/daily-gk-30th-dec-2026/",
+"src": "GK365",
+"mcq": {
+"a": 2,
+"e": "It counts establishments across the country. Land holdings are covered by the Agriculture Census.",
+"o": [
+"household consumption",
+"agricultural land holdings",
+"establishments doing economic activity",
+"foreign direct investment"
+],
+"q": "India's Economic Census mainly collects data on"
+},
+"r": 8
+},
+{
+"id": "eos-n1-launch-failure",
+"date": "2026-01-12",
+"s": "sci",
+"title": "PSLV-C62 fails to put EOS-N1 into orbit",
+"body": "ISRO's PSLV-C62 launched on 12 January 2026 did not reach orbit because of a disturbance in its third stage. The hyperspectral Earth imaging satellite EOS-N1 was lost.",
+"why": "Know PSLV's stages and what hyperspectral imaging does.",
+"url": "https://en.wikipedia.org/wiki/EOS-N1",
+"src": "Wikipedia",
+"mcq": {
+"a": 2,
+"e": "The PSLV's first and third stages are solid and the second and fourth are liquid.",
+"o": [
+"liquid fuel",
+"cryogenic fuel",
+"solid fuel",
+"ion propulsion"
+],
+"q": "The third stage of the PSLV uses"
+},
+"r": 1,
+"img": "img/space-2026-review.jpg",
+"alt": "GSLV rocket on the launch pad at Sriharikota",
+"credit": "Indian Space Research Organisation, GODL-India, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:GSLV_Mk_III_D2_on_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre,_Sriharikota_(SDSC_SHAR).jpg"
+},
+{
 "id": "exports-record-2025-26",
 "date": "2026-12-28",
 "s": "eco",
@@ -4344,6 +4622,28 @@
 "r": 1
 },
 {
+"id": "israel-recognises-somaliland",
+"date": "2025-12-26",
+"s": "current",
+"title": "Israel recognises Somaliland",
+"body": "On 26 December 2025 Israel became the first member of the United Nations to recognise Somaliland as independent. Somalia, which claims the territory, does not accept this.",
+"why": "The Horn of Africa and its coastlines are map favourites.",
+"url": "https://en.wikipedia.org/wiki/Israeli_recognition_of_Somaliland",
+"src": "Wikipedia",
+"mcq": {
+"a": 0,
+"e": "It lies on the southern shore of the Gulf of Aden.",
+"o": [
+"Gulf of Aden",
+"Persian Gulf",
+"Gulf of Guinea",
+"Black Sea"
+],
+"q": "Somaliland has a coastline on which water body?"
+},
+"r": 1
+},
+{
 "id": "jute-countervailing-duty-2026",
 "date": "2026-12-28",
 "s": "eco",
@@ -4519,6 +4819,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:Entrance_of_Raigad_Fort,_Raigad_district,_Maharashtra,_India_(2018).jpg"
 },
 {
+"id": "marine-protected-areas-evaluation-2026",
+"date": "2026-12-29",
+"s": "env",
+"title": "Coastal and marine protected areas get a report card",
+"body": "An evaluation by the Wildlife Institute of India covered 108 of 132 coastal and marine protected areas. The national score is 48.71 per cent. The Gulf of Mannar and Thane Creek share the top score.",
+"why": "Know major marine protected areas and their States.",
+"url": "https://gk365.in/daily-current-affairs/daily-gk-30th-dec-2026/",
+"src": "GK365",
+"mcq": {
+"a": 3,
+"e": "It lies off the Tamil Nadu coast and is known for coral reefs and the dugong.",
+"o": [
+"Gujarat",
+"Odisha",
+"Kerala",
+"Tamil Nadu"
+],
+"q": "The Gulf of Mannar Marine National Park is in which State?"
+},
+"r": 2,
+"img": "img/olive-ridley-tags.jpg",
+"alt": "Olive Ridley turtle with a tracker on its shell",
+"credit": "USFWS Pacific Southwest Region, Public domain, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Coral_with_her_GPS_tracker.jpg"
+},
+{
 "id": "meghalaya-rat-hole-blast",
 "date": "2026-12-25",
 "s": "env",
@@ -4544,6 +4870,28 @@
 "alt": "Hills of Meghalaya",
 "credit": "ঈশান জ্যোতি বৰা, CC BY-SA 4.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Meghalaya_Hills.jpg"
+},
+{
+"id": "murujuga-world-heritage",
+"date": "2025-07-11",
+"s": "history",
+"title": "Murujuga rock art becomes a World Heritage site",
+"body": "The World Heritage Committee, meeting in Paris in July 2025, listed the Murujuga Cultural Landscape in Western Australia. It holds a very large collection of ancient rock art, with over a million engravings.",
+"why": "New World Heritage sites and their countries are asked.",
+"url": "https://en.wikipedia.org/wiki/Murujuga",
+"src": "Wikipedia",
+"mcq": {
+"a": 1,
+"e": "The rock shelters of Bhimbetka in Madhya Pradesh are known for prehistoric paintings.",
+"o": [
+"Lothal",
+"Bhimbetka",
+"Sanchi",
+"Hampi"
+],
+"q": "Which Indian site is a World Heritage property known for prehistoric rock paintings?"
+},
+"r": 1
 },
 {
 "id": "myanmar-earthquake-2025",
@@ -4840,6 +5188,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:GangaiKonda_Cholapuram(Front_View).JPG"
 },
 {
+"id": "rbi-trend-progress-2025-26",
+"date": "2026-12-28",
+"s": "eco",
+"title": "Bad loans of banks fall to 1.7%, says RBI report",
+"body": "The RBI's report on Trend and Progress of Banking in India 2025-26 says the gross non-performing assets ratio fell from 2.2 per cent to 1.7 per cent by March 2026. The amount involved in frauds rose to 48,379 crore rupees, though the number of cases fell.",
+"why": "Know which reports the RBI brings out and what an NPA is.",
+"url": "https://gk365.in/daily-current-affairs/daily-gk-30th-dec-2026/",
+"src": "GK365",
+"mcq": {
+"a": 2,
+"e": "The 90 day norm applies to term loans of banks.",
+"o": [
+"30 days",
+"60 days",
+"90 days",
+"180 days"
+],
+"q": "A term loan is generally classed as a non-performing asset when interest or principal is overdue for more than"
+},
+"r": 7,
+"img": "img/rbi-repo-6.jpg",
+"alt": "Reserve Bank of India office building in Bhubaneswar",
+"credit": "Subhrasingh, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:RBI_Bhubaneswar.jpg"
+},
+{
 "id": "russia-recognises-taliban-2025",
 "date": "2025-07-03",
 "s": "current",
@@ -4958,6 +5332,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:GSLV_Mk_III_D2_on_Second_Launch_Pad_of_Satish_Dhawan_Space_Centre,_Sriharikota_(SDSC_SHAR).jpg"
 },
 {
+"id": "st-human-development-report-2025",
+"date": "2026-12-29",
+"s": "current",
+"title": "Sikkim tops a human development report on Scheduled Tribes",
+"body": "A Scheduled Tribes Human Development Report ranks Sikkim first among 22 States with a score of 0.89 and Madhya Pradesh last with 0.66. The Institute for Human Development prepared it for the Ministry of Tribal Affairs using data from 2019 to 2021.",
+"why": "Index reports and who prepares them are asked.",
+"url": "https://gk365.in/daily-current-affairs/daily-gk-30th-dec-2026/",
+"src": "GK365",
+"mcq": {
+"a": 0,
+"e": "Article 342 deals with Scheduled Tribes and Article 341 with Scheduled Castes.",
+"o": [
+"Article 342",
+"Article 341",
+"Article 340",
+"Article 339"
+],
+"q": "Under which Article does the President specify Scheduled Tribes?"
+},
+"r": 4
+},
+{
 "id": "takaichi-japan-pm",
 "date": "2025-10-21",
 "s": "current",
@@ -5024,6 +5420,28 @@
 "London Convention on dumping"
 ],
 "q": "The High Seas Treaty was adopted under which convention?"
+},
+"r": 1
+},
+{
+"id": "us-captures-maduro-2026",
+"date": "2026-01-03",
+"s": "current",
+"title": "United States captures Venezuela's President",
+"body": "On 3 January 2026 the United States carried out a military operation in Venezuela and captured President Nicolás Maduro, who was flown to New York to face drug charges. Delcy Rodríguez was sworn in as acting President on 5 January.",
+"why": "Use of force, sovereignty and the location of Venezuela can be asked.",
+"url": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Venezuela",
+"src": "Wikipedia",
+"mcq": {
+"a": 3,
+"e": "Venezuela borders Colombia, Brazil and Guyana.",
+"o": [
+"Colombia",
+"Brazil",
+"Guyana",
+"Ecuador"
+],
+"q": "Which of these countries does NOT border Venezuela?"
 },
 "r": 1
 },
