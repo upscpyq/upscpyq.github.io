@@ -5512,6 +5512,32 @@
 "r": 1
 },
 {
+"id": "winter-session-2026-ends",
+"date": "2026-12-30",
+"s": "polity",
+"title": "Parliament's Winter Session ends",
+"body": "Both Houses were adjourned sine die on 30 December 2026 after a short Winter Session of seven sittings that began on 21 December. The Rajya Sabha Chairman said eight key Bills were passed, and the Rajya Sabha recorded 119 per cent productivity.",
+"why": "Know the difference between adjournment, adjournment sine die, prorogation and dissolution.",
+"url": "https://businessupturn.com/nation/parliament-adjourned-sine-die-after-seven-sitting-winter-session-eight-bills-passed-rajya-sabha-productivity-at-119/",
+"src": "Business Upturn",
+"mcq": {
+"a": 1,
+"e": "Adjournment sine die ends the sitting without a date. Prorogation by the President ends the session.",
+"o": [
+"the Speaker, by adjournment sine die",
+"the President, by prorogation",
+"the Prime Minister, by resolution",
+"the Rajya Sabha Chairman, by adjournment"
+],
+"q": "A session of a House of Parliament is brought to an end by"
+},
+"r": 1,
+"img": "img/delimitation-132nd.jpg",
+"alt": "The new Lok Sabha chamber in the Parliament building",
+"credit": "Ministry of Parliamentary Affairs, GODL-India, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg"
+},
+{
 "id": "world-bank-poverty-2026",
 "date": "2026-10-30",
 "s": "eco",
