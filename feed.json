@@ -2169,6 +2169,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Stadium_Delhi.jpg"
 },
 {
+"id": "armenia-azerbaijan-washington-2025",
+"date": "2025-08-08",
+"s": "current",
+"title": "Armenia and Azerbaijan sign a peace framework in Washington",
+"body": "On 8 August 2025 the two South Caucasus neighbours signed an initial US brokered peace agreement at the White House. It includes a transit corridor through Armenia called the Trump Route for International Peace and Prosperity.",
+"why": "Map questions use the South Caucasus, Nagorno Karabakh and the Caspian region.",
+"url": "https://www.dawn.com/news/1929655/azerbaijan-and-armenia-sign-peace-deal-at-white-house",
+"src": "Dawn",
+"mcq": {
+"a": 2,
+"e": "Armenia is landlocked and does not touch the Caspian. The five littoral states are Azerbaijan, Iran, Kazakhstan, Russia and Turkmenistan.",
+"o": [
+"Azerbaijan",
+"Kazakhstan",
+"Armenia",
+"Turkmenistan"
+],
+"q": "Which of the following countries does NOT have a coastline on the Caspian Sea?"
+},
+"r": 1,
+"img": "img/cbd-cop17-yerevan.jpg",
+"alt": "Yerevan with Mount Ararat behind it",
+"credit": "Սէրուժ Ուրիշեան (Serouj Ourishian), CC BY-SA 3.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_the_Yerevan_skyline.jpg"
+},
+{
 "id": "article-142-district-judge",
 "date": "2026-12-24",
 "s": "polity",
@@ -2438,6 +2464,32 @@
 "alt": "North Block of the Secretariat in New Delhi",
 "credit": "juggadery, CC BY-SA 2.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Delhi_Rajpath_7_-_Secretariat_North_Block_(27911309647).jpg"
+},
+{
+"id": "china-medog-dam-begins-2025",
+"date": "2025-07-19",
+"s": "geo",
+"title": "China starts a mega dam on the Yarlung Tsangpo",
+"body": "China began building the Medog hydropower project in Tibet on 19 July 2025, on the river that becomes the Brahmaputra downstream. It is planned at about 60 gigawatts, with operation expected around 2033.",
+"why": "The river's course, lower riparian concerns for India and Bangladesh and seismic risk matter.",
+"url": "https://en.wikipedia.org/wiki/Medog_Hydropower_Station",
+"src": "Wikipedia",
+"mcq": {
+"a": 1,
+"e": "It enters as the Siang (Dihang). After joining the Dibang and Lohit in Assam it is called the Brahmaputra.",
+"o": [
+"Lohit",
+"Siang",
+"Subansiri",
+"Dibang"
+],
+"q": "The Yarlung Tsangpo enters India in Arunachal Pradesh, where it is known as the"
+},
+"r": 2,
+"img": "img/siang-project-visit.jpg",
+"alt": "Road to the Ranaghat bridge over the Siang river in Arunachal Pradesh",
+"credit": "Anu007bora, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Ranaghat_Bridge_over_River_Siang_%28Brahmaputra%29.jpg"
 },
 {
 "id": "cold-desert-biosphere-reserve",
@@ -4382,6 +4434,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Port_(JNPT).jpg"
 },
 {
+"id": "forest-rights-act-20-years",
+"date": "2026-12-29",
+"s": "env",
+"title": "Forest Rights Act completes 20 years",
+"body": "The Forest Rights Act of 2006 has completed 20 years. About 25.42 lakh titles had been distributed by 31 August 2026, with Chhattisgarh having the most at 5.34 lakh.",
+"why": "Gram Sabha powers, individual and community forest rights, and tribal welfare are asked often.",
+"url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-30th-december-2026/",
+"src": "Bankersadda",
+"mcq": {
+"a": 2,
+"e": "The Gram Sabha initiates the process. Claims then go to sub divisional and district level committees.",
+"o": [
+"District Collector",
+"Forest Department",
+"Gram Sabha",
+"National Board for Wildlife"
+],
+"q": "Under the Forest Rights Act, 2006, which body starts the process of deciding forest rights claims?"
+},
+"r": 4,
+"img": "img/pesa-30-years.jpg",
+"alt": "Gram Sabha meeting at Mendha Lekha in Maharashtra",
+"credit": "Mendhalekha, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Gram_sabha_meeting_at_Mendha_Lekha.jpg"
+},
+{
 "id": "g20-johannesburg-2025",
 "date": "2025-11-22",
 "s": "current",
@@ -4520,6 +4598,28 @@
 "q": "The Afar region, known for active volcanoes, is where which of the following meet?"
 },
 "r": 1
+},
+{
+"id": "iaf-avalanche-relief-zoji-la",
+"date": "2026-12-30",
+"s": "geo",
+"title": "Air Force runs avalanche relief near Zoji La",
+"body": "The Indian Air Force began relief work in avalanche hit parts of Kashmir and Ladakh. Helicopters evacuated injured people from the Minamarg area, airlifted civilians and dropped food and medicines.",
+"why": "Zoji La, the Zojila tunnel and avalanche management are useful map and disaster topics.",
+"url": "https://www.legacyias.com/pib-summaries-30-december-2026/",
+"src": "Legacy IAS (PIB summary)",
+"mcq": {
+"a": 2,
+"e": "Zoji La on NH 1 links the Kashmir valley with Dras and Kargil in Ladakh.",
+"o": [
+"the Kullu valley",
+"the Lahaul valley",
+"the Dras region of Ladakh",
+"the Chumbi valley"
+],
+"q": "Zoji La pass connects the Kashmir valley with"
+},
+"r": 4
 },
 {
 "id": "iip-november-2026",
@@ -4688,6 +4788,28 @@
 "Continental rift valleys"
 ],
 "q": "The largest earthquakes mostly occur at which kind of plate boundary?"
+},
+"r": 1
+},
+{
+"id": "krasheninnikov-eruption-2025",
+"date": "2025-08-03",
+"s": "geo",
+"title": "Kamchatka's Krasheninnikov volcano erupts after centuries",
+"body": "Russia's Krasheninnikov volcano erupted on 3 August 2025, sending ash about 6 km high. It was described as its first confirmed eruption in centuries and came days after an 8.8 magnitude earthquake off Kamchatka.",
+"why": "Earthquakes, volcanoes and the Pacific Ring of Fire are core physical geography.",
+"url": "https://www.pbs.org/newshour/science/krasheninnikov-volcano-in-russias-far-east-erupts-for-first-time-in-centuries",
+"src": "PBS NewsHour",
+"mcq": {
+"a": 0,
+"e": "Kamchatka in the Russian Far East separates the Sea of Okhotsk from the Pacific.",
+"o": [
+"Sea of Okhotsk",
+"Sea of Japan",
+"Yellow Sea",
+"East Siberian Sea"
+],
+"q": "The Kamchatka Peninsula lies between the Pacific Ocean and the"
 },
 "r": 1
 },
@@ -5188,6 +5310,54 @@
 "page": "https://commons.wikimedia.org/wiki/File:GangaiKonda_Cholapuram(Front_View).JPG"
 },
 {
+"id": "rare-earth-magnet-loi-2026",
+"date": "2026-12-30",
+"s": "sci",
+"title": "Five firms picked to make rare earth magnets",
+"body": "The Ministry of Heavy Industries issued letters of intent to five beneficiaries for 5,400 tonnes a year of sintered rare earth permanent magnet capacity. The scheme has an outlay of Rs 7,280 crore and aims at 6,000 tonnes a year of integrated capacity.",
+"why": "Links critical minerals, monazite sands, electric vehicles and China's export controls.",
+"url": "https://www.legacyias.com/pib-summaries-30-december-2026/",
+"src": "Legacy IAS (PIB summary)",
+"mcq": {
+"a": 1,
+"e": "IREL (India) Limited works under the Department of Atomic Energy and processes monazite, which also carries thorium.",
+"o": [
+"Hindustan Copper Limited",
+"IREL (India) Limited",
+"National Aluminium Company",
+"MOIL Limited"
+],
+"q": "In India, rare earth elements are processed from monazite mainly by"
+},
+"r": 5
+},
+{
+"id": "rbi-digital-fraud-compensation-2027",
+"date": "2026-12-31",
+"s": "eco",
+"title": "RBI's digital fraud compensation starts on 1 January 2027",
+"body": "For frauds from 1 January 2027, an individual who loses up to Rs 50,000, even through their own negligence, can get 85 per cent of the net loss or Rs 25,000, whichever is lower. The fraud must be reported to the bank and to 1930 or the cyber crime portal within five days, and the benefit can be claimed only once.",
+"why": "Customer protection by the RBI and cyber fraud are current economy and security themes.",
+"url": "https://www.timesindian.com/business/rbi-digital-fraud-compensation-2027-who-gets-up-to-rs-25-000",
+"src": "Times Indian",
+"mcq": {
+"a": 0,
+"e": "1930 is the cyber financial fraud helpline. 1098 is for children, 1091 for women and 14567 for senior citizens.",
+"o": [
+"1930",
+"1098",
+"1091",
+"14567"
+],
+"q": "The national cyber crime helpline number for reporting financial fraud in India is"
+},
+"r": 5,
+"img": "img/rbi-repo-6.jpg",
+"alt": "Reserve Bank of India office building in Bhubaneswar",
+"credit": "Subhrasingh, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:RBI_Bhubaneswar.jpg"
+},
+{
 "id": "rbi-trend-progress-2025-26",
 "date": "2026-12-28",
 "s": "eco",
@@ -5306,6 +5476,32 @@
 "r": 6
 },
 {
+"id": "six-states-drought-2026",
+"date": "2026-12-30",
+"s": "geo",
+"title": "Six states declare drought for 2026",
+"body": "Karnataka, Maharashtra, Andhra Pradesh, Telangana, Rajasthan and Gujarat have declared drought in 2026. Five of them sought aid from the National Disaster Response Fund totalling about Rs 78,566 crore, with Maharashtra asking for the most.",
+"why": "Drought declaration, disaster funds and monsoon behaviour link geography with governance.",
+"url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-30th-december-2026/",
+"src": "Bankersadda",
+"mcq": {
+"a": 0,
+"e": "Section 46 of the Disaster Management Act, 2005 provides for the National Disaster Response Fund.",
+"o": [
+"the Disaster Management Act, 2005",
+"Article 280 of the Constitution",
+"the Environment (Protection) Act, 1986",
+"the Essential Commodities Act, 1955"
+],
+"q": "The National Disaster Response Fund is constituted under"
+},
+"r": 3,
+"img": "img/87c4b056dec0c3ff98b3aca62f237477.jpg",
+"alt": "Cracked dry earth",
+"credit": "Tomas Castelazo, CC BY 3.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Drought.jpg"
+},
+{
 "id": "spadex-2-3-approved",
 "date": "2026-12-28",
 "s": "sci",
@@ -5372,6 +5568,28 @@
 "Japan"
 ],
 "q": "Which of the following is a member of the Quad?"
+},
+"r": 1
+},
+{
+"id": "thailand-cambodia-ceasefire-2025",
+"date": "2025-12-27",
+"s": "current",
+"title": "Thailand and Cambodia sign a new ceasefire",
+"body": "On 27 December 2025 the defence ministers of the two countries signed a ceasefire after weeks of renewed border fighting. An earlier truce in July 2025, brokered by Malaysia with US pressure, had broken down.",
+"why": "ASEAN, its members and boundary disputes in South East Asia are useful for map questions.",
+"url": "https://www.npr.org/2025/12/27/g-s1-103785/thailand-cambodia-new-ceasefire-agreement",
+"src": "NPR",
+"mcq": {
+"a": 1,
+"e": "The International Court of Justice ruled in 1962 that the temple stands on Cambodian territory.",
+"o": [
+"Permanent Court of Arbitration",
+"International Court of Justice",
+"ASEAN Regional Forum",
+"UN Trusteeship Council"
+],
+"q": "The Preah Vihear temple, long disputed between Thailand and Cambodia, was held to lie in Cambodia by the"
 },
 "r": 1
 },
@@ -5466,6 +5684,28 @@
 "q": "Which water body separates Cuba from the Florida peninsula?"
 },
 "r": 3
+},
+{
+"id": "us-unesco-exit-takes-effect",
+"date": "2026-12-31",
+"s": "current",
+"title": "US exit from UNESCO takes effect",
+"body": "The United States leaves UNESCO on 31 December 2026, as announced in July 2025. It had also left in 1984 and announced an exit in 2017, returning each time. It cited the agency's admission of Palestine and what it called divisive causes.",
+"why": "UNESCO, its sites and programmes and changes in US membership are common Prelims material.",
+"url": "https://www.irishtimes.com/world/us/2025/07/22/trump-pulls-us-out-of-un-cultural-agency-unesco",
+"src": "The Irish Times",
+"mcq": {
+"a": 3,
+"e": "UNESCO is headquartered in Paris. It was founded in 1945.",
+"o": [
+"Geneva",
+"Vienna",
+"New York",
+"Paris"
+],
+"q": "The headquarters of UNESCO is located in"
+},
+"r": 4
 },
 {
 "id": "vande-mataram-150",
