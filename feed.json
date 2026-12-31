@@ -5358,6 +5358,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:RBI_Bhubaneswar.jpg"
 },
 {
+"id": "rbi-financial-stability-report-dec-2026",
+"date": "2026-12-30",
+"s": "eco",
+"title": "RBI's Financial Stability Report flags global, cyber and AI risks",
+"body": "The RBI's December 2026 Financial Stability Report says the Indian financial system remains resilient, with banks and NBFCs holding adequate capital and liquidity and better asset quality. It points to geopolitical shocks, cyber attacks and AI related risks as threats.",
+"why": "Know who publishes which report, and terms such as stress test, capital ratio and systemic risk.",
+"url": "https://newsonair.gov.in/rbi-says-indian-financial-system-remains-resilient-amid-global-uncertainties/",
+"src": "News On AIR",
+"mcq": {
+"a": 3,
+"e": "The RBI publishes it twice a year, reflecting the assessment of risks by a sub committee of the Financial Stability and Development Council.",
+"o": [
+"Ministry of Finance",
+"Securities and Exchange Board of India",
+"NITI Aayog",
+"Reserve Bank of India"
+],
+"q": "In India, the Financial Stability Report is published by the"
+},
+"r": 6,
+"img": "img/rbi-repo-6.jpg",
+"alt": "Reserve Bank of India office building in Bhubaneswar",
+"credit": "Subhrasingh, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:RBI_Bhubaneswar.jpg"
+},
+{
 "id": "rbi-trend-progress-2025-26",
 "date": "2026-12-28",
 "s": "eco",
