@@ -2143,6 +2143,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:Buddhist_Stupa_containing_relics_of_Buddha,_National_Museum,_New_Delhi.jpg"
 },
 {
+"id": "afghanistan-kunar-earthquake-2025",
+"date": "2025-08-31",
+"s": "geo",
+"title": "Deadly earthquake strikes eastern Afghanistan",
+"body": "A magnitude 6 earthquake hit eastern Afghanistan on 31 August 2025, with Kunar, Nangarhar and Laghman among the worst affected provinces. More than 1,400 people died.",
+"why": "The Hindu Kush belt is a key example of seismicity from plate collision.",
+"url": "https://www.downtoearth.org.in/natural-disasters/massive-earthquake-hits-afghanistan-1400-dead-thousands-affected",
+"src": "Down To Earth",
+"mcq": {
+"a": 0,
+"e": "The northward moving Indian plate collides with the Eurasian plate, building the Himalaya and Hindu Kush.",
+"o": [
+"Eurasian plate",
+"African plate",
+"Pacific plate",
+"Nazca plate"
+],
+"q": "Frequent earthquakes in the Hindu Kush region are mainly linked to the collision of the Indian plate with the"
+},
+"r": 2
+},
+{
 "id": "anti-doping-bill-passed-parliament",
 "date": "2026-12-29",
 "s": "polity",
@@ -2612,6 +2634,32 @@
 "alt": "Lighted diyas for Diwali",
 "credit": "humdingor, CC BY-SA 2.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Diwali_Diyas_Lamps.jpg"
+},
+{
+"id": "delimitation-commission-2026",
+"date": "2026-12-31",
+"s": "polity",
+"title": "Centre sets up a new Delimitation Commission",
+"body": "The Centre has constituted a Delimitation Commission headed by retired Supreme Court judge Justice Satish Chandra Sharma. Chief Election Commissioner Gyanesh Kumar is an ex officio member, along with the State Election Commissioners of the States concerned. Its tenure is two years.",
+"why": "Delimitation decides Lok Sabha and Assembly seats and is linked to the women's reservation law.",
+"url": "https://newsonair.gov.in/centre-constitutes-delimitation-commission-to-redraw-boundaries-of-lok-sabha-and-state-assembly-constituencies-in-view-of-changes-in-population/",
+"src": "News On AIR",
+"mcq": {
+"a": 1,
+"e": "Article 82 deals with readjustment after each Census. Article 170 covers State Assemblies.",
+"o": [
+"Article 280",
+"Article 82",
+"Article 324",
+"Article 263"
+],
+"q": "Readjustment of Lok Sabha seats and constituencies after each Census is provided for in which Article of the Constitution?"
+},
+"r": 9,
+"img": "img/delimitation-132nd.jpg",
+"alt": "The new Lok Sabha chamber in the Parliament building",
+"credit": "Ministry of Parliamentary Affairs, GODL-India, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg"
 },
 {
 "id": "dweepotsav-2026",
@@ -4360,6 +4408,231 @@
 ]
 },
 {
+"id": "ed-2026-12-31",
+"date": "2026-12-31",
+"kind": "ed",
+"items": [
+{
+"points": [
+"Tamil Nadu has declared all 38 districts drought hit after a weak northeast monsoon.",
+"It announced a Rs 6,000 crore package for relief and rural work.",
+"Drought relief can draw on the State and National Disaster Response Funds.",
+"Restoring water bodies and fodder supply are part of longer term preparation."
+],
+"refs": [
+{
+"t": "Oneindia: Tamil Nadu drought relief",
+"url": "https://www.oneindia.com/chennai/tamil-nadu-declares-all-38-districts-drought-hit-cm-vijay-announces-rs-6-000-crore-relief-8302901.html"
+}
+],
+"s": "geo",
+"title": "Drought relief and water security",
+"why": "Northeast monsoon, drought declaration and disaster funds."
+},
+{
+"points": [
+"Article 2(4) of the UN Charter bars the threat or use of force against other states.",
+"Article 51 keeps the right of self defence if an armed attack occurs.",
+"Force before an attack is disputed, and the classic test asks for imminence, necessity and proportion.",
+"Self defence measures must be reported to the Security Council."
+],
+"refs": [
+{
+"t": "UN Charter, Article 51 (Wikipedia)",
+"url": "https://en.wikipedia.org/wiki/Article_51_of_the_United_Nations_Charter"
+}
+],
+"s": "current",
+"title": "Limits of anticipatory self defence",
+"why": "UN Charter rules on the use of force."
+},
+{
+"points": [
+"India produced 253.81 million tonnes of milk in 2025-26, about a quarter of world output.",
+"Per capita availability was 492 grams a day.",
+"Annual growth has slowed, to about 2.4 per cent.",
+"Feed and fodder supply, cattle productivity and cooperative support shape further growth."
+],
+"refs": [
+{
+"t": "DD News: milk production 2025-26",
+"url": "https://ddnews.gov.in/en/indias-milk-production-reaches-253-81-million-tonnes-retains-worlds-top-position/"
+}
+],
+"s": "eco",
+"title": "Stress on India's dairy growth",
+"why": "Dairy is central to rural incomes and nutrition."
+},
+{
+"points": [
+"A disaster at Chinakuri No. 3 Colliery near Asansol on 13 December 2026 killed dozens of workers.",
+"The mine belongs to Eastern Coalfields, a Coal India subsidiary, and a private firm was operating it.",
+"Early findings pointed to a build up of methane.",
+"The Mines Act, 1952 governs safety, and the Directorate General of Mines Safety enforces it."
+],
+"refs": [
+{
+"t": "Wikipedia: Chinakuri colliery",
+"url": "https://en.wikipedia.org/wiki/Chinakuri_Number_3_Colliery"
+}
+],
+"s": "env",
+"title": "Safety and accountability in coal mines",
+"why": "Mine safety law, methane hazards and outsourcing."
+},
+{
+"points": [
+"Gerrymandering means drawing constituency boundaries to favour a party or group.",
+"In India an independent Delimitation Commission draws boundaries.",
+"The Supreme Court held in 2024 that its orders are not wholly immune from judicial review.",
+"In the United States, the Supreme Court held in 2019 that federal courts cannot decide partisan gerrymandering claims.",
+"Public consultation and clear criteria help build trust."
+],
+"refs": [
+{
+"t": "LiveLaw: judicial review of delimitation",
+"url": "https://livelaw.in/supreme-court/delimitation-commissions-orders-arent-immune-from-judicial-review-supreme-court-265934"
+}
+],
+"s": "polity",
+"title": "Guarding delimitation against gerrymandering",
+"why": "A new Delimitation Commission has just been set up."
+}
+],
+"qs": [
+{
+"a": 1,
+"e": "Coastal Tamil Nadu gets most rain from the northeast monsoon between October and December.",
+"o": [
+"the southwest monsoon",
+"the northeast monsoon",
+"western disturbances",
+"mango showers"
+],
+"q": "The main rainy season of coastal Tamil Nadu is associated with",
+"s": "geo",
+"t": "Monsoon"
+},
+{
+"a": 2,
+"e": "Section 48 of the Disaster Management Act, 2005 provides for it.",
+"o": [
+"Finance Commission Act, 1951",
+"Environment (Protection) Act, 1986",
+"Disaster Management Act, 2005",
+"Essential Commodities Act, 1955"
+],
+"q": "The State Disaster Response Fund is constituted under the",
+"s": "geo",
+"t": "Disaster management"
+},
+{
+"a": 0,
+"e": "Article 51 recognises the inherent right of self defence if an armed attack occurs.",
+"o": [
+"Article 51",
+"Article 2",
+"Article 99",
+"Article 108"
+],
+"q": "The right of individual or collective self defence is recognised in which Article of the UN Charter?",
+"s": "current",
+"t": "UN Charter"
+},
+{
+"a": 3,
+"e": "Chapter VII gives the Security Council its enforcement powers.",
+"o": [
+"Chapter I",
+"Chapter IV",
+"Chapter XIV",
+"Chapter VII"
+],
+"q": "Enforcement action on threats to international peace is provided under which part of the UN Charter?",
+"s": "current",
+"t": "UN Charter"
+},
+{
+"a": 1,
+"e": "Operation Flood, begun in 1970, built a national dairy cooperative network.",
+"o": [
+"flood control",
+"milk production and marketing",
+"inland waterways",
+"irrigation"
+],
+"q": "Operation Flood is associated with",
+"s": "eco",
+"t": "Dairy"
+},
+{
+"a": 0,
+"e": "It was launched in 2014 to develop and conserve indigenous cattle and buffalo breeds.",
+"o": [
+"development and conservation of indigenous bovine breeds",
+"fodder exports",
+"poultry vaccination",
+"cold storage for fish"
+],
+"q": "The Rashtriya Gokul Mission mainly aims at",
+"s": "eco",
+"t": "Dairy"
+},
+{
+"a": 2,
+"e": "Methane trapped in coal seams becomes explosive when mixed with air.",
+"o": [
+"ozone",
+"sulphur hexafluoride",
+"methane",
+"argon"
+],
+"q": "The gas most commonly behind explosions in underground coal mines is",
+"s": "env",
+"t": "Mine safety"
+},
+{
+"a": 3,
+"e": "DGMS is under the Ministry of Labour and Employment.",
+"o": [
+"Coal",
+"Mines",
+"Environment, Forest and Climate Change",
+"Labour and Employment"
+],
+"q": "The Directorate General of Mines Safety works under the Ministry of",
+"s": "polity",
+"t": "Labour regulation"
+},
+{
+"a": 1,
+"e": "Article 329(a) bars such challenges, though courts have held that Commission orders are not beyond all review.",
+"o": [
+"Article 226",
+"Article 329",
+"Article 136",
+"Article 32"
+],
+"q": "Which Article bars courts from questioning the validity of a law relating to delimitation of constituencies?",
+"s": "polity",
+"t": "Delimitation"
+},
+{
+"a": 3,
+"e": "The term describes drawing boundaries to favour a party or group.",
+"o": [
+"delaying elections",
+"spending beyond the limit",
+"defection by legislators",
+"manipulating constituency boundaries for political advantage"
+],
+"q": "Gerrymandering refers to",
+"s": "polity",
+"t": "Delimitation"
+}
+]
+},
+{
 "id": "eighth-economic-census-outlay",
 "date": "2026-12-28",
 "s": "eco",
@@ -4506,6 +4779,28 @@
 "alt": "The Grand Egyptian Museum at night",
 "credit": "Mohamed abdelzaher, CC BY-SA 4.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum.jpg"
+},
+{
+"id": "guinea-bissau-coup-2025",
+"date": "2025-11-26",
+"s": "current",
+"title": "Military takes over in Guinea-Bissau after elections",
+"body": "Soldiers removed President Umaro Sissoco Embalo on 26 November 2025, before election results were announced. The transitional government has since pushed the next election to November 2028.",
+"why": "Coups in West Africa and the response of ECOWAS are relevant for international affairs.",
+"url": "https://www.itv.com/news/2026-11-26/guinea-bissaus-military-junta-postpones-elections-until-2028",
+"src": "ITV News",
+"mcq": {
+"a": 3,
+"e": "Guinea-Bissau is a small West African state between Senegal and Guinea on the Atlantic.",
+"o": [
+"East coast on the Indian Ocean",
+"North coast on the Mediterranean",
+"Coast on the Red Sea",
+"West coast on the Atlantic Ocean"
+],
+"q": "Guinea-Bissau lies on which coast of Africa?"
+},
+"r": 1
 },
 {
 "id": "gyan-bharatam-mission",
@@ -4744,6 +5039,32 @@
 "r": 1
 },
 {
+"id": "isro-14-launches-2027",
+"date": "2026-12-31",
+"s": "sci",
+"title": "ISRO plans at least 14 launches in 2027",
+"body": "ISRO Chairman V Narayanan said at least 14 rocket launches are planned for 2027, including navigation, communication and Earth observation satellites. The uncrewed Gaganyaan flight is targeted for 2027 and the crewed flight for 2028.",
+"why": "Gaganyaan, launch vehicles and satellite types are regular science and technology topics.",
+"url": "https://sambadenglish.com/latest-news/isro-to-undertake-at-least-14-rocket-launches-in-2027-uncrewed-gaganyaan-mission-targeted-chairman-v-narayanan-12969740",
+"src": "Sambad English",
+"mcq": {
+"a": 2,
+"e": "LVM3, earlier called GSLV Mk III, is the human rated launcher for Gaganyaan.",
+"o": [
+"PSLV",
+"SSLV",
+"LVM3",
+"GSLV Mk II"
+],
+"q": "Which launch vehicle is being human rated for the Gaganyaan mission?"
+},
+"r": 8,
+"img": "img/gaganyaan-g1-review.jpg",
+"alt": "GSLV Mk III rocket leaving the Vehicle Assembly Building",
+"credit": "Indian Space Research Organisation, GODL-India, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:GSLV_Mk_III_M1%2C_Chandrayaan-2_-_GSLV_Mk_III_M1_vehicle_coming_out_of_the_Vehicle_Assembly_Building..jpg"
+},
+{
 "id": "jute-countervailing-duty-2026",
 "date": "2026-12-28",
 "s": "eco",
@@ -4913,6 +5234,28 @@
 "alt": "Server racks at a data centre in Amaravati",
 "credit": "PiDatacenters, CC BY-SA 4.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg"
+},
+{
+"id": "madagascar-military-takeover-2025",
+"date": "2025-10-17",
+"s": "current",
+"title": "Army colonel takes power in Madagascar",
+"body": "In October 2025, after youth led protests over power and water shortages, Colonel Michael Randrianirina was sworn in as President of Madagascar. President Andry Rajoelina had been removed and fled, and the African Union suspended the country.",
+"why": "A map favourite in the western Indian Ocean, and an example of the AU's response to coups.",
+"url": "https://www.newsonair.gov.in/madagascar-army-colonel-sworn-in-as-president-following-military-coup",
+"src": "News On AIR",
+"mcq": {
+"a": 1,
+"e": "The Mozambique Channel lies between Madagascar and Mozambique.",
+"o": [
+"Gulf of Aden",
+"Mozambique Channel",
+"Palk Strait",
+"Bab el Mandeb"
+],
+"q": "Madagascar is separated from mainland Africa by the"
+},
+"r": 1
 },
 {
 "id": "maratha-forts-whs",
@@ -5206,6 +5549,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:Inside_view_of_Lok_Sabha_chamber_in_New_Parliament_building.jpg"
 },
 {
+"id": "palestine-recognition-2025",
+"date": "2025-09-21",
+"s": "current",
+"title": "UK, Canada, Australia and Portugal recognise Palestine",
+"body": "On 21 September 2025 the four countries formally recognised the State of Palestine, with France saying it would follow at the UN General Assembly. At that point 147 of the 193 UN members had recognised it.",
+"why": "Recognition of states, UN membership and West Asia are common international relations themes.",
+"url": "https://www.aljazeera.com/news/2025/9/21/canada-australia-join-uk-in-recognising-palestinian-statehood",
+"src": "Al Jazeera",
+"mcq": {
+"a": 3,
+"e": "Palestine has been a non member observer State since 2012. Full membership needs a Security Council recommendation.",
+"o": [
+"Full member",
+"No status at all",
+"Member of the Security Council",
+"Non member observer State"
+],
+"q": "What is Palestine's status at the United Nations?"
+},
+"r": 2
+},
+{
 "id": "pinaka-lrgr-test-2026",
 "date": "2026-12-29",
 "s": "sci",
@@ -5480,6 +5845,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Unity.jpg"
 },
 {
+"id": "saudi-pakistan-defence-pact-2025",
+"date": "2025-09-17",
+"s": "current",
+"title": "Saudi Arabia and Pakistan sign a mutual defence pact",
+"body": "On 17 September 2025 in Riyadh the two countries agreed that any aggression against one would be treated as aggression against both. The pact aims to deepen defence cooperation and joint deterrence.",
+"why": "It changes the security picture in West Asia and matters for India's interests.",
+"url": "https://www.aljazeera.com/news/2025/9/17/saudi-arabia-signs-mutual-defence-pact-with-nuclear-armed-pakistan",
+"src": "Al Jazeera",
+"mcq": {
+"a": 2,
+"e": "The GCC has Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the UAE. Iraq is not a member.",
+"o": [
+"Oman",
+"Kuwait",
+"Iraq",
+"Qatar"
+],
+"q": "Which of the following is NOT a member of the Gulf Cooperation Council?"
+},
+"r": 2
+},
+{
 "id": "services-production-index-trial",
 "date": "2026-12-29",
 "s": "eco",
@@ -5596,6 +5983,32 @@
 "q": "Which of the following is a member of the Quad?"
 },
 "r": 1
+},
+{
+"id": "tamil-nadu-drought-2026",
+"date": "2026-12-29",
+"s": "geo",
+"title": "Tamil Nadu declares all 38 districts drought hit",
+"body": "Tamil Nadu has declared all its districts drought hit after a poor northeast monsoon and announced a Rs 6,000 crore package. It covers crop damage, drinking water, restoring water bodies, rural jobs and fodder.",
+"why": "The northeast monsoon and drought management link climate geography with governance.",
+"url": "https://www.oneindia.com/chennai/tamil-nadu-declares-all-38-districts-drought-hit-cm-vijay-announces-rs-6-000-crore-relief-8302901.html",
+"src": "Oneindia",
+"mcq": {
+"a": 0,
+"e": "The northeast (retreating) monsoon from October to December is the main rainy season for coastal Tamil Nadu.",
+"o": [
+"October to December",
+"June to September",
+"March to May",
+"January to February"
+],
+"q": "Tamil Nadu receives most of its annual rainfall during"
+},
+"r": 7,
+"img": "img/87c4b056dec0c3ff98b3aca62f237477.jpg",
+"alt": "Cracked dry earth",
+"credit": "Tomas Castelazo, CC BY 3.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Drought.jpg"
 },
 {
 "id": "thailand-cambodia-ceasefire-2025",
