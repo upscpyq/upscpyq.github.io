@@ -4438,8 +4438,8 @@
 ],
 "refs": [
 {
-"t": "UN Charter, Article 51 (Wikipedia)",
-"url": "https://en.wikipedia.org/wiki/Article_51_of_the_United_Nations_Charter"
+"t": "UN Repertory: Article 51",
+"url": "https://legal.un.org/repertory/art51.shtml"
 }
 ],
 "s": "current",
@@ -4457,6 +4457,10 @@
 {
 "t": "DD News: milk production 2025-26",
 "url": "https://ddnews.gov.in/en/indias-milk-production-reaches-253-81-million-tonnes-retains-worlds-top-position/"
+},
+{
+"t": "Policy Edge: growth slows to 2.4 per cent",
+"url": "https://www.policyedge.in/p/indias-milk-output-reaches-25381-million-tonnes-in-202526-as-annual-growth-slows-to-24"
 }
 ],
 "s": "eco",
