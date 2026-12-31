@@ -5753,6 +5753,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:RBI_Bhubaneswar.jpg"
 },
 {
+"id": "rbi-states-wma-limit-2027",
+"date": "2026-12-31",
+"s": "eco",
+"title": "RBI raises states' Ways and Means Advances limit",
+"body": "From 1 January 2027 the total Ways and Means Advances limit for States and Union Territories rises by 11.2 per cent to Rs 67,839 crore. The overdraft day limits stay, but staying above the full limit for five working days now draws an advisory, and repeat cases can stop payments.",
+"why": "Ways and Means Advances are the RBI's short term support to governments and a regular economy topic.",
+"url": "https://business-standard.com/amp/economy/news/rbi-raises-states-wma-limit-by-11-2-to-67-839-crore-from-january-1-2027-126123101040_1.html",
+"src": "Business Standard",
+"mcq": {
+"a": 1,
+"e": "They are short term advances to tide over temporary cash flow gaps and must be repaid quickly.",
+"o": [
+"finance long term capital projects",
+"meet temporary mismatches between government receipts and payments",
+"recapitalise public sector banks",
+"fund foreign exchange intervention"
+],
+"q": "Ways and Means Advances from the RBI are meant to"
+},
+"r": 10,
+"img": "img/rbi-repo-6.jpg",
+"alt": "Reserve Bank of India office building in Bhubaneswar",
+"credit": "Subhrasingh, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:RBI_Bhubaneswar.jpg"
+},
+{
 "id": "rbi-trend-progress-2025-26",
 "date": "2026-12-28",
 "s": "eco",
