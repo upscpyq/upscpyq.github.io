@@ -2292,6 +2292,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:Axiom_Mission_4_Mission_Specialist_Shubhanshu_Shukla_poses_for_a_portrait_(iss073e0252429).jpg"
 },
 {
+"id": "bangladesh-election-2026",
+"date": "2026-02-12",
+"s": "current",
+"title": "BNP wins Bangladesh's general election",
+"body": "In the election of 12 February 2026 the alliance led by the Bangladesh Nationalist Party of Tarique Rahman won 212 of the 297 seats declared. Voters also backed the July Charter reform package in a referendum.",
+"why": "Political change in a neighbour affects water, trade and border ties.",
+"url": "https://www.aljazeera.com/news/2026/2/13/bangladesh-election-results-2026-who-won-who-lost-whats-next",
+"src": "Al Jazeera",
+"mcq": {
+"a": 1,
+"e": "West Bengal has the longest stretch of the India Bangladesh border.",
+"o": [
+"Assam",
+"West Bengal",
+"Tripura",
+"Meghalaya"
+],
+"q": "Which Indian State shares the longest border with Bangladesh?"
+},
+"r": 2
+},
+{
 "id": "barekuri-hoolock-gibbons",
 "date": "2026-12-27",
 "s": "env",
@@ -2410,6 +2432,28 @@
 "r": 1
 },
 {
+"id": "bulgaria-adopts-euro-2026",
+"date": "2026-01-01",
+"s": "eco",
+"title": "Bulgaria adopts the euro",
+"body": "Bulgaria replaced the lev with the euro on 1 January 2026 and became the 21st member of the euro area. The fixed rate was 1.95583 lev to one euro.",
+"why": "Not every EU member uses the euro, which makes this a good elimination point.",
+"url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html",
+"src": "European Central Bank",
+"mcq": {
+"a": 2,
+"e": "Poland still uses the zloty.",
+"o": [
+"Croatia",
+"Lithuania",
+"Poland",
+"Slovakia"
+],
+"q": "Which of these EU members does NOT use the euro?"
+},
+"r": 2
+},
+{
 "id": "census-2027-population-schedule",
 "date": "2026-12-29",
 "s": "current",
@@ -2486,6 +2530,28 @@
 "alt": "North Block of the Secretariat in New Delhi",
 "credit": "juggadery, CC BY-SA 2.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Delhi_Rajpath_7_-_Secretariat_North_Block_(27911309647).jpg"
+},
+{
+"id": "chile-kast-election-2025",
+"date": "2025-12-14",
+"s": "current",
+"title": "Jose Antonio Kast wins Chile's presidency",
+"body": "Kast won the runoff of 14 December 2025 with more than 58 per cent in the count, defeating Jeannette Jara. It marked a sharp turn to the right.",
+"why": "South American countries, their resources and politics appear in map questions.",
+"url": "https://www.pbs.org/newshour/world/ultra-conservative-wins-chile-election-will-be-most-right-wing-president-since-dictatorship",
+"src": "PBS NewsHour",
+"mcq": {
+"a": 2,
+"e": "The Atacama is in northern Chile.",
+"o": [
+"Argentina",
+"Bolivia",
+"Chile",
+"Ecuador"
+],
+"q": "The Atacama desert, rich in copper and lithium, lies mainly in"
+},
+"r": 1
 },
 {
 "id": "china-medog-dam-begins-2025",
@@ -4659,6 +4725,28 @@
 "r": 8
 },
 {
+"id": "el-fasher-falls-2025",
+"date": "2025-10-26",
+"s": "geo",
+"title": "Sudan's Rapid Support Forces capture El Fasher",
+"body": "The paramilitary Rapid Support Forces took El Fasher, capital of North Darfur, on 26 October 2025 after an 18 month siege. It gave them all five Darfur state capitals, amid reports of mass killings.",
+"why": "Darfur, Sudan's neighbours and humanitarian law are map and current affairs themes.",
+"url": "https://www.longwarjournal.org/archives/2025/10/rsf-seizes-el-fasher-forcing-sudanese-armed-forces-withdrawal.php",
+"src": "Long War Journal",
+"mcq": {
+"a": 0,
+"e": "Kenya borders South Sudan, not Sudan.",
+"o": [
+"Kenya",
+"Egypt",
+"Chad",
+"Ethiopia"
+],
+"q": "Which of the following countries does NOT share a border with Sudan?"
+},
+"r": 2
+},
+{
 "id": "eos-n1-launch-failure",
 "date": "2026-01-12",
 "s": "sci",
@@ -4899,6 +4987,28 @@
 "r": 1
 },
 {
+"id": "hungary-election-2026",
+"date": "2026-04-12",
+"s": "current",
+"title": "Peter Magyar ends Orban's 16 year rule in Hungary",
+"body": "Peter Magyar's Tisza party won the election of 12 April 2026 with a two thirds majority, and Viktor Orban conceded. The majority is large enough to amend the constitution.",
+"why": "Changes in EU politics and Europe's map are useful background.",
+"url": "https://www.aljazeera.com/news/2026/4/12/hungary-election-early-results-show-magyars-tisza-ahead-of-orbans-fidesz",
+"src": "Al Jazeera",
+"mcq": {
+"a": 3,
+"e": "The Danube runs through Budapest.",
+"o": [
+"Bucharest",
+"Sofia",
+"Prague",
+"Budapest"
+],
+"q": "The Danube flows through the capital of Hungary, which is"
+},
+"r": 2
+},
+{
 "id": "iaf-avalanche-relief-zoji-la",
 "date": "2026-12-30",
 "s": "geo",
@@ -4971,6 +5081,32 @@
 "alt": "Container cranes at Jawaharlal Nehru Port",
 "credit": "Event Horizon 299792, CC BY-SA 4.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Port_(JNPT).jpg"
+},
+{
+"id": "india-pakistan-nuclear-lists-2027",
+"date": "2027-01-01",
+"s": "current",
+"title": "India and Pakistan swap lists of nuclear installations",
+"body": "India and Pakistan exchange lists of their nuclear installations each year under an agreement not to attack them. This is reported as the 36th such exchange, and the practice has continued through periods of tension.",
+"why": "Confidence building measures between India and Pakistan are asked often.",
+"url": "https://www.newsbytesapp.com/news/india/india-pakistan-exchange-nuclear-site-lists-for-36th-straight-year/tldr",
+"src": "NewsBytes",
+"mcq": {
+"a": 3,
+"e": "Under the 1988 agreement, in force since 1991, the lists are exchanged on 1 January each year.",
+"o": [
+"15 August",
+"26 January",
+"1 July",
+"1 January"
+],
+"q": "India and Pakistan exchange lists of nuclear installations every year on"
+},
+"r": 6,
+"img": "img/rapp-8-criticality.jpg",
+"alt": "Nuclear power plant at Rawatbhata in Rajasthan",
+"credit": "Pragna Jyoti Mandal, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Rawatbhata_Nuclear_Powerplant.jpg"
 },
 {
 "id": "india-uk-ceta",
@@ -5213,6 +5349,28 @@
 "r": 2
 },
 {
+"id": "lithuania-eu-presidency-2027",
+"date": "2027-01-01",
+"s": "current",
+"title": "Lithuania takes over the EU Council presidency",
+"body": "Lithuania holds the rotating presidency of the Council of the European Union from 1 January to 30 June 2027. It follows Ireland and will be followed by Greece, and the three share an 18 month programme.",
+"why": "Do not confuse the Council of the EU with the European Council or the Council of Europe.",
+"url": "https://lithuanian-presidency.consilium.europa.eu/en/presidency/presidency-of-the-council-of-the-eu/",
+"src": "Lithuanian EU Presidency",
+"mcq": {
+"a": 1,
+"e": "Lithuania is a Baltic state along with Latvia and Estonia.",
+"o": [
+"Black Sea",
+"Baltic Sea",
+"Adriatic Sea",
+"Caspian Sea"
+],
+"q": "Lithuania is located on the coast of which sea?"
+},
+"r": 3
+},
+{
 "id": "llmjacking-2026",
 "date": "2026-12-26",
 "s": "sci",
@@ -5453,6 +5611,28 @@
 "q": "Which of these Indian States does NOT share a border with Nepal?"
 },
 "r": 2
+},
+{
+"id": "new-rules-january-2027",
+"date": "2027-01-01",
+"s": "eco",
+"title": "New consumer and banking rules from 1 January 2027",
+"body": "SMS alerts become compulsory for electronic payments above Rs 500. Online shops must show the lowest price of the previous 30 days and mark sponsored listings, and telecom firms must compensate for large network outages lasting over 24 hours.",
+"why": "Consumer protection by the RBI, TRAI and the consumer authority is a useful theme.",
+"url": "https://www.digit.in/news/general/9-new-rules-coming-into-effect-from-january-1-2027-sim-binding-sms-alerts-itr-fees-and-more.html",
+"src": "Digit",
+"mcq": {
+"a": 0,
+"e": "The Telecom Regulatory Authority of India was set up under an Act of 1997.",
+"o": [
+"TRAI",
+"SEBI",
+"CCI",
+"BIS"
+],
+"q": "Telecom services in India are regulated by"
+},
+"r": 7
 },
 {
 "id": "nobel-peace-2025",
@@ -6109,6 +6289,32 @@
 "q": "The High Seas Treaty was adopted under which convention?"
 },
 "r": 1
+},
+{
+"id": "unsc-new-members-2027",
+"date": "2027-01-01",
+"s": "current",
+"title": "Five new members join the UN Security Council",
+"body": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago and Zimbabwe start two year terms as non permanent members on 1 January 2027. They replace Denmark, Greece, Pakistan, Panama and Somalia.",
+"why": "Composition, election and powers of the Security Council are frequent Prelims topics.",
+"url": "https://press.un.org/en/2026/ga12762.doc.htm",
+"src": "UN Press",
+"mcq": {
+"a": 2,
+"e": "The General Assembly elects ten non permanent members for two year terms, five each year.",
+"o": [
+"permanent members of the Council",
+"Secretary General",
+"General Assembly, by a two thirds majority",
+"Economic and Social Council"
+],
+"q": "Non permanent members of the UN Security Council are elected by the"
+},
+"r": 5,
+"img": "img/un-secretary-general.jpg",
+"alt": "United Nations Security Council chamber in New York",
+"credit": "Jdforrester, CC BY 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_angled_view.jpg"
 },
 {
 "id": "us-captures-maduro-2026",
