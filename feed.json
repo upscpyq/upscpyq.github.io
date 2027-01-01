@@ -5856,6 +5856,50 @@
 "page": "https://commons.wikimedia.org/wiki/File:Meghalaya_Hills.jpg"
 },
 {
+"id": "mission-sudarshan-chakra-next-steps",
+"date": "2027-01-01",
+"s": "sci",
+"title": "Next steps cleared for Mission Sudarshan Chakra",
+"body": "The Defence Ministry has reportedly cleared the next steps for Mission Sudarshan Chakra, a planned multi layered air and ballistic missile defence network. More tests of the AD interceptors and of the Project Kusha surface to air missiles are expected in 2027.",
+"why": "Ballistic missile defence layers, interceptors and the S-400 are defence technology topics.",
+"url": "https://www.thehansindia.com/news/national/defence-ministry-clears-mission-sudarshan-chakra-india-plans-further-missile-defence-tests-1158286",
+"src": "The Hans India",
+"mcq": {
+"a": 0,
+"e": "Endo means within. Exo-atmospheric interceptors act outside the atmosphere.",
+"o": [
+"within the atmosphere",
+"only outside the atmosphere",
+"only on the launch pad",
+"only under water"
+],
+"q": "An endo-atmospheric interceptor destroys an incoming missile"
+},
+"r": 11
+},
+{
+"id": "mpatgm-ladakh-test",
+"date": "2027-01-01",
+"s": "sci",
+"title": "DRDO tests man portable anti-tank missile at high altitude",
+"body": "DRDO tested its Man Portable Anti-Tank Guided Missile at Nyoma in Ladakh, at 13,700 feet, where it hit a simulated tank from above. It is a fire and forget weapon with an infrared seeker and a range of about 2.5 km.",
+"why": "Know indigenous missiles by type, and terms such as fire and forget and top attack.",
+"url": "https://www.thehawk.in/news/india/drdo-successfully-tests-indigenous-man-portable-anti-tank-missile-at-13700-feet-in-ladakh-paving-way-for-army-induction",
+"src": "The Hawk",
+"mcq": {
+"a": 1,
+"e": "Its own seeker guides it, so the operator can move away after firing.",
+"o": [
+"is steered by the operator until impact",
+"guides itself to the target after launch",
+"can be recalled after launch",
+"carries no warhead"
+],
+"q": "A fire and forget missile is one that"
+},
+"r": 10
+},
+{
 "id": "murujuga-world-heritage",
 "date": "2025-07-11",
 "s": "history",
