@@ -4703,6 +4703,197 @@
 ]
 },
 {
+"id": "ed-2027-01-01",
+"date": "2027-01-01",
+"kind": "ed",
+"items": [
+{
+"points": [
+"The Centre has constituted a Delimitation Commission headed by a retired Supreme Court judge.",
+"The Chief Election Commissioner is an ex officio member, along with State Election Commissioners of the States concerned.",
+"The Commission has a two year tenure.",
+"Open consultation and clear criteria matter because boundaries shape political representation."
+],
+"refs": [
+{
+"t": "News On AIR: Delimitation Commission",
+"url": "https://newsonair.gov.in/centre-constitutes-delimitation-commission-to-redraw-boundaries-of-lok-sabha-and-state-assembly-constituencies-in-view-of-changes-in-population/"
+}
+],
+"s": "polity",
+"title": "Delimitation and the test of transparency",
+"why": "A new Delimitation Commission has just been set up."
+},
+{
+"points": [
+"IIP grew 2.8 per cent in November 2026, down from 13.2 per cent in October.",
+"A shift in the festive calendar and fewer working days affected the comparison.",
+"Electricity and gas rose 9.8 per cent, manufacturing 2.8 per cent, while mining fell 4.7 per cent.",
+"The current base year is 2022-23.",
+"A single month can mislead, so trends over several months are more useful."
+],
+"refs": [
+{
+"t": "PIB: Index of Industrial Production",
+"url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355902&reg=48&lang=2"
+}
+],
+"s": "eco",
+"title": "Reading industrial production data with care",
+"why": "IIP, base year and seasonal effects."
+},
+{
+"points": [
+"Section 69A of the IT Act lets the Centre order public access to online content to be blocked on specified grounds.",
+"In Shreya Singhal (2015) the Supreme Court struck down Section 66A but upheld Section 69A with its safeguards.",
+"Restrictions on speech must fall within Article 19(2).",
+"Giving reasons and a hearing helps to check overreach."
+],
+"refs": [
+{
+"t": "Wikipedia: Shreya Singhal v. Union of India",
+"url": "https://en.wikipedia.org/wiki/Shreya_Singhal_v._Union_of_India"
+}
+],
+"s": "polity",
+"title": "Website blocking and online rights",
+"why": "Section 69A, free speech and proportionality."
+}
+],
+"qs": [
+{
+"a": 0,
+"e": "Article 170 covers composition of Assemblies and readjustment after each Census.",
+"o": [
+"Article 170",
+"Article 280",
+"Article 243",
+"Article 312"
+],
+"q": "Delimitation of Assembly constituencies after each Census is linked to which Article?",
+"s": "polity",
+"t": "Delimitation"
+},
+{
+"a": 1,
+"e": "The Delimitation Acts provide for the CEC or an Election Commissioner nominated by the CEC as a member.",
+"o": [
+"Comptroller and Auditor General",
+"Chief Election Commissioner or an Election Commissioner nominated by the CEC",
+"Attorney General",
+"Cabinet Secretary"
+],
+"q": "Which of these is an ex officio member of a Delimitation Commission?",
+"s": "polity",
+"t": "Delimitation"
+},
+{
+"a": 2,
+"e": "They have the force of law. The legislatures cannot modify them.",
+"o": [
+"need the assent of each State Assembly",
+"can be amended by the Rajya Sabha",
+"have the force of law",
+"are only advisory"
+],
+"q": "Orders of a Delimitation Commission, once published,",
+"s": "polity",
+"t": "Delimitation"
+},
+{
+"a": 3,
+"e": "The National Statistics Office under MoSPI releases the IIP monthly.",
+"o": [
+"Reserve Bank of India",
+"NITI Aayog",
+"Ministry of Commerce and Industry",
+"Ministry of Statistics and Programme Implementation"
+],
+"q": "The Index of Industrial Production is released by the",
+"s": "eco",
+"t": "IIP"
+},
+{
+"a": 1,
+"e": "The eight are coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity.",
+"o": [
+"Coal",
+"Textiles",
+"Cement",
+"Fertilisers"
+],
+"q": "Which of the following is NOT one of the eight core industries?",
+"s": "eco",
+"t": "IIP"
+},
+{
+"a": 0,
+"e": "The base effect is the influence of the comparison period's level on the growth rate.",
+"o": [
+"base effect",
+"crowding out effect",
+"wealth effect",
+"multiplier effect"
+],
+"q": "A high growth rate caused mainly by a very low figure a year earlier is called the",
+"s": "eco",
+"t": "Statistics"
+},
+{
+"a": 3,
+"e": "Section 66A was struck down as violating free speech.",
+"o": [
+"Section 43A",
+"Section 69A",
+"Section 79",
+"Section 66A"
+],
+"q": "Which provision of the IT Act was struck down in Shreya Singhal v. Union of India?",
+"s": "polity",
+"t": "IT Act"
+},
+{
+"a": 2,
+"e": "Article 19(2) lists the grounds such as sovereignty, security of the State and public order.",
+"o": [
+"Article 19(3)",
+"Article 19(6)",
+"Article 19(2)",
+"Article 20"
+],
+"q": "Reasonable restrictions on freedom of speech are listed in",
+"s": "polity",
+"t": "Fundamental Rights"
+},
+{
+"a": 1,
+"e": "Anuradha Bhasin v. Union of India (2020).",
+"o": [
+"Maneka Gandhi",
+"Anuradha Bhasin",
+"Minerva Mills",
+"S R Bommai"
+],
+"q": "In which case did the Supreme Court hold that suspension of internet services must meet the test of proportionality?",
+"s": "polity",
+"t": "Internet"
+},
+{
+"a": 3,
+"e": "A nine judge bench held so in 2017.",
+"o": [
+"Kesavananda Bharati",
+"Vishaka",
+"Indra Sawhney",
+"K S Puttaswamy"
+],
+"q": "The right to privacy was declared a fundamental right in",
+"s": "polity",
+"t": "Fundamental Rights"
+}
+]
+},
+{
 "id": "eighth-economic-census-outlay",
 "date": "2026-12-28",
 "s": "eco",
@@ -5933,6 +6124,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:RBI_Bhubaneswar.jpg"
 },
 {
+"id": "rbi-forex-help-desks-2027",
+"date": "2027-01-01",
+"s": "eco",
+"title": "RBI starts foreign exchange help desks",
+"body": "From 1 January 2027 each office of the RBI's Foreign Exchange Department has a daily help desk on working days, with monthly virtual meetings by the central office. Ombudsman complaints and court matters are not handled there.",
+"why": "Know the RBI's role in managing foreign exchange under FEMA.",
+"url": "https://newsonair.gov.in/rbi-to-introduce-forex-help-desks-online-access-to-old-fdi-records-from-jan-1/",
+"src": "News On AIR",
+"mcq": {
+"a": 0,
+"e": "FEMA, 1999 replaced the Foreign Exchange Regulation Act, 1973.",
+"o": [
+"Foreign Exchange Management Act, 1999",
+"Banking Regulation Act, 1949",
+"Companies Act, 2013",
+"Customs Act, 1962"
+],
+"q": "Foreign exchange transactions in India are mainly governed by the"
+},
+"r": 6,
+"img": "img/rbi-repo-6.jpg",
+"alt": "Reserve Bank of India office building in Bhubaneswar",
+"credit": "Subhrasingh, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:RBI_Bhubaneswar.jpg"
+},
+{
 "id": "rbi-states-wma-limit-2027",
 "date": "2026-12-31",
 "s": "eco",
@@ -6075,6 +6292,28 @@
 "q": "Which of the following is NOT a member of the Gulf Cooperation Council?"
 },
 "r": 2
+},
+{
+"id": "sc-24-hour-production-sujit-das",
+"date": "2026-11-05",
+"s": "polity",
+"title": "24 hour limit runs from actual detention, says Supreme Court",
+"body": "In Sujit Das v. Union of India the Supreme Court held that the 24 hours for producing an arrested person before a magistrate start when liberty is effectively curtailed, not when arrest is formally recorded. Detention beyond that without production is illegal.",
+"why": "Article 22 safeguards for arrested persons are a standard Polity question.",
+"url": "https://dailypioneer.com/law-justice/supreme-court-ruled-24-hour-clock-starts-from-detention-not-formal-arrest",
+"src": "The Pioneer",
+"mcq": {
+"a": 2,
+"e": "Article 22(2) gives this protection. It does not apply to enemy aliens or preventive detention.",
+"o": [
+"Article 20(3)",
+"Article 21A",
+"Article 22(2)",
+"Article 32"
+],
+"q": "The requirement to produce an arrested person before a magistrate within 24 hours, excluding travel time, is found in"
+},
+"r": 8
 },
 {
 "id": "services-production-index-trial",
