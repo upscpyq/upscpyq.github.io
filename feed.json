@@ -2266,6 +2266,32 @@
 "r": 5
 },
 {
+"id": "australia-social-media-ban-2025",
+"date": "2025-12-10",
+"s": "current",
+"title": "Australia bars under 16s from social media",
+"body": "Australia's ban on social media accounts for children under 16 took effect on 10 December 2025, covering ten platforms. Companies that fail to block them face fines of up to 49.5 million Australian dollars.",
+"why": "A reference point in the debate on child online safety and platform regulation.",
+"url": "https://www.rnz.co.nz/news/world/581341/australia-s-social-media-ban-for-children-takes-effect-in-world-firs",
+"src": "RNZ",
+"mcq": {
+"a": 1,
+"e": "The Act defines a child as an individual below 18 and requires verifiable parental consent.",
+"o": [
+"13",
+"18",
+"16",
+"21"
+],
+"q": "India's Digital Personal Data Protection Act, 2023 treats as a child a person below the age of"
+},
+"r": 3,
+"img": "img/online-safety-paper.jpg",
+"alt": "People using smartphones at a railway station",
+"credit": "Rawpixel.com, CC0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:Smartphone_use_at_railway_station.jpg"
+},
+{
 "id": "axiom-4-shukla",
 "date": "2025-07-15",
 "s": "sci",
@@ -2674,6 +2700,28 @@
 "q": "Which condition helps a tropical cyclone to form and grow?"
 },
 "r": 1
+},
+{
+"id": "cyclone-senyar-2025",
+"date": "2025-11-26",
+"s": "geo",
+"title": "Cyclone Senyar forms in the Strait of Malacca",
+"body": "Senyar developed over the Strait of Malacca in late November 2025 and struck northern Sumatra, later reaching Peninsular Malaysia. It was exceptionally rare, as storms seldom form so close to the equator in that narrow strait.",
+"why": "Conditions for cyclone formation, especially the Coriolis force, are core geography.",
+"url": "https://en.wikipedia.org/wiki/Cyclone_Senyar",
+"src": "Wikipedia",
+"mcq": {
+"a": 3,
+"e": "The Coriolis force is nearly zero at the equator, so a rotating system rarely develops.",
+"o": [
+"sea water there is too cold",
+"air pressure is always high there",
+"there are no winds there",
+"the Coriolis force is very weak there"
+],
+"q": "Tropical cyclones rarely form very close to the equator mainly because"
+},
+"r": 3
 },
 {
 "id": "deepavali-unesco-2025",
@@ -5064,6 +5112,54 @@
 "page": "https://commons.wikimedia.org/wiki/File:Grand_Egyptian_Museum.jpg"
 },
 {
+"id": "green-turtle-least-concern-2025",
+"date": "2025-10-10",
+"s": "env",
+"title": "Green turtle moves to Least Concern on the IUCN Red List",
+"body": "At the IUCN World Conservation Congress in Abu Dhabi on 10 October 2025, the green turtle improved from Endangered to Least Concern after decades of conservation. The hooded seal moved the other way, to Endangered.",
+"why": "IUCN status changes are a favourite source of environment questions.",
+"url": "https://iucn.org/press-release/202510/arctic-seals-threatened-climate-change-birds-decline-globally-iucn-red-list",
+"src": "IUCN",
+"mcq": {
+"a": 0,
+"e": "Olive ridleys nest in large numbers at Gahirmatha and Rushikulya.",
+"o": [
+"Olive ridley",
+"Green turtle",
+"Leatherback",
+"Hawksbill"
+],
+"q": "Which sea turtle is known for mass nesting (arribada) on the Odisha coast?"
+},
+"r": 2
+},
+{
+"id": "gst-collections-december-2026",
+"date": "2027-01-01",
+"s": "eco",
+"title": "Gross GST collections rise 24 per cent in December 2026",
+"body": "Gross GST collections were about Rs 2.16 lakh crore in December 2026, 24 per cent higher than a year earlier. Refunds were about Rs 41,790 crore, up 44.2 per cent.",
+"why": "GST structure, the GST Council and indirect tax trends are regular economy topics.",
+"url": "https://newsonair.gov.in/gst-collections-register-24-growth-in-december-2026/",
+"src": "News On AIR",
+"mcq": {
+"a": 2,
+"e": "Article 279A provides for the GST Council, chaired by the Union Finance Minister.",
+"o": [
+"Article 246A",
+"Article 269A",
+"Article 279A",
+"Article 280"
+],
+"q": "The GST Council is constituted under which Article of the Constitution?"
+},
+"r": 9,
+"img": "img/gst-amendment-bills.jpg",
+"alt": "GST Bhavan in Hyderabad",
+"credit": "adbh266, CC BY-SA 4.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:GST_Bhavan,_Hyderabad.jpg"
+},
+{
 "id": "guinea-bissau-coup-2025",
 "date": "2025-11-26",
 "s": "current",
@@ -5222,6 +5318,28 @@
 "r": 4
 },
 {
+"id": "iceland-mosquitoes-2025",
+"date": "2025-10-23",
+"s": "env",
+"title": "Mosquitoes found in Iceland for the first time",
+"body": "Mosquitoes of the species Culiseta annulata were recorded in Iceland in October 2025, a first for the country. Experts link their arrival to a warming climate that creates suitable breeding water.",
+"why": "A clear example of species ranges shifting with climate change.",
+"url": "https://unric.org/en/the-last-mosquito-free-bastion-has-fallen/",
+"src": "UN Regional Information Centre",
+"mcq": {
+"a": 2,
+"e": "Kala azar is spread by sandflies.",
+"o": [
+"Dengue",
+"Chikungunya",
+"Kala azar",
+"Japanese encephalitis"
+],
+"q": "Which of these diseases is NOT spread by mosquitoes?"
+},
+"r": 2
+},
+{
 "id": "iip-november-2026",
 "date": "2026-12-28",
 "s": "eco",
@@ -5248,6 +5366,32 @@
 "page": "https://commons.wikimedia.org/wiki/File:India_textile_fashion_industry_workers.jpg"
 },
 {
+"id": "imd-2026-warmest-year",
+"date": "2027-01-01",
+"s": "geo",
+"title": "2026 was India's warmest year since 1901, says IMD",
+"body": "India's annual mean land temperature in 2026 was 0.67 degrees Celsius above the long period average, just above the 2024 record. Annual rainfall was 86 per cent of normal, and IMD linked the year's heat partly to a very strong El Nino.",
+"why": "IMD records, El Nino and monsoon deficit are core climate geography.",
+"url": "https://www.indiatvnews.com/news/india/2026-warmest-year-in-india-s-recorded-history-strong-el-nino-behind-record-heat-says-imd-2027-01-01-1063347",
+"src": "India TV News",
+"mcq": {
+"a": 1,
+"e": "El Nino is the warming phase of ENSO and is often linked with a weak Indian monsoon.",
+"o": [
+"unusual cooling of the central Pacific",
+"unusual warming of the central and eastern equatorial Pacific",
+"a warm current in the Indian Ocean only",
+"a jet stream over Tibet"
+],
+"q": "El Nino refers to"
+},
+"r": 10,
+"img": "img/monsoon-2026.jpg",
+"alt": "Farmers' umbrellas standing in a wet paddy field in Jharkhand",
+"credit": "Wasim Raja, CC BY 2.0, via Wikimedia Commons",
+"page": "https://commons.wikimedia.org/wiki/File:4_umbrellas_of_farmers%2C_rains_in_Jharkhand_India_2016.jpg"
+},
+{
 "id": "india-eu-fta-signed",
 "date": "2026-12-16",
 "s": "eco",
@@ -5272,6 +5416,28 @@
 "alt": "Container cranes at Jawaharlal Nehru Port",
 "credit": "Event Horizon 299792, CC BY-SA 4.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Jawaharlal_Nehru_Port_(JNPT).jpg"
+},
+{
+"id": "india-oman-cepa-2025",
+"date": "2025-12-18",
+"s": "eco",
+"title": "India and Oman sign a trade agreement",
+"body": "During the Prime Minister's visit of 17 and 18 December 2025, India and Oman signed a Comprehensive Economic Partnership Agreement. It aims to lower trade barriers and increase trade and investment.",
+"why": "Trade agreements with Gulf states and Oman's position on the map are useful.",
+"url": "https://www.pmindia.gov.in/en/news_updates/india-oman-joint-statement-during-the-visit-of-pm-to-oman/",
+"src": "PMO",
+"mcq": {
+"a": 0,
+"e": "Musandam lies on the southern side of the Strait of Hormuz.",
+"o": [
+"Strait of Hormuz",
+"Bab el Mandeb",
+"Strait of Malacca",
+"Strait of Gibraltar"
+],
+"q": "The Musandam peninsula, an exclave of Oman, overlooks which strait?"
+},
+"r": 2
 },
 {
 "id": "india-pakistan-nuclear-lists-2027",
