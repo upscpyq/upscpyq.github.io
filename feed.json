@@ -2165,6 +2165,28 @@
 "r": 2
 },
 {
+"id": "africa-world-heritage-2025",
+"date": "2025-07-12",
+"s": "history",
+"title": "Four African sites join the World Heritage List",
+"body": "At its 47th session in Paris in July 2025, the World Heritage Committee added 26 sites. They included the Bijagos Archipelago, the Diy-Gid-Biy landscape of Cameroon, Gola-Tiwai in Sierra Leone and Mount Mulanje in Malawi.",
+"why": "World Heritage sites and their countries are a matching question favourite.",
+"url": "https://unesco.org.uk/news/26-new-properties-inscribed-on-to-the-unesco-world-heritage-list",
+"src": "UK National Commission for UNESCO",
+"mcq": {
+"a": 0,
+"e": "Mount Mulanje is in southern Malawi.",
+"o": [
+"Malawi",
+"Cameroon",
+"Sierra Leone",
+"Guinea-Bissau"
+],
+"q": "The Mount Mulanje Cultural Landscape is in"
+},
+"r": 1
+},
+{
 "id": "anti-doping-bill-passed-parliament",
 "date": "2026-12-29",
 "s": "polity",
@@ -2480,6 +2502,28 @@
 "r": 2
 },
 {
+"id": "ccts-iron-steel-targets-2026",
+"date": "2027-01-01",
+"s": "env",
+"title": "Emission intensity targets for iron and steel units",
+"body": "The government has notified greenhouse gas emission intensity targets for 255 iron and steel units under the Carbon Credit Trading Scheme. With this, the compliance mechanism covers 745 entities in emission intensive industries.",
+"why": "India's carbon market, intensity targets and climate commitments are important.",
+"url": "https://newsonair.gov.in/government-notifies-greenhouse-gas-emission-targets-for-iron-and-steel-sector/",
+"src": "News On AIR",
+"mcq": {
+"a": 3,
+"e": "The Energy Conservation (Amendment) Act, 2022 empowered the Centre to specify a carbon credit trading scheme.",
+"o": [
+"Water (Prevention and Control of Pollution) Act, 1974",
+"Wildlife (Protection) Act, 1972",
+"Forest (Conservation) Act, 1980",
+"Energy Conservation Act, 2001"
+],
+"q": "The Carbon Credit Trading Scheme in India draws its legal basis from the"
+},
+"r": 6
+},
+{
 "id": "census-2027-population-schedule",
 "date": "2026-12-29",
 "s": "current",
@@ -2748,6 +2792,28 @@
 "alt": "Lighted diyas for Diwali",
 "credit": "humdingor, CC BY-SA 2.0, via Wikimedia Commons",
 "page": "https://commons.wikimedia.org/wiki/File:Diwali_Diyas_Lamps.jpg"
+},
+{
+"id": "delhi-aqi-2026",
+"date": "2027-01-01",
+"s": "env",
+"title": "Delhi's average air quality index in 2026 was 187",
+"body": "Delhi's average AQI in 2026 was 187, the lowest since 2018 apart from 2020. The city had 226 good to moderate days and two severe days.",
+"why": "AQI categories, pollutants and the Commission for Air Quality Management are asked often.",
+"url": "https://newsonair.gov.in/delhi-records-average-aqi-of-187-in-2026-lowest-in-eight-years-except-2020/",
+"src": "News On AIR",
+"mcq": {
+"a": 1,
+"e": "The eight are PM10, PM2.5, NO2, SO2, CO, ozone, ammonia and lead. Carbon dioxide is not included.",
+"o": [
+"PM2.5",
+"Carbon dioxide",
+"Ammonia",
+"Lead"
+],
+"q": "Which of the following is NOT one of the pollutants used for India's National Air Quality Index?"
+},
+"r": 5
 },
 {
 "id": "delimitation-commission-2026",
@@ -5296,6 +5362,28 @@
 "r": 2
 },
 {
+"id": "hurricane-melissa-2025",
+"date": "2025-10-28",
+"s": "geo",
+"title": "Category 5 Hurricane Melissa strikes Jamaica",
+"body": "Melissa reached Category 5 with winds near 300 km per hour before hitting Jamaica in late October 2025. It then struck Cuba and flooded Haiti and the Dominican Republic.",
+"why": "Tropical cyclone names by region and conditions for formation are core geography.",
+"url": "https://wmo.int/media/news/category-5-hurricane-melissa-threatens-jamaica-and-caribbean-islands",
+"src": "WMO",
+"mcq": {
+"a": 2,
+"e": "They are hurricanes in the Atlantic and eastern Pacific, and typhoons in the north west Pacific.",
+"o": [
+"typhoons",
+"willy willies",
+"hurricanes",
+"baguios"
+],
+"q": "Tropical cyclones of the Atlantic are generally called"
+},
+"r": 3
+},
+{
 "id": "iaf-avalanche-relief-zoji-la",
 "date": "2026-12-30",
 "s": "geo",
@@ -6622,6 +6710,28 @@
 "r": 4
 },
 {
+"id": "syria-indirect-election-2025",
+"date": "2025-10-05",
+"s": "current",
+"title": "Syria holds its first parliamentary vote after Assad",
+"body": "In October 2025 about 6,000 regional representatives chose members for 119 of the 210 seats in an indirect election. The President appoints 70, and some seats were left vacant.",
+"why": "West Asia's political transitions and map are common current affairs.",
+"url": "https://www.newsonair.gov.in/syria-releases-preliminary-results-from-indirect-parliamentary-elections",
+"src": "News On AIR",
+"mcq": {
+"a": 1,
+"e": "Syria borders Turkey, Iraq, Jordan, Israel and Lebanon, but not Iran.",
+"o": [
+"Iraq",
+"Iran",
+"Jordan",
+"Lebanon"
+],
+"q": "Which of the following countries does NOT share a border with Syria?"
+},
+"r": 2
+},
+{
 "id": "takaichi-japan-pm",
 "date": "2025-10-21",
 "s": "current",
@@ -6690,6 +6800,28 @@
 "q": "The Preah Vihear temple, long disputed between Thailand and Cambodia, was held to lie in Cambodia by the"
 },
 "r": 1
+},
+{
+"id": "tuvalu-climate-migrants-2025",
+"date": "2025-12-15",
+"s": "env",
+"title": "First Tuvaluans move to Australia on a climate visa",
+"body": "The first people from Tuvalu arrived in Australia in December 2025 under a climate visa arrangement capped at 280 a year. Sea level rise threatens much of the main atoll, Funafuti.",
+"why": "Sea level rise, small island states and climate migration are useful themes.",
+"url": "https://www.rnz.co.nz/international/pacific-news/581845/from-forklift-driver-to-pastor-tuvalu-s-first-climate-migrants-touch-down-in-australia",
+"src": "RNZ",
+"mcq": {
+"a": 3,
+"e": "Tuvalu is a small Polynesian atoll nation in the South Pacific.",
+"o": [
+"Indian Ocean",
+"Caribbean Sea",
+"Atlantic Ocean",
+"South Pacific Ocean"
+],
+"q": "Tuvalu is located in the"
+},
+"r": 2
 },
 {
 "id": "un-interim-chief-pollard",
@@ -6766,6 +6898,28 @@
 "page": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_angled_view.jpg"
 },
 {
+"id": "us-canada-auto-tariffs-2027",
+"date": "2027-01-01",
+"s": "eco",
+"title": "US raises tariffs on Canadian vehicles to 35 per cent",
+"body": "The US President signed a declaration raising tariffs on Canadian vehicles and auto parts from 25 to 35 per cent, citing national security. Canada says this breaches the trade agreement between the United States, Mexico and Canada.",
+"why": "Tariffs, trade blocs and WTO principles are regular economy themes.",
+"url": "https://newsonair.gov.in/us-president-trump-signs-declaration-to-raise-tariffs-on-canadian-vehicles-to-35/",
+"src": "News On AIR",
+"mcq": {
+"a": 2,
+"e": "The United States Mexico Canada Agreement came into force in 2020.",
+"o": [
+"CPTPP",
+"RCEP",
+"USMCA",
+"MERCOSUR"
+],
+"q": "The trade agreement among the United States, Mexico and Canada that replaced NAFTA is known as"
+},
+"r": 5
+},
+{
 "id": "us-captures-maduro-2026",
 "date": "2026-01-03",
 "s": "current",
@@ -6786,6 +6940,28 @@
 "q": "Which of these countries does NOT border Venezuela?"
 },
 "r": 1
+},
+{
+"id": "us-israel-strikes-iran-jan-2027",
+"date": "2027-01-02",
+"s": "current",
+"title": "US and Israel launch fresh strikes on Iran",
+"body": "The United States and Israel struck several Iranian cities again on 2 January 2027, and Iran answered with missiles and drones. The Strait of Hormuz remains at the centre of concern for shipping and oil.",
+"why": "The Gulf map, Hormuz and India's energy security are directly relevant.",
+"url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+"src": "ABC News (Australia)",
+"mcq": {
+"a": 0,
+"e": "It links the Persian Gulf to the Gulf of Oman and the Arabian Sea.",
+"o": [
+"Gulf of Oman",
+"Red Sea",
+"Gulf of Aden",
+"Mediterranean Sea"
+],
+"q": "The Strait of Hormuz connects the Persian Gulf with the"
+},
+"r": 8
 },
 {
 "id": "us-strikes-cuba-2026",
