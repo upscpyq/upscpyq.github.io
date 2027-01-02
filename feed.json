@@ -5008,6 +5008,214 @@
 ]
 },
 {
+"id": "ed-2027-01-02",
+"date": "2027-01-02",
+"kind": "ed",
+"items": [
+{
+"points": [
+"The Air Force recently ran relief operations in avalanche hit parts of Kashmir and Ladakh.",
+"The Defence Geoinformatics Research Establishment under DRDO is the nodal agency for avalanche technology.",
+"NDMA has issued guidelines on managing avalanches.",
+"Timely forecasts, preventive evacuation and safer road design reduce losses."
+],
+"refs": [
+{
+"t": "PIB summary: avalanche relief",
+"url": "https://www.legacyias.com/pib-summaries-30-december-2026/"
+}
+],
+"s": "env",
+"title": "Avalanche risk in the western Himalaya",
+"why": "Early warning and disaster resilient infrastructure."
+},
+{
+"points": [
+"The Air Force has inducted HAL's HTT-40 basic trainer at Tambaram.",
+"It is a turboprop with a glass cockpit.",
+"The Air Force had been without its HPT-32 basic trainer since 2009.",
+"The first engines are imported, with later ones to be built in India."
+],
+"refs": [
+{
+"t": "FlightGlobal: HTT-40 induction",
+"url": "https://www.flightglobal.com/defence/2026/12/indian-air-force-inducts-htt-40-basic-trainer/"
+}
+],
+"s": "sci",
+"title": "A home built trainer for pilot training",
+"why": "Self reliance in defence and pilot training."
+},
+{
+"points": [
+"India has no general statutory paternity leave for private sector employees.",
+"Central Government male employees get 15 days under the leave rules.",
+"Women get up to 26 weeks of paid maternity leave for the first two children.",
+"The maternity law is now part of the Code on Social Security, 2020.",
+"Shared care can help women stay in paid work."
+],
+"refs": [
+{
+"t": "Mondaq: paternity leave framework",
+"url": "https://www.mondaq.com/india/employee-rights-labour-relations/1806266/towards-equal-caregiving-the-case-for-a-comprehensive-paternity-and-parental-leave-framework-in-india"
+}
+],
+"s": "polity",
+"title": "Paternity leave and shared childcare",
+"why": "Gender equality and labour law."
+},
+{
+"points": [
+"Kerala has screened adults for non communicable diseases on a large scale.",
+"About 41 per cent of those screened were found at risk.",
+"About 13 per cent had hypertension and about 7.8 per cent diabetes.",
+"Screening helps only when follow up treatment is regular and affordable."
+],
+"refs": [
+{
+"t": "Kerala screening results",
+"url": "https://www.ocacademy.in/blogs/kerala-lifestyle-disease-survey-shaili-results"
+}
+],
+"s": "sci",
+"title": "From screening to care for lifestyle diseases",
+"why": "Public health and non communicable diseases."
+}
+],
+"qs": [
+{
+"a": 0,
+"e": "Fresh heavy snow on steep slopes is unstable.",
+"o": [
+"Heavy fresh snow on a steep slope",
+"A flat snow covered plain",
+"Dense forest on a gentle slope",
+"Dry, snow free slopes"
+],
+"q": "Which of the following most increases avalanche risk?",
+"s": "env",
+"t": "Avalanche"
+},
+{
+"a": 2,
+"e": "The Prime Minister is the ex officio chairperson.",
+"o": [
+"Home Minister",
+"Cabinet Secretary",
+"Prime Minister",
+"President"
+],
+"q": "The National Disaster Management Authority is chaired by the",
+"s": "env",
+"t": "Disaster management"
+},
+{
+"a": 1,
+"e": "A gas turbine drives the propeller.",
+"o": [
+"a rocket nozzle",
+"a propeller driven by a gas turbine",
+"pistons driving the wheels",
+"a ramjet duct"
+],
+"q": "A turboprop engine produces most of its thrust through",
+"s": "sci",
+"t": "Defence"
+},
+{
+"a": 3,
+"e": "Tejas is the Light Combat Aircraft.",
+"o": [
+"Rudra",
+"Prachand",
+"Dhruv",
+"Tejas"
+],
+"q": "The indigenous light combat aircraft of India is called",
+"s": "sci",
+"t": "Defence"
+},
+{
+"a": 1,
+"e": "Article 42 is a Directive Principle.",
+"o": [
+"Article 39A",
+"Article 42",
+"Article 44",
+"Article 48"
+],
+"q": "Provision for just and humane conditions of work and maternity relief is found in",
+"s": "polity",
+"t": "Constitution"
+},
+{
+"a": 0,
+"e": "The Maternity Benefit Act was subsumed in the Code on Social Security.",
+"o": [
+"Code on Social Security, 2020",
+"Code on Wages, 2019",
+"Industrial Relations Code, 2020",
+"Occupational Safety Code, 2020"
+],
+"q": "Maternity benefit is now covered under which labour code?",
+"s": "polity",
+"t": "Labour codes"
+},
+{
+"a": 3,
+"e": "The amendment raised it to 26 weeks.",
+"o": [
+"16 weeks",
+"20 weeks",
+"24 weeks",
+"26 weeks"
+],
+"q": "Under the 2017 amendment, paid maternity leave for the first two children went up from 12 weeks to",
+"s": "polity",
+"t": "Maternity"
+},
+{
+"a": 2,
+"e": "Diabetes does not spread from person to person.",
+"o": [
+"Tuberculosis",
+"Measles",
+"Diabetes",
+"Cholera"
+],
+"q": "Which of these is a non communicable disease?",
+"s": "sci",
+"t": "Health"
+},
+{
+"a": 1,
+"e": "It means raised blood pressure.",
+"o": [
+"blood sugar",
+"blood pressure",
+"body temperature",
+"cholesterol only"
+],
+"q": "Hypertension refers to persistently high",
+"s": "sci",
+"t": "Health"
+},
+{
+"a": 0,
+"e": "Beta cells of the pancreas produce insulin.",
+"o": [
+"pancreas",
+"liver",
+"kidney",
+"thyroid"
+],
+"q": "Insulin is produced in the",
+"s": "sci",
+"t": "Health"
+}
+]
+},
+{
 "id": "eighth-economic-census-outlay",
 "date": "2026-12-28",
 "s": "eco",
@@ -5338,6 +5546,28 @@
 "q": "The Afar region, known for active volcanoes, is where which of the following meet?"
 },
 "r": 1
+},
+{
+"id": "htt-40-induction-tambaram",
+"date": "2026-12-22",
+"s": "sci",
+"title": "Air Force inducts the home built HTT-40 trainer",
+"body": "The Indian Air Force inducted HAL's HTT-40 basic trainer at Air Force Station Tambaram. The defence ministry had committed to 70 of these turboprop aircraft in 2022.",
+"why": "Indigenous defence platforms and their makers are asked often.",
+"url": "https://www.flightglobal.com/defence/2026/12/indian-air-force-inducts-htt-40-basic-trainer/",
+"src": "FlightGlobal",
+"mcq": {
+"a": 2,
+"e": "HTT-40 stands for Hindustan Turbo Trainer 40, made by HAL.",
+"o": [
+"DRDO's Aeronautical Development Agency",
+"Bharat Electronics Limited",
+"Hindustan Aeronautics Limited",
+"National Aerospace Laboratories"
+],
+"q": "The HTT-40 is designed and built by"
+},
+"r": 5
 },
 {
 "id": "hungary-election-2026",
@@ -7028,6 +7258,28 @@
 "q": "Vande Mataram was widely raised as a slogan during the agitation against which event?"
 },
 "r": 1
+},
+{
+"id": "vayuyan-niyam-2026-in-force",
+"date": "2027-01-01",
+"s": "polity",
+"title": "New civil aviation rules replace the Aircraft Rules, 1937",
+"body": "The Bharatiya Vayuyan Niyam, 2026 took effect on 1 January 2027, replacing the Aircraft Rules, 1937. They cover aircraft registration, airworthiness, licensing, flight duty limits and aerodromes, and require a clear break up of air fares.",
+"why": "Replacement of colonial era laws and the role of the DGCA are useful points.",
+"url": "https://indianopinion.org/govt-notifies-new-aviation-rules-bharatiya-vayuyan-niyam-effective-jan-1/",
+"src": "Indian Opinion",
+"mcq": {
+"a": 1,
+"e": "The DGCA is the safety regulator. AERA regulates airport tariffs and the AAI runs airports and air navigation.",
+"o": [
+"Airports Authority of India",
+"Directorate General of Civil Aviation",
+"Indian Air Force",
+"Airports Economic Regulatory Authority"
+],
+"q": "Civil aviation safety in India is regulated mainly by the"
+},
+"r": 7
 },
 {
 "id": "veer-baal-diwas-2026",
